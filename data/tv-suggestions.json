@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T17:32:39.782Z",
+  "generated": "2026-11-29T17:47:20.120Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -186,8 +186,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.8,
-      "votes": 1088,
+      "tmdbRating": 7.75,
+      "votes": 1092,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -261,8 +261,8 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.799,
-      "votes": 997,
+      "tmdbRating": 7.795,
+      "votes": 1000,
       "score": 3.0400000000000005,
       "rank": 8,
       "creators": [
@@ -335,8 +335,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.58,
-      "votes": 5773,
+      "tmdbRating": 8.581,
+      "votes": 5777,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -371,7 +371,7 @@
       "year": 2022,
       "tmdbId": 204284,
       "tmdbRating": 7.961,
-      "votes": 305,
+      "votes": 306,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -481,8 +481,8 @@
       "title": "DAVE",
       "year": 2020,
       "tmdbId": 97084,
-      "tmdbRating": 7.312,
-      "votes": 202,
+      "tmdbRating": 7.315,
+      "votes": 203,
       "score": 3.0400000000000005,
       "rank": 14,
       "creators": [
@@ -664,8 +664,8 @@
       "title": "Blue Mountain State",
       "year": 2010,
       "tmdbId": 31941,
-      "tmdbRating": 7.568,
-      "votes": 491,
+      "tmdbRating": 7.571,
+      "votes": 492,
       "score": 2.16,
       "rank": 19,
       "creators": [
