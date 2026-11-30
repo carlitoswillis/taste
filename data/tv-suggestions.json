@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T17:47:20.120Z",
+  "generated": "2026-11-30T22:31:43.042Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -146,8 +146,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.237,
-      "votes": 348,
+      "tmdbRating": 8.244,
+      "votes": 350,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -186,8 +186,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.75,
-      "votes": 1092,
+      "tmdbRating": 7.751,
+      "votes": 1093,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -261,8 +261,8 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.795,
-      "votes": 1000,
+      "tmdbRating": 7.797,
+      "votes": 1001,
       "score": 3.0400000000000005,
       "rank": 8,
       "creators": [
@@ -295,8 +295,8 @@
       "title": "CSI: Crime Scene Investigation",
       "year": 2000,
       "tmdbId": 1431,
-      "tmdbRating": 7.6,
-      "votes": 1457,
+      "tmdbRating": 7.589,
+      "votes": 1459,
       "score": 3.0400000000000005,
       "rank": 9,
       "creators": [
@@ -335,8 +335,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.581,
-      "votes": 5777,
+      "tmdbRating": 8.582,
+      "votes": 5785,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -370,8 +370,8 @@
       "title": "The Rehearsal",
       "year": 2022,
       "tmdbId": 204284,
-      "tmdbRating": 7.961,
-      "votes": 306,
+      "tmdbRating": 7.967,
+      "votes": 307,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -442,8 +442,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.654,
-      "votes": 581,
+      "tmdbRating": 7.649,
+      "votes": 582,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -481,8 +481,8 @@
       "title": "DAVE",
       "year": 2020,
       "tmdbId": 97084,
-      "tmdbRating": 7.315,
-      "votes": 203,
+      "tmdbRating": 7.324,
+      "votes": 204,
       "score": 3.0400000000000005,
       "rank": 14,
       "creators": [
@@ -551,7 +551,7 @@
       "year": 2020,
       "tmdbId": 85021,
       "tmdbRating": 7.811,
-      "votes": 738,
+      "votes": 739,
       "score": 2.7,
       "rank": 16,
       "creators": [
@@ -764,8 +764,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.668,
-      "votes": 1954,
+      "tmdbRating": 7.666,
+      "votes": 1955,
       "score": 1.92,
       "rank": 22,
       "creators": [

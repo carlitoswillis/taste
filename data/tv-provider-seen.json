@@ -662,6 +662,9 @@
    "Amazon Prime Video with Ads": "2026-11-09",
    "Howdy Amazon Channel": null
   },
+  "11036": {
+   "Philo": null
+  },
   "11174": {
    "Viaplay Amazon Channel": null
   },
@@ -2068,6 +2071,7 @@
    "HBO Max Amazon Channel": null,
    "YouTube TV": null,
    "Cinemax Amazon Channel": null,
+   "TNT": "2026-11-30",
    "HBO Max": null,
    "Cinemax Apple TV channel": null
   },

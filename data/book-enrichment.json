@@ -37,8 +37,8 @@
     },
     "adaptedAs": [
       "The Odyssey (2026)",
-      "The Return (2024)",
-      "O Brother, Where Art Thou? (2000)"
+      "O Brother, Where Art Thou? (2000)",
+      "The Return (2024)"
     ]
   },
   "No Country for Old Men (Cormac McCarthy)": {
@@ -420,8 +420,8 @@
       "count": 220
     },
     "adaptedAs": [
-      "Frankenstein (2025)",
-      "Victor Frankenstein (2015)"
+      "Victor Frankenstein (2015)",
+      "Frankenstein (2025)"
     ]
   },
   "King Lear (William Shakespeare)": {
@@ -1455,8 +1455,8 @@
       "count": 238
     },
     "adaptedAs": [
-      "Nosferatu (1922)",
-      "Nosferatu (2024)"
+      "Nosferatu (2024)",
+      "Nosferatu (1922)"
     ]
   },
   "Barbie (Ruth Handler)": {
@@ -1585,8 +1585,8 @@
       "count": 229
     },
     "adaptedAs": [
-      "The Lord of the Rings: The Two Towers (2002)",
-      "The Lord of the Rings: The Return of the King (2003)"
+      "The Lord of the Rings: The Return of the King (2003)",
+      "The Lord of the Rings: The Two Towers (2002)"
     ]
   },
   "The Crow (James O'Barr)": {
@@ -2462,8 +2462,8 @@
     "description": "One Ring to rule them all, One Ring to find them, One Ring to bring them all and in the darkness bind them.\r\n\r\n“A unique, wholly realized other world, evoked from deep in the well of Time, massively detailed, absorbingly entertaining, profound in meaning.”—The New York Times\r\n\r\nIn ancient times the Rings of Power were crafted by the Elven-smiths, and Sauron, the Dark Lord, forged the One Ring, filling it with his own power so that he could rule all others. But the One Ring was taken from him, and though he sought it throughout Middle-earth, it remained lost to him. After many ages it fell into",
     "editionCount": 319,
     "olRating": {
-      "average": 4.350365,
-      "count": 411
+      "average": 4.346247,
+      "count": 413
     },
     "adaptedAs": [
       "The Lord of the Rings: The Fellowship of the Ring (2001)"
@@ -2529,8 +2529,8 @@
       "count": 229
     },
     "adaptedAs": [
-      "The Lord of the Rings: The Two Towers (2002)",
-      "The Lord of the Rings: The Return of the King (2003)"
+      "The Lord of the Rings: The Return of the King (2003)",
+      "The Lord of the Rings: The Two Towers (2002)"
     ]
   },
   "American Psycho (Bret Easton Ellis)": {
@@ -2832,8 +2832,8 @@
     "description": "Gone Girl is a 2012 crime thriller novel by American writer Gillian Flynn. It was published by Crown Publishing Group in June 2012. The novel became popular and made the New York Times Best Seller list. The sense of suspense in the novel comes from whether or not Nick Dunne is involved in the disappearance of his wife Amy.\r\n\r\n\r\n----------\r\nAlso contained in:\r\n[Les apparences suvi de la novella Nous allons mourir ce soir](https://openlibrary.org/works/OL24801746W)",
     "editionCount": 48,
     "olRating": {
-      "average": 3.7875,
-      "count": 80
+      "average": 3.8024693,
+      "count": 81
     },
     "adaptedAs": [
       "Gone Girl (2014)"
@@ -4660,8 +4660,45 @@
       "count": 233
     },
     "adaptedAs": [
-      "Frankenstein (2025)",
-      "Victor Frankenstein (2015)"
+      "Victor Frankenstein (2015)",
+      "Frankenstein (2025)"
+    ]
+  },
+  "Nosferatu (F. W. Murnau)": {
+    "id": "b:OL19702418W",
+    "olWork": "OL19702418W",
+    "authors": [
+      {
+        "key": "OL801350A",
+        "name": "F. W. Murnau"
+      },
+      {
+        "key": "OL486970A",
+        "name": "Henrik Galeen"
+      },
+      {
+        "key": "OL31727A",
+        "name": "Bram Stoker"
+      }
+    ],
+    "firstPublished": 1984,
+    "pages": 79,
+    "subjects": [
+      "Drama",
+      "Film adaptations",
+      "Count Dracula (Fictitious character)",
+      "Vampires"
+    ],
+    "coverId": null,
+    "cover": null,
+    "description": "Rather than depict Dracula as a shape-shifting monster or debonair gentleman, Murnau's Graf Orlok is a nightmarish, spidery creature with a bulbous head and taloned claws.",
+    "editionCount": 2,
+    "olRating": {
+      "average": 0,
+      "count": 0
+    },
+    "adaptedAs": [
+      "Nosferatu (2024)"
     ]
   }
 }
