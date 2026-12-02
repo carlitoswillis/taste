@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T22:31:43.042Z",
+  "generated": "2026-12-02T06:53:52.408Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -7,7 +7,7 @@
       "title": "Fanny and Alexander",
       "year": 1984,
       "tmdbId": 33153,
-      "tmdbRating": 8.3,
+      "tmdbRating": 8.279,
       "votes": 154,
       "score": 18.4,
       "rank": 1,
@@ -146,8 +146,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.244,
-      "votes": 350,
+      "tmdbRating": 8.246,
+      "votes": 351,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -186,8 +186,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.751,
-      "votes": 1093,
+      "tmdbRating": 7.75,
+      "votes": 1094,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -223,8 +223,8 @@
       "title": "Jackass",
       "year": 2000,
       "tmdbId": 1795,
-      "tmdbRating": 6.748,
-      "votes": 323,
+      "tmdbRating": 6.758,
+      "votes": 324,
       "score": 4,
       "rank": 7,
       "creators": [
@@ -261,8 +261,8 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.797,
-      "votes": 1001,
+      "tmdbRating": 7.799,
+      "votes": 1003,
       "score": 3.0400000000000005,
       "rank": 8,
       "creators": [
@@ -336,7 +336,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.582,
-      "votes": 5785,
+      "votes": 5789,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -352,6 +352,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg",
       "providers": {
         "flatrate": [
+          "Disney Plus",
           "Peacock Premium",
           "YouTube TV",
           "TBS",
@@ -550,8 +551,8 @@
       "title": "Gangs of London",
       "year": 2020,
       "tmdbId": 85021,
-      "tmdbRating": 7.811,
-      "votes": 739,
+      "tmdbRating": 7.805,
+      "votes": 740,
       "score": 2.7,
       "rank": 16,
       "creators": [
@@ -765,7 +766,7 @@
       "year": 2018,
       "tmdbId": 73375,
       "tmdbRating": 7.666,
-      "votes": 1955,
+      "votes": 1956,
       "score": 1.92,
       "rank": 22,
       "creators": [

@@ -315,7 +315,6 @@
    "Peacock Premium Plus": null
   },
   "644": {
-   "fuboTV": null,
    "MGM+ Amazon Channel": "2026-11-09",
    "Paramount Plus Essential": null,
    "Philo": "2026-11-09",
@@ -417,6 +416,7 @@
    "Hulu": null
   },
   "931": {
+   "MGM Plus Roku Premium Channel": "2026-12-01",
    "Criterion Channel": "2026-11-23",
    "MGM Plus": null
   },
@@ -448,6 +448,7 @@
   },
   "1272": {
    "Amazon Prime Video": null,
+   "Disney Plus": "2026-12-01",
    "Amazon Prime Video with Ads": null
   },
   "1359": {
@@ -626,6 +627,9 @@
    "YouTube TV": null,
    "Sony Pictures Core Amazon Channel": null
   },
+  "9426": {
+   "Disney Plus": null
+  },
   "9464": {
    "Amazon Prime Video": null,
    "Philo": null,
@@ -663,6 +667,7 @@
    "Howdy Amazon Channel": null
   },
   "11036": {
+   "fuboTV": "2026-12-01",
    "Philo": null
   },
   "11174": {
@@ -858,7 +863,6 @@
    "Amazon Prime Video": null,
    "Philo": null,
    "AMC+ Amazon Channel": null,
-   "AMC+": null,
    "Shudder": null,
    "Night Flight Plus": null,
    "Shudder Amazon Channel": null,
@@ -923,7 +927,6 @@
   },
   "41050": {
    "HBO Max Amazon Channel": null,
-   "AMC+": null,
    "Criterion Channel": null,
    "HBO Max": null
   },
@@ -1035,12 +1038,10 @@
    "Amazon Prime Video with Ads": null
   },
   "97630": {
-   "Netflix": null,
    "Paramount Plus Premium": null,
    "Paramount Plus Essential": null,
    "Paramount+ Amazon Channel": null,
    "Paramount+ Roku Premium Channel": "2026-11-23",
-   "Netflix Standard with Ads": null,
    "Sony Pictures Core Amazon Channel": null
   },
   "100402": {
@@ -1413,6 +1414,7 @@
    "Cinemax Apple TV channel": null
   },
   "381283": {
+   "Disney Plus": "2026-12-01",
    "fuboTV": null,
    "MGM+ Amazon Channel": null,
    "Philo": null,
@@ -1985,7 +1987,6 @@
   "776797": {
    "Philo": null,
    "AMC+ Amazon Channel": null,
-   "AMC+": null,
    "Shudder": null,
    "Shudder Amazon Channel": null,
    "Shudder Apple TV channel": null
@@ -2140,6 +2141,7 @@
   },
   "975511": {
    "fuboTV": null,
+   "JustWatch TV Plus": "2026-12-01",
    "Paramount+ Amazon Channel": null
   },
   "986056": {
@@ -2151,7 +2153,6 @@
   },
   "994143": {
    "AMC+ Amazon Channel": null,
-   "AMC+": null,
    "Shudder": null,
    "Shudder Amazon Channel": null,
    "Shudder Apple TV channel": null
@@ -2354,8 +2355,8 @@
    "Hulu": null
   },
   "1226863": {
-   "Peacock Premium": null,
-   "Peacock Premium Plus": null
+   "Netflix": "2026-12-01",
+   "Netflix Standard with Ads": "2026-12-01"
   },
   "1233413": {
    "Amazon Prime Video": null,

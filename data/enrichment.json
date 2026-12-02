@@ -169,7 +169,7 @@
         "name": "dramatic"
       }
     ],
-    "providersAt": 1796077663341,
+    "providersAt": 1796194219129,
     "overview": "A sadistic serial rapist and murderer of young women terrorizes a small province in 1980s South Korea. To prevent further crimes, three increasingly desperate detectives with conflicting methods race against time to unravel the violent mind of the killer in a futile effort to solve the case.",
     "tagline": "The worst of them will stay with you... forever.",
     "backdrop": "/6Kn6qW3an3DkPl3MahWemTzrjCt.jpg"
@@ -524,7 +524,7 @@
         "name": "melodramatic"
       }
     ],
-    "providersAt": 1796077663489,
+    "providersAt": 1796194219290,
     "overview": "1930s Korea, in the period of Japanese occupation, a new girl, Sook-hee, is hired as a handmaiden to a Japanese heiress, Hideko, who lives a secluded life on a large countryside estate with her domineering Uncle Kouzuki. But the maid has a secret. She is a pickpocket recruited by a swindler posing as a Japanese Count to help him seduce the Lady to steal her fortune.",
     "tagline": "You're the one being tricked.",
     "backdrop": "/2b3RNXF7ca9bgX8FrjRBYfLnNQC.jpg"
@@ -694,7 +694,7 @@
         "name": "matter of fact"
       }
     ],
-    "providersAt": 1796077663638,
+    "providersAt": 1796194219452,
     "overview": "Based on the true story of would-be Brooklyn bank robbers John Wojtowicz and Salvatore Naturile. Sonny and Sal attempt a bank heist which quickly turns sour and escalates into a hostage situation and stand-off with the police. As Sonny's motives for the robbery are slowly revealed and things become more complicated, the heist turns into a media circus.",
     "tagline": "Anything can happen during the dog days of summer. On August 22nd, 1972, everything did.",
     "backdrop": "/ahqTRP5mPOm3fMO8WjXbHlaF4Mo.jpg"
@@ -845,7 +845,7 @@
     "overview": "After his six-year-old daughter is abducted, a desperate father takes justice into his own hands when he loses faith in the detective leading the investigation, setting both men on a collision course as the search descends into obsession and moral compromise.",
     "tagline": "How far would you go to protect your child?",
     "backdrop": "/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
-    "providersAt": 1796077663786
+    "providersAt": 1796194219611
   },
   "Se7en (1995)": {
     "tmdbId": 807,
@@ -1024,7 +1024,7 @@
         "name": "seven: los siete pecados capitales"
       }
     ],
-    "providersAt": 1796077663935,
+    "providersAt": 1796194219795,
     "overview": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.",
     "tagline": "Gluttony. Greed. Sloth. Envy. Wrath. Pride. Lust.",
     "backdrop": "/i5H7zusQGsysGQ8i6P361Vnr0n2.jpg"
@@ -1164,7 +1164,7 @@
     "overview": "Increasingly overshadowed by her boyfriend's recent rise to fame as a contemporary artist creating sculptures from stolen furniture, Signe hatches a vicious plan to reclaim her rightfully deserved attention within the milieu of Oslo's cultural elite.",
     "tagline": "An unromantic comedy.",
     "backdrop": "/lJXHuyY622HcA0RHJvkeJcvzamK.jpg",
-    "providersAt": 1796077664080
+    "providersAt": 1796194219958
   },
   "Heat (1995)": {
     "tmdbId": 949,
@@ -1359,7 +1359,7 @@
     "overview": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence.",
     "tagline": "A Los Angeles crime saga.",
     "backdrop": "/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
-    "providersAt": 1796077664227
+    "providersAt": 1796194220119
   },
   "Don't Look Now (1973)": {
     "tmdbId": 931,
@@ -1424,6 +1424,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/ivWsU3QtcstImCTOjItsH0SAbNn.jpg",
     "providers": {
       "flatrate": [
+        "MGM Plus Roku Premium Channel",
         "Criterion Channel",
         "MGM Plus"
       ],
@@ -1523,7 +1524,7 @@
     "overview": "While grieving a terrible loss, a married couple meet two mysterious sisters, one of whom gives them a message sent from the afterlife.",
     "tagline": "Pass the warning.",
     "backdrop": "/8qi3gplNf48uLZnne09iiL4OvFG.jpg",
-    "providersAt": 1796077664378
+    "providersAt": 1796194220278
   },
   "There Will Be Blood (2007)": {
     "tmdbId": 7345,
@@ -1777,7 +1778,7 @@
     "overview": "Ruthless silver miner, turned oil prospector, Daniel Plainview, moves to oil-rich California. Using his son to project a trustworthy, family-man image, Plainview cons local landowners into selling him their valuable properties for a pittance. However, local preacher Eli Sunday suspects Plainview's motives and intentions, starting a slow-burning feud that threatens both their lives.",
     "tagline": "There will be greed. There will be vengeance.",
     "backdrop": "/9UAKA6ceZi6TgQwTAAMt7DWwYPI.jpg",
-    "providersAt": 1796077664527
+    "providersAt": 1796194220438
   },
   "Save the Green Planet! (2003)": {
     "tmdbId": 11297,
@@ -1916,7 +1917,7 @@
     "overview": "A young man believes that his country's leaders are actually toxic reptilian aliens sent down to launch a takeover of his beloved Earth. So he decides to abduct them and force the truth out on camera in his basement that doubles as a film studio and torture chamber.",
     "tagline": "I caught a dirty rotten alien.",
     "backdrop": "/1yRIjUeLTyy4A1PLWhg1genlhuY.jpg",
-    "providersAt": 1796077664679
+    "providersAt": 1796194220595
   },
   "Anomalisa (2015)": {
     "tmdbId": 291270,
@@ -2056,7 +2057,7 @@
     "overview": "An inspirational speaker becomes reinvigorated after meeting a lively woman who shakes up his mundane existence.",
     "tagline": "",
     "backdrop": "/xNykrL50OsygNTtFuHCw9U0D3eu.jpg",
-    "providersAt": 1796077664827
+    "providersAt": 1796194220753
   },
   "The Wailing (2016)": {
     "tmdbId": 293670,
@@ -2231,7 +2232,7 @@
         "name": "ambiguous"
       }
     ],
-    "providersAt": 1796077664974,
+    "providersAt": 1796194220916,
     "overview": "A stranger arrives in a little village and soon after a mysterious sickness starts spreading. A policeman is drawn into the incident and is forced to solve the mystery in order to save his daughter.",
     "tagline": "Never be tempted.",
     "backdrop": "/9qxBNfI1QFbiZS62fsgaUd563t2.jpg"
@@ -2418,7 +2419,7 @@
     "overview": "As the host of a literary TV show, Georges begins receiving anonymously filmed videos of his family alongside cryptic, disturbing drawings, but as the tapes become increasingly intimate, they reveal a stalker who has known him for a very long time.",
     "tagline": "Hidden within.",
     "backdrop": "/mOYIUiSdoLWynoZIGDZSAAUZ3ss.jpg",
-    "providersAt": 1796077665121
+    "providersAt": 1796194221076
   },
   "The Vanishing (1988)": {
     "tmdbId": 8740,
@@ -2538,7 +2539,7 @@
     "overview": "Rex and Saskia, a young couple in love, are on vacation when they stop at a busy service station. Saskia is abducted in broad daylight and three years pass with no answers or closure surrounding her disappearance. Rex has nearly given up all hope when he suddenly begins receiving letters from her abductor.",
     "tagline": "Who Has Seen This Woman?",
     "backdrop": "/gcXbxHjkUwLV4HrE2oJcbP7UGTA.jpg",
-    "providersAt": 1796077665268
+    "providersAt": 1796194221237
   },
   "Inside Llewyn Davis (2013)": {
     "tmdbId": 86829,
@@ -2737,7 +2738,7 @@
     "overview": "In Greenwich Village in the early 1960s, gifted but volatile folk musician Llewyn Davis struggles with money, relationships, and his uncertain future.",
     "tagline": "At a crossroads in the music world, where success remains elusive.",
     "backdrop": "/kdkCTC6Cl20TJSf4B1eIJXAFeXl.jpg",
-    "providersAt": 1796077665415
+    "providersAt": 1796194221396
   },
   "Decision to Leave (2022)": {
     "tmdbId": 705996,
@@ -2905,7 +2906,7 @@
     "overview": "From a mountain peak in South Korea, a man plummets to his death. Did he jump, or was he pushed? When detective Hae-joon arrives on the scene, he begins to suspect the dead man’s wife Seo-rae. But as he digs deeper into the investigation, he finds himself trapped in a web of deception and desire.",
     "tagline": "The closer you look, the harder you fall.",
     "backdrop": "/y7efrL5RlIRsGfrhcaiP35V1x2g.jpg",
-    "providersAt": 1796077665564
+    "providersAt": 1796194221558
   },
   "mother! (2017)": {
     "tmdbId": 381283,
@@ -2965,6 +2966,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/fjny9chXPx69ln1LMJxbwi5yHMt.jpg",
     "providers": {
       "flatrate": [
+        "Disney Plus",
         "fuboTV",
         "MGM+ Amazon Channel",
         "Philo",
@@ -3076,7 +3078,7 @@
     "overview": "A couple's relationship is tested when uninvited guests arrive at their home, disrupting their tranquil existence.",
     "tagline": "Seeing is believing.",
     "backdrop": "/2wS8pMZgvzq7kaZb5LHX54poQnA.jpg",
-    "providersAt": 1796077665720
+    "providersAt": 1796194221726
   },
   "Hour of the Wolf (1968)": {
     "tmdbId": 18333,
@@ -9071,7 +9073,7 @@
         "name": "odyssey"
       }
     ],
-    "providersAt": 1796077666642,
+    "providersAt": 1796194222684,
     "overview": "Following the sudden death of his mother, a mild-mannered but anxiety-ridden man confronts his darkest fears as he embarks on an epic odyssey back home.",
     "tagline": "From his darkest fears comes the greatest adventure.",
     "backdrop": "/atvEgnjjXN5QvFDThXVz4nyU9yi.jpg"
@@ -9227,7 +9229,7 @@
         "name": "gloomy"
       }
     ],
-    "providersAt": 1796077680620,
+    "providersAt": 1796194237667,
     "overview": "In May of 2020, a standoff between a small-town sheriff and mayor sparks a powder keg as neighbor is pitted against neighbor in Eddington, New Mexico.",
     "tagline": "Hindsight is 2020.",
     "backdrop": "/znr3SYHph3FtTLpcFTeuMAAJ5mP.jpg"
@@ -9394,7 +9396,7 @@
         "name": "provocative"
       }
     ],
-    "providersAt": 1796077671435,
+    "providersAt": 1796194227813,
     "overview": "During World War I, English officer Thomas Edward 'T.E.' Lawrence sets out to unite and lead the diverse, often warring, Arab tribes to fight the Turks.",
     "tagline": "Nothing is written.",
     "backdrop": "/eULrEMwgXnWmzdowUfegaw2YYgD.jpg"
@@ -9583,7 +9585,7 @@
         "name": "trying to get home"
       }
     ],
-    "providersAt": 1796077670995,
+    "providersAt": 1796194227336,
     "overview": "Desperate to escape his mind-numbing routine, uptown Manhattan office worker Paul Hackett ventures downtown for a hookup with a mystery woman.",
     "tagline": "When it's after midnight in New York City, you don't have to look for love, laughter and trouble. They'll all find you!",
     "backdrop": "/tV2KZZR5JaqTSXiNKowGqQMQtex.jpg"
@@ -10015,7 +10017,7 @@
         "name": "distressing"
       }
     ],
-    "providersAt": 1796077671288,
+    "providersAt": 1796194227654,
     "overview": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory.",
     "tagline": "This is the end...",
     "backdrop": "/49fzLedFVKgGgFChLMuulDJBY1c.jpg"
@@ -18131,7 +18133,7 @@
         "name": "parallel universe"
       }
     ],
-    "providersAt": 1796077669955,
+    "providersAt": 1796194226217,
     "overview": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
     "tagline": "28 days, 6 hours, 42 minutes, 12 seconds... that is when the world will end.",
     "backdrop": "/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg"
@@ -19751,7 +19753,7 @@
         "name": "distressing"
       }
     ],
-    "providersAt": 1796077674755,
+    "providersAt": 1796194231358,
     "overview": "Husband and wife Gabe and Adelaide Wilson take their kids to their beach house expecting to unplug and unwind with friends. But as night descends, their serenity turns to tension and chaos when some shocking visitors arrive uninvited.",
     "tagline": "Watch yourself.",
     "backdrop": "/sC0b8iPUHfZdD8kseLiHw3N8gkp.jpg"
@@ -22456,7 +22458,7 @@
         "name": "metrocolor"
       }
     ],
-    "providersAt": 1796077670256,
+    "providersAt": 1796194226533,
     "overview": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
     "tagline": "An epic drama of adventure and exploration.",
     "backdrop": "/w5IDXtifKntw0ajv2co7jFlTQDM.jpg"
@@ -24162,7 +24164,7 @@
         "name": "teenager"
       }
     ],
-    "providersAt": 1796077685460,
+    "providersAt": 1796194242869,
     "overview": "A year after the murder of her mother, a teenage girl is terrorized by a masked killer who targets her and her friends by using scary movies as part of a deadly game.",
     "tagline": "Someone has taken their love of scary movies one step too far. Solving this mystery is going to be murder.",
     "backdrop": "/4w6nQYAY0eb7B0VVRDXilXcgAUV.jpg"
@@ -24811,7 +24813,7 @@
         "name": "news business"
       }
     ],
-    "providersAt": 1796077685310,
+    "providersAt": 1796194242707,
     "overview": "When Lou Bloom, desperate for work, muscles into the world of L.A. crime journalism, he blurs the line between observer and participant to become the star of his own story. Aiding him in his effort is Nina, a TV-news veteran.",
     "tagline": "The city shines brightest at night.",
     "backdrop": "/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg"
@@ -38574,7 +38576,7 @@
         "name": "based on tv series"
       }
     ],
-    "providersAt": 1796077669509,
+    "providersAt": 1796194225740,
     "overview": "Fresh off an almost career-ending accident, stuntman Colt Seavers has to track down a missing movie star, solve a conspiracy and try to win back the love of his life while still doing his day job.",
     "tagline": "Fall hard.",
     "backdrop": "/2rjI2uXmjitMAaXVO21r9ao7v2j.jpg"
@@ -39688,7 +39690,7 @@
         "name": "revisionist western"
       }
     ],
-    "providersAt": 1796077671879,
+    "providersAt": 1796194228307,
     "overview": "Outlaw Jesse James is rumored to be the 'fastest gun in the West'. An eager recruit into James' notorious gang, Robert Ford eventually grows jealous of the famed outlaw and, when Robert and his brother sense an opportunity to kill James, their murderous action elevates their target to near mythical status.",
     "tagline": "Beyond the myth lies America's greatest betrayal",
     "backdrop": "/3HvQ5PaxwQJEiRSZD5AyVuqEiNn.jpg"
@@ -46732,7 +46734,7 @@
         "name": "conceited"
       }
     ],
-    "providersAt": 1796077683471,
+    "providersAt": 1796194240742,
     "overview": "In the poverty-stricken favelas of Rio de Janeiro in the 1970s, two young men choose different paths. Rocket is a budding photographer who documents the increasing drug-related violence of his neighborhood, while José “Zé” Pequeno is an ambitious drug dealer diving into a dangerous life of crime.",
     "tagline": "If you run, the beast catches you; if you stay, the beast eats you.",
     "backdrop": "/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg"
@@ -46857,7 +46859,7 @@
         "name": "jamaican posse"
       }
     ],
-    "providersAt": 1796077683324,
+    "providersAt": 1796194240583,
     "overview": "A raw urban drama about two friends raised on the dangerous streets of Kingston, Jamaica. Biggs and Wayne take on the \"Shotta\" way of life to survive. As young boys, they begin a life of crime, eventually moving to the US where they begin a ruthless climb from the bottom. They remain bound to each other by their shottas loyalty as they aggressively take control of the Jamaican underworld.",
     "tagline": "Friendship, loyalty & greed.",
     "backdrop": "/yYSaRwOQsX033pxCCjgw04FP1YY.jpg"
@@ -48244,7 +48246,7 @@
         "name": "gladiador"
       }
     ],
-    "providersAt": 1796077672027,
+    "providersAt": 1796194228471,
     "overview": "After the death of Emperor Marcus Aurelius, his devious son takes power and demotes Maximus, one of Rome's most capable generals who Marcus preferred. Eventually, Maximus is forced to become a gladiator and battle to the death against other men for the amusement of paying audiences.",
     "tagline": "What we do in life echoes in eternity.",
     "backdrop": "/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg"
@@ -55124,7 +55126,7 @@
         "name": "world‑saving mission"
       }
     ],
-    "providersAt": 1796077673865,
+    "providersAt": 1796194230400,
     "overview": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
     "tagline": "Look up.",
     "backdrop": "/yRBc6WY3r1Fz5Cjd6DhSvzqunED.jpg"
@@ -60627,7 +60629,7 @@
         "name": "harsh"
       }
     ],
-    "providersAt": 1796077673413,
+    "providersAt": 1796194229918,
     "overview": "A reunion between two estranged sisters gets cut short by the rise of flesh-possessing demons, thrusting them into a primal battle for survival as they face the most nightmarish version of family imaginable.",
     "tagline": "Mommy loves you to death.",
     "backdrop": "/7bWxAsNPv9CXHOhZbJVlj2KxgfP.jpg"
@@ -60769,7 +60771,7 @@
         "name": "whimsical"
       }
     ],
-    "providersAt": 1796077673570,
+    "providersAt": 1796194230077,
     "overview": "Mia, a drug addict, is determined to kick the habit. To that end, she asks her brother, David, his girlfriend, Natalie and their friends Olivia and Eric to accompany her to their family's remote forest cabin to help her through withdrawal. Eric finds a mysterious Book of the Dead at the cabin and reads aloud from it, awakening an ancient demon. All hell breaks loose when the malevolent entity possesses Mia.",
     "tagline": "The most terrifying film you will ever experience.",
     "backdrop": "/6RDgtEBzjuF7W25DVziXRABchpX.jpg"
@@ -61235,7 +61237,7 @@
         "name": "comforting"
       }
     ],
-    "providersAt": 1796077675088,
+    "providersAt": 1796194231685,
     "overview": "After the unexpected death of the Pope, Cardinal Lawrence is tasked with managing the covert and ancient ritual of electing a new one. Sequestered in the Vatican with the Catholic Church’s most powerful leaders until the process is complete, Lawrence finds himself at the center of a conspiracy that could lead to its downfall.",
     "tagline": "What happens behind these walls will change everything.",
     "backdrop": "/eZzNdjNDvaSoyywy9ICg2UmFwul.jpg"
@@ -63878,7 +63880,7 @@
       "metacritic": 46,
       "imdb": 6
     },
-    "providersAt": 1796077670553,
+    "providersAt": 1796194226853,
     "overview": "Theseus is a mortal man chosen by Zeus to lead the fight against the ruthless King Hyperion, who is on a rampage across Greece to obtain a weapon that can destroy humanity.",
     "tagline": "The Gods need a hero.",
     "backdrop": "/vbcUqIQZl7q7O2op2NT0ZqTLXxH.jpg"
@@ -64239,7 +64241,7 @@
       "metacritic": 50,
       "imdb": 7
     },
-    "providersAt": 1796077670102,
+    "providersAt": 1796194226376,
     "overview": "John Constantine has literally been to Hell and back. When he teams up with a policewoman to solve the mysterious suicide of her twin sister, their investigation takes them through the world of demons and angels that exists beneath the landscape of contemporary Los Angeles.",
     "tagline": "Hell wants him. Heaven won't take him. Earth needs him.",
     "backdrop": "/x3YFn10ehQKMRIJwIfiDAX8S9Xt.jpg"
@@ -64375,7 +64377,7 @@
       "metacritic": 85,
       "imdb": 6.7
     },
-    "providersAt": 1796077669808,
+    "providersAt": 1796194226060,
     "overview": "When intelligence agent Kathryn Woodhouse is suspected of betraying the nation, her husband – also a legendary agent – faces the ultimate test of whether to be loyal to his marriage, or his country.",
     "tagline": "It takes a spy to hunt a spy.",
     "backdrop": "/gxO51FVgADhYGGnnRPIlutVqb30.jpg"
@@ -64663,7 +64665,7 @@
       "metacritic": 49,
       "imdb": 6.5
     },
-    "providersAt": 1796077669653,
+    "providersAt": 1796194225901,
     "overview": "When a shadowy CIA agent uncovers damning agency secrets, he's hunted across the globe by a sociopathic rogue operative who's put a bounty on his head.",
     "tagline": "",
     "backdrop": "/2u1YBNBlSwvBReyvI7i5z5ykQXP.jpg"
@@ -64778,7 +64780,7 @@
       "metacritic": null,
       "imdb": 7.9
     },
-    "providersAt": 1796077669070,
+    "providersAt": 1796194225256,
     "overview": "As Agnes slowly dies of cancer, her sisters are so immersed in their own psychic pains that they are unable to offer her the support she needs.",
     "tagline": "Four women dressed in white in a mansion painted red... haunted by whispers and cries.",
     "backdrop": "/xmLgdb0yDBXa7Dlo3aCzjhjCkuE.jpg"
@@ -64878,7 +64880,6 @@
       "flatrate": [
         "Philo",
         "AMC+ Amazon Channel",
-        "AMC+",
         "Shudder",
         "Shudder Amazon Channel",
         "Shudder Apple TV channel"
@@ -64899,7 +64900,7 @@
       "metacritic": 68,
       "imdb": 6.5
     },
-    "providersAt": 1796077668923,
+    "providersAt": 1796194225097,
     "overview": "A young couple is pushed to the limits of sanity as they attempt to be reunited amid the chaos of a pandemic outbreak. The streets erupt into violence and depravity, as those infected are driven to enact the most cruel and ghastly things imaginable.",
     "tagline": "It feels...wonderful...",
     "backdrop": "/1McO40rFBnUSz0EB2EwYQlUv9LV.jpg"
@@ -65261,7 +65262,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/10681-wall-e/watch?locale=US",
-    "providersAt": 1796077666017,
+    "providersAt": 1796194222043,
     "region": "US",
     "scores": {
       "rt": 95,
@@ -65386,7 +65387,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/11655-cronos/watch?locale=US",
-    "providersAt": 1796077666164,
+    "providersAt": 1796194222201,
     "region": "US",
     "scores": {
       "rt": 88,
@@ -65559,7 +65560,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/406-la-haine/watch?locale=US",
-    "providersAt": 1796077666342,
+    "providersAt": 1796194222360,
     "region": "US",
     "scores": {
       "rt": 96,
@@ -65708,7 +65709,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/660120-verdens-verste-menneske/watch?locale=US",
-    "providersAt": 1796077666490,
+    "providersAt": 1796194222521,
     "region": "US",
     "scores": {
       "rt": 96,
@@ -65829,7 +65830,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1429348-l-etranger/watch?locale=US",
-    "providersAt": 1796077666790,
+    "providersAt": 1796194222845,
     "region": "US",
     "scores": {
       "rt": 91,
@@ -65980,7 +65981,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/11368-blood-simple/watch?locale=US",
-    "providersAt": 1796077666949,
+    "providersAt": 1796194223003,
     "region": "US",
     "scores": {
       "rt": 94,
@@ -66073,7 +66074,7 @@
       "buy": []
     },
     "providersLink": "https://www.themoviedb.org/movie/27371-crimes-of-the-future/watch?locale=US",
-    "providersAt": 1796077667098,
+    "providersAt": 1796194223164,
     "region": "US",
     "scores": {
       "rt": 60,
@@ -66203,7 +66204,6 @@
         "Amazon Prime Video",
         "Philo",
         "AMC+ Amazon Channel",
-        "AMC+",
         "Shudder",
         "Night Flight Plus",
         "Shudder Amazon Channel",
@@ -66226,7 +66226,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/29437-rabid/watch?locale=US",
-    "providersAt": 1796077667429,
+    "providersAt": 1796194223491,
     "region": "US",
     "scores": {
       "rt": 78,
@@ -66357,7 +66357,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/48231-a-dangerous-method/watch?locale=US",
-    "providersAt": 1796077667575,
+    "providersAt": 1796194223651,
     "region": "US",
     "scores": {
       "rt": 78,
@@ -66501,7 +66501,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/49014-cosmopolis/watch?locale=US",
-    "providersAt": 1796077667724,
+    "providersAt": 1796194223808,
     "region": "US",
     "scores": {
       "rt": 67,
@@ -66649,7 +66649,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/11336-the-dead-zone/watch?locale=US",
-    "providersAt": 1796077667871,
+    "providersAt": 1796194223970,
     "region": "US",
     "scores": {
       "rt": 89,
@@ -66771,7 +66771,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/28942-the-brood/watch?locale=US",
-    "providersAt": 1796077668040,
+    "providersAt": 1796194224129,
     "region": "US",
     "scores": {
       "rt": 84,
@@ -66890,7 +66890,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1946-existenz/watch?locale=US",
-    "providersAt": 1796077668189,
+    "providersAt": 1796194224291,
     "region": "US",
     "scores": {
       "rt": 77,
@@ -67019,7 +67019,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/9538-scanners/watch?locale=US",
-    "providersAt": 1796077668336,
+    "providersAt": 1796194224452,
     "region": "US",
     "scores": {
       "rt": 69,
@@ -67198,7 +67198,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/59-a-history-of-violence/watch?locale=US",
-    "providersAt": 1796077668482,
+    "providersAt": 1796194224613,
     "region": "US",
     "scores": {
       "rt": 88,
@@ -67383,7 +67383,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/837-videodrome/watch?locale=US",
-    "providersAt": 1796077668626,
+    "providersAt": 1796194224775,
     "region": "US",
     "scores": {
       "rt": 83,
@@ -67554,7 +67554,9 @@
     "tmdbRating": 7.449,
     "poster": "https://image.tmdb.org/t/p/w342/8gZWMhJHRvaXdXsNhERtqNHYpH3.jpg",
     "providers": {
-      "flatrate": [],
+      "flatrate": [
+        "Disney Plus"
+      ],
       "rent": [
         "Amazon Video",
         "Apple TV Store",
@@ -67571,7 +67573,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/9426-the-fly/watch?locale=US",
-    "providersAt": 1796077668774,
+    "providersAt": 1796194224936,
     "region": "US",
     "scores": {
       "rt": 82,
@@ -67804,7 +67806,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1275779-disclosure-day/watch?locale=US",
-    "providersAt": 1796077669216,
+    "providersAt": 1796194225417,
     "region": "US",
     "scores": {
       "rt": 79,
@@ -67940,6 +67942,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/rNzQyW4f8B8cQeg7Dgj3n6eT5k9.jpg",
     "providers": {
       "flatrate": [
+        "fuboTV",
         "Philo"
       ],
       "rent": [
@@ -67959,7 +67962,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/11036-the-notebook/watch?locale=US",
-    "providersAt": 1796077669362,
+    "providersAt": 1796194225581,
     "region": "US",
     "scores": {
       "rt": 55,
@@ -68120,7 +68123,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US",
-    "providersAt": 1796077670405,
+    "providersAt": 1796194226692,
     "region": "US",
     "scores": {
       "rt": 57,
@@ -68289,7 +68292,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1469342-her-private-hell/watch?locale=US",
-    "providersAt": 1796077670702,
+    "providersAt": 1796194227015,
     "region": "US",
     "scores": {
       "rt": 40,
@@ -68415,7 +68418,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1226699-the-wrong-girls/watch?locale=US",
-    "providersAt": 1796077670850,
+    "providersAt": 1796194227176,
     "region": "US",
     "scores": {
       "rt": 62,
@@ -68598,7 +68601,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/36095-kiyua/watch?locale=US",
-    "providersAt": 1796077671142,
+    "providersAt": 1796194227492,
     "region": "US",
     "scores": {
       "rt": 94,
@@ -68759,7 +68762,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/46738-incendies/watch?locale=US",
-    "providersAt": 1796077671584,
+    "providersAt": 1796194227984,
     "region": "US",
     "scores": {
       "rt": 91,
@@ -68931,7 +68934,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/14784-the-fall/watch?locale=US",
-    "providersAt": 1796077671734,
+    "providersAt": 1796194228146,
     "region": "US",
     "scores": {
       "rt": 64,
@@ -69029,6 +69032,7 @@
     "providers": {
       "flatrate": [
         "fuboTV",
+        "JustWatch TV Plus",
         "Paramount+ Amazon Channel"
       ],
       "rent": [
@@ -69047,7 +69051,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/975511-the-return/watch?locale=US",
-    "providersAt": 1796077672175,
+    "providersAt": 1796194228630,
     "region": "US",
     "scores": {
       "rt": 78,
@@ -69190,7 +69194,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1337592-erupcja/watch?locale=US",
-    "providersAt": 1796077672322,
+    "providersAt": 1796194228792,
     "region": "US",
     "scores": {
       "rt": 82,
@@ -69306,7 +69310,6 @@
     "providers": {
       "flatrate": [
         "AMC+ Amazon Channel",
-        "AMC+",
         "Shudder",
         "Shudder Amazon Channel",
         "Shudder Apple TV channel"
@@ -69327,7 +69330,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/994143-skinamarink/watch?locale=US",
-    "providersAt": 1796077672469,
+    "providersAt": 1796194228952,
     "region": "US",
     "scores": {
       "rt": 72,
@@ -69518,7 +69521,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/426-vertigo/watch?locale=US",
-    "providersAt": 1796077672615,
+    "providersAt": 1796194229114,
     "region": "US",
     "scores": {
       "rt": 94,
@@ -69675,7 +69678,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1047020-the-last-stop-in-yuma-county/watch?locale=US",
-    "providersAt": 1796077672792,
+    "providersAt": 1796194229272,
     "region": "US",
     "scores": {
       "rt": 97,
@@ -69791,7 +69794,7 @@
       "buy": []
     },
     "providersLink": null,
-    "providersAt": 1796077672938,
+    "providersAt": 1796194229432,
     "region": "US",
     "scores": {
       "rt": null,
@@ -70032,7 +70035,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/766-army-of-darkness/watch?locale=US",
-    "providersAt": 1796077673085,
+    "providersAt": 1796194229592,
     "region": "US",
     "scores": {
       "rt": 68,
@@ -70217,7 +70220,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/765-evil-dead-ii/watch?locale=US",
-    "providersAt": 1796077673263,
+    "providersAt": 1796194229755,
     "region": "US",
     "scores": {
       "rt": 89,
@@ -70384,7 +70387,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/764-the-evil-dead/watch?locale=US",
-    "providersAt": 1796077673717,
+    "providersAt": 1796194230239,
     "region": "US",
     "scores": {
       "rt": 85,
@@ -70522,7 +70525,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/49797-agmaleul-boassda/watch?locale=US",
-    "providersAt": 1796077674014,
+    "providersAt": 1796194230561,
     "region": "US",
     "scores": {
       "rt": 83,
@@ -70686,7 +70689,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/592-the-conversation/watch?locale=US",
-    "providersAt": 1796077674164,
+    "providersAt": 1796194230720,
     "region": "US",
     "scores": {
       "rt": 94,
@@ -70860,7 +70863,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/37707-splice/watch?locale=US",
-    "providersAt": 1796077674310,
+    "providersAt": 1796194230875,
     "region": "US",
     "scores": {
       "rt": 75,
@@ -71055,7 +71058,7 @@
       "buy": []
     },
     "providersLink": null,
-    "providersAt": 1796077674462,
+    "providersAt": 1796194231034,
     "region": "US",
     "scores": {
       "rt": null,
@@ -71208,7 +71211,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/7299-equilibrium/watch?locale=US",
-    "providersAt": 1796077674608,
+    "providersAt": 1796194231200,
     "region": "US",
     "scores": {
       "rt": 40,
@@ -71428,7 +71431,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1154538-nirvanna-the-band-the-show-the-movie/watch?locale=US",
-    "providersAt": 1796077674903,
+    "providersAt": 1796194231521,
     "region": "US",
     "scores": {
       "rt": 95,
@@ -71627,7 +71630,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/30497-the-texas-chain-saw-massacre/watch?locale=US",
-    "providersAt": 1796077675233,
+    "providersAt": 1796194231845,
     "region": "US",
     "scores": {
       "rt": 85,
@@ -71806,7 +71809,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/27324-hui-lu/watch?locale=US",
-    "providersAt": 1796077675379,
+    "providersAt": 1796194232003,
     "region": "US",
     "scores": {
       "rt": 76,
@@ -71981,7 +71984,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1212763-evil-dead-burn/watch?locale=US",
-    "providersAt": 1796077675556,
+    "providersAt": 1796194232162,
     "region": "US",
     "scores": {
       "rt": 70,
@@ -72142,7 +72145,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1579-apocalypto/watch?locale=US",
-    "providersAt": 1796077675705,
+    "providersAt": 1796194232319,
     "region": "US",
     "scores": {
       "rt": 65,
@@ -72321,7 +72324,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/122081-spring-breakers/watch?locale=US",
-    "providersAt": 1796077675853,
+    "providersAt": 1796194232481,
     "region": "US",
     "scores": {
       "rt": 67,
@@ -72472,8 +72475,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
     "providers": {
       "flatrate": [
-        "Peacock Premium",
-        "Peacock Premium Plus"
+        "Netflix",
+        "Netflix Standard with Ads"
       ],
       "rent": [
         "Amazon Video",
@@ -72492,7 +72495,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1226863-the-super-mario-galaxy-movie/watch?locale=US",
-    "providersAt": 1796077676029,
+    "providersAt": 1796194232643,
     "region": "US",
     "scores": {
       "rt": 42,
@@ -72651,7 +72654,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/228967-the-interview/watch?locale=US",
-    "providersAt": 1796077676177,
+    "providersAt": 1796194232802,
     "region": "US",
     "scores": {
       "rt": 51,
@@ -72768,7 +72771,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/6396-slc-punk/watch?locale=US",
-    "providersAt": 1796077676324,
+    "providersAt": 1796194232965,
     "region": "US",
     "scores": {
       "rt": 65,
@@ -72923,7 +72926,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/9470-gong-fu/watch?locale=US",
-    "providersAt": 1796077676472,
+    "providersAt": 1796194233139,
     "region": "US",
     "scores": {
       "rt": 90,
@@ -73087,7 +73090,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/100-lock-stock-and-two-smoking-barrels/watch?locale=US",
-    "providersAt": 1796077676645,
+    "providersAt": 1796194233300,
     "region": "US",
     "scores": {
       "rt": 75,
@@ -73271,7 +73274,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/107-snatch/watch?locale=US",
-    "providersAt": 1796077676791,
+    "providersAt": 1796194233459,
     "region": "US",
     "scores": {
       "rt": 74,
@@ -73322,7 +73325,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/462390-procesul/watch?locale=US",
-    "providersAt": 1796077676942,
+    "providersAt": 1796194233621,
     "region": "US",
     "overview": "Mihai Moldoveanu, a former Romanian army officer, was sentenced to 25 years behind bars for a crime he claims he did not commit. Following a long series of attempts to prove his innocence, the European Court of Human Rights ruled in Moldoveanu's favor in June 2012. The documentary follows him after his provisional release and focuses on the referral of the case and the consequences of the new sentence, giving the viewer the role of a juror in a complicated and controversial lawsuit.",
     "tagline": "",
@@ -73450,7 +73453,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/290-barton-fink/watch?locale=US",
-    "providersAt": 1796077677090,
+    "providersAt": 1796194233806,
     "region": "US",
     "scores": {
       "rt": 90,
@@ -73610,7 +73613,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/270487-hail-caesar/watch?locale=US",
-    "providersAt": 1796077677236,
+    "providersAt": 1796194233966,
     "region": "US",
     "scores": {
       "rt": 86,
@@ -73731,7 +73734,7 @@
       "buy": []
     },
     "providersLink": null,
-    "providersAt": 1796077677380,
+    "providersAt": 1796194234122,
     "region": "US",
     "scores": {
       "rt": null,
@@ -73893,7 +73896,7 @@
       "buy": []
     },
     "providersLink": null,
-    "providersAt": 1796077677527,
+    "providersAt": 1796194234282,
     "region": "US",
     "scores": {
       "rt": null,
@@ -74013,7 +74016,7 @@
       "buy": []
     },
     "providersLink": null,
-    "providersAt": 1796077677674,
+    "providersAt": 1796194234460,
     "region": "US",
     "scores": {
       "rt": null,
@@ -74109,7 +74112,7 @@
       "buy": []
     },
     "providersLink": null,
-    "providersAt": 1796077677819,
+    "providersAt": 1796194234621,
     "region": "US",
     "scores": {
       "rt": null,
@@ -74309,7 +74312,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/68-brazil/watch?locale=US",
-    "providersAt": 1796077677965,
+    "providersAt": 1796194234781,
     "region": "US",
     "scores": {
       "rt": 98,
@@ -74500,7 +74503,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/78-blade-runner/watch?locale=US",
-    "providersAt": 1796077678112,
+    "providersAt": 1796194234940,
     "region": "US",
     "scores": {
       "rt": 89,
@@ -74662,7 +74665,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/570670-the-invisible-man/watch?locale=US",
-    "providersAt": 1796077678261,
+    "providersAt": 1796194235097,
     "region": "US",
     "scores": {
       "rt": null,
@@ -74779,7 +74782,6 @@
     "providers": {
       "flatrate": [
         "HBO Max Amazon Channel",
-        "AMC+",
         "Criterion Channel",
         "HBO Max"
       ],
@@ -74795,7 +74797,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/41050-la-notte/watch?locale=US",
-    "providersAt": 1796077678409,
+    "providersAt": 1796194235257,
     "region": "US",
     "scores": {
       "rt": 84,
@@ -75010,7 +75012,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/95-armageddon/watch?locale=US",
-    "providersAt": 1796077678554,
+    "providersAt": 1796194235423,
     "region": "US",
     "scores": {
       "rt": 42,
@@ -75173,7 +75175,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/8656-deep-impact/watch?locale=US",
-    "providersAt": 1796077678709,
+    "providersAt": 1796194235585,
     "region": "US",
     "scores": {
       "rt": 45,
@@ -75346,7 +75348,6 @@
     "poster": "https://image.tmdb.org/t/p/w342/wnUAcUrMRGPPZUDroLeZhSjLkuu.jpg",
     "providers": {
       "flatrate": [
-        "fuboTV",
         "MGM+ Amazon Channel",
         "Paramount Plus Essential",
         "Philo",
@@ -75369,7 +75370,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/644-a-i-artificial-intelligence/watch?locale=US",
-    "providersAt": 1796077678855,
+    "providersAt": 1796194235747,
     "region": "US",
     "scores": {
       "rt": 76,
@@ -75527,6 +75528,7 @@
     "providers": {
       "flatrate": [
         "Amazon Prime Video",
+        "Disney Plus",
         "Amazon Prime Video with Ads"
       ],
       "rent": [
@@ -75543,7 +75545,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1272-sunshine/watch?locale=US",
-    "providersAt": 1796077679004,
+    "providersAt": 1796194235908,
     "region": "US",
     "scores": {
       "rt": 77,
@@ -75713,7 +75715,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1368166-the-housemaid/watch?locale=US",
-    "providersAt": 1796077679150,
+    "providersAt": 1796194236067,
     "region": "US",
     "scores": {
       "rt": 74,
@@ -75881,7 +75883,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/639988-eojjeolsugaeobsda/watch?locale=US",
-    "providersAt": 1796077679295,
+    "providersAt": 1796194236224,
     "region": "US",
     "scores": {
       "rt": 97,
@@ -75991,7 +75993,7 @@
       "buy": []
     },
     "providersLink": "https://www.themoviedb.org/movie/1290159-a-house-of-dynamite/watch?locale=US",
-    "providersAt": 1796077679443,
+    "providersAt": 1796194236381,
     "region": "US",
     "scores": {
       "rt": 75,
@@ -76161,7 +76163,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1218925-ju-chang-ban-chiensoman-reze-pian/watch?locale=US",
-    "providersAt": 1796077679592,
+    "providersAt": 1796194236541,
     "region": "US",
     "scores": {
       "rt": 96,
@@ -76312,7 +76314,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1042834-eden/watch?locale=US",
-    "providersAt": 1796077679738,
+    "providersAt": 1796194236701,
     "region": "US",
     "scores": {
       "rt": null,
@@ -76484,7 +76486,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1088166-relay/watch?locale=US",
-    "providersAt": 1796077679883,
+    "providersAt": 1796194236859,
     "region": "US",
     "scores": {
       "rt": 82,
@@ -76657,7 +76659,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/68730-silence/watch?locale=US",
-    "providersAt": 1796077680032,
+    "providersAt": 1796194237021,
     "region": "US",
     "scores": {
       "rt": 83,
@@ -76797,7 +76799,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/760329-the-smashing-machine/watch?locale=US",
-    "providersAt": 1796077680178,
+    "providersAt": 1796194237181,
     "region": "US",
     "scores": {
       "rt": 71,
@@ -76966,7 +76968,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1381-the-fountain/watch?locale=US",
-    "providersAt": 1796077680326,
+    "providersAt": 1796194237341,
     "region": "US",
     "scores": {
       "rt": 52,
@@ -77057,7 +77059,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1435103-blood-in-them-hills/watch?locale=US",
-    "providersAt": 1796077680471,
+    "providersAt": 1796194237504,
     "region": "US",
     "scores": {
       "rt": null,
@@ -77180,7 +77182,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1246215-re-creation/watch?locale=US",
-    "providersAt": 1796077680767,
+    "providersAt": 1796194237827,
     "region": "US",
     "scores": {
       "rt": 72,
@@ -77275,7 +77277,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1257868-couples-weekend/watch?locale=US",
-    "providersAt": 1796077680913,
+    "providersAt": 1796194237987,
     "region": "US",
     "scores": {
       "rt": 50,
@@ -77363,7 +77365,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1290792-one-spoon-of-chocolate/watch?locale=US",
-    "providersAt": 1796077681059,
+    "providersAt": 1796194238150,
     "region": "US",
     "scores": {
       "rt": null,
@@ -77523,7 +77525,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1130022-sovereign/watch?locale=US",
-    "providersAt": 1796077681206,
+    "providersAt": 1796194238307,
     "region": "US",
     "scores": {
       "rt": 95,
@@ -77632,7 +77634,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1260794-resurrection-road/watch?locale=US",
-    "providersAt": 1796077681352,
+    "providersAt": 1796194238465,
     "region": "US",
     "scores": {
       "rt": null,
@@ -77777,7 +77779,7 @@
       "buy": []
     },
     "providersLink": "https://www.themoviedb.org/movie/668489-havoc/watch?locale=US",
-    "providersAt": 1796077681526,
+    "providersAt": 1796194238625,
     "region": "US",
     "scores": {
       "rt": 64,
@@ -77893,7 +77895,7 @@
       "buy": []
     },
     "providersLink": null,
-    "providersAt": 1796077681817,
+    "providersAt": 1796194238970,
     "region": "US",
     "scores": {
       "rt": null,
@@ -78045,7 +78047,7 @@
       "buy": []
     },
     "providersLink": "https://www.themoviedb.org/movie/777443-the-electric-state/watch?locale=US",
-    "providersAt": 1796077681964,
+    "providersAt": 1796194239132,
     "region": "US",
     "scores": {
       "rt": 14,
@@ -78272,7 +78274,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1159831-the-bride/watch?locale=US",
-    "providersAt": 1796077682109,
+    "providersAt": 1796194239294,
     "region": "US",
     "scores": {
       "rt": 57,
@@ -78439,7 +78441,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/541671-ballerina/watch?locale=US",
-    "providersAt": 1796077682286,
+    "providersAt": 1796194239452,
     "region": "US",
     "scores": {
       "rt": null,
@@ -78557,7 +78559,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/604685-den-of-thieves-2-pantera/watch?locale=US",
-    "providersAt": 1796077682435,
+    "providersAt": 1796194239609,
     "region": "US",
     "scores": {
       "rt": 63,
@@ -78755,7 +78757,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1140535-presence/watch?locale=US",
-    "providersAt": 1796077682582,
+    "providersAt": 1796194239766,
     "region": "US",
     "scores": {
       "rt": 87,
@@ -78885,7 +78887,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/624788-black-bear/watch?locale=US",
-    "providersAt": 1796077682727,
+    "providersAt": 1796194239926,
     "region": "US",
     "scores": {
       "rt": 89,
@@ -79073,7 +79075,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/558449-gladiator-ii/watch?locale=US",
-    "providersAt": 1796077682873,
+    "providersAt": 1796194240085,
     "region": "US",
     "scores": {
       "rt": 70,
@@ -79201,7 +79203,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/44629-animal-kingdom/watch?locale=US",
-    "providersAt": 1796077683024,
+    "providersAt": 1796194240262,
     "region": "US",
     "scores": {
       "rt": 94,
@@ -79421,12 +79423,10 @@
     "poster": "https://image.tmdb.org/t/p/w342/wNSdSSxowM3WIqmPJNg3RagYbwP.jpg",
     "providers": {
       "flatrate": [
-        "Netflix",
         "Paramount Plus Premium",
         "Paramount Plus Essential",
         "Paramount+ Amazon Channel",
         "Paramount+ Roku Premium Channel",
-        "Netflix Standard with Ads",
         "Sony Pictures Core Amazon Channel"
       ],
       "rent": [
@@ -79448,7 +79448,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/97630-zero-dark-thirty/watch?locale=US",
-    "providersAt": 1796077683173,
+    "providersAt": 1796194240422,
     "region": "US",
     "scores": {
       "rt": 91,
@@ -79654,7 +79654,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/1182047-the-apprentice/watch?locale=US",
-    "providersAt": 1796077683619,
+    "providersAt": 1796194240904,
     "region": "US",
     "scores": {
       "rt": 83,
@@ -79829,7 +79829,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/335-c-era-una-volta-il-west/watch?locale=US",
-    "providersAt": 1796077683770,
+    "providersAt": 1796194241066,
     "region": "US",
     "scores": {
       "rt": 96,
@@ -80036,7 +80036,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/429-il-buono-il-brutto-il-cattivo/watch?locale=US",
-    "providersAt": 1796077683916,
+    "providersAt": 1796194241223,
     "region": "US",
     "scores": {
       "rt": 97,
@@ -80179,7 +80179,7 @@
       "buy": []
     },
     "providersLink": "https://www.themoviedb.org/movie/875828-peaky-blinders-the-immortal-man/watch?locale=US",
-    "providersAt": 1796077684063,
+    "providersAt": 1796194241381,
     "region": "US",
     "scores": {
       "rt": 90,
@@ -80348,7 +80348,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/14537-qie-fu/watch?locale=US",
-    "providersAt": 1796077684212,
+    "providersAt": 1796194241564,
     "region": "US",
     "scores": {
       "rt": 100,
@@ -80501,7 +80501,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/398818-call-me-by-your-name/watch?locale=US",
-    "providersAt": 1796077684362,
+    "providersAt": 1796194241726,
     "region": "US",
     "scores": {
       "rt": 95,
@@ -80686,7 +80686,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/238-the-godfather/watch?locale=US",
-    "providersAt": 1796077684520,
+    "providersAt": 1796194241908,
     "region": "US",
     "scores": {
       "rt": 97,
@@ -80862,7 +80862,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/917496-beetlejuice-beetlejuice/watch?locale=US",
-    "providersAt": 1796077684716,
+    "providersAt": 1796194242067,
     "region": "US",
     "scores": {
       "rt": 76,
@@ -81016,7 +81016,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/331482-little-women/watch?locale=US",
-    "providersAt": 1796077684863,
+    "providersAt": 1796194242235,
     "region": "US",
     "scores": {
       "rt": 95,
@@ -81204,7 +81204,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/194-le-fabuleux-destin-d-amelie-poulain/watch?locale=US",
-    "providersAt": 1796077685016,
+    "providersAt": 1796194242395,
     "region": "US",
     "scores": {
       "rt": 90,
@@ -81402,7 +81402,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/185-a-clockwork-orange/watch?locale=US",
-    "providersAt": 1796077685163,
+    "providersAt": 1796194242551,
     "region": "US",
     "scores": {
       "rt": 83,
@@ -81529,7 +81529,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/9613-spider/watch?locale=US",
-    "providersAt": 1796077667246,
+    "providersAt": 1796194223330,
     "region": "US",
     "scores": {
       "rt": 84,
@@ -81687,7 +81687,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/931349-ash/watch?locale=US",
-    "providersAt": 1796077681672,
+    "providersAt": 1796194238787,
     "region": "US",
     "scores": {
       "rt": 71,
@@ -102895,7 +102895,7 @@
       ]
     },
     "providersLink": "https://www.themoviedb.org/movie/13363-the-man-from-earth/watch?locale=US",
-    "providersAt": 1796077665869,
+    "providersAt": 1796194221883,
     "region": "US",
     "scores": {
       "rt": 100,
