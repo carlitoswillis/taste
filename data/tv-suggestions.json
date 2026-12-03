@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T06:53:52.408Z",
+  "generated": "2026-12-03T11:31:06.898Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -186,8 +186,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.75,
-      "votes": 1094,
+      "tmdbRating": 7.753,
+      "votes": 1096,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -335,8 +335,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.582,
-      "votes": 5789,
+      "tmdbRating": 8.581,
+      "votes": 5791,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -349,7 +349,7 @@
       "genres": [
         "Comedy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
       "providers": {
         "flatrate": [
           "Disney Plus",
@@ -371,7 +371,7 @@
       "title": "The Rehearsal",
       "year": 2022,
       "tmdbId": 204284,
-      "tmdbRating": 7.967,
+      "tmdbRating": 8,
       "votes": 307,
       "score": 4.2,
       "rank": 11,
@@ -665,8 +665,8 @@
       "title": "Blue Mountain State",
       "year": 2010,
       "tmdbId": 31941,
-      "tmdbRating": 7.571,
-      "votes": 492,
+      "tmdbRating": 7.572,
+      "votes": 493,
       "score": 2.16,
       "rank": 19,
       "creators": [
@@ -766,7 +766,7 @@
       "year": 2018,
       "tmdbId": 73375,
       "tmdbRating": 7.666,
-      "votes": 1956,
+      "votes": 1959,
       "score": 1.92,
       "rank": 22,
       "creators": [

@@ -57,10 +57,12 @@
    "Netflix": null,
    "Paramount Plus Premium": null,
    "Paramount Plus Essential": null,
+   "Peacock Premium": "2026-12-03",
    "Paramount+ Amazon Channel": null,
    "Kanopy": null,
    "YouTube TV": null,
-   "Netflix Standard with Ads": null
+   "Netflix Standard with Ads": null,
+   "Peacock Premium Plus": "2026-12-03"
   },
   "103": {
    "Sony Pictures Core Amazon Channel": null
@@ -123,9 +125,7 @@
   },
   "185": {
    "HBO Max Amazon Channel": null,
-   "Cinemax Amazon Channel": null,
-   "HBO Max": null,
-   "Cinemax Apple TV channel": null
+   "HBO Max": null
   },
   "218": {
    "HBO Max Amazon Channel": null,
@@ -220,6 +220,9 @@
    "fuboTV": null,
    "MGM+ Amazon Channel": null,
    "Philo": null,
+   "AMC Plus Apple TV channel": "2026-12-03",
+   "AMC+ Amazon Channel": "2026-12-03",
+   "AMC+": "2026-12-03",
    "MGM Plus Roku Premium Channel": null,
    "MGM Plus": null
   },
@@ -264,8 +267,7 @@
   },
   "561": {
    "HBO Max Amazon Channel": null,
-   "HBO Max": null,
-   "ViX Premium Amazon Channel": "2026-11-09"
+   "HBO Max": null
   },
   "578": {
    "Peacock Premium": null,
@@ -315,10 +317,8 @@
    "Peacock Premium Plus": null
   },
   "644": {
-   "MGM+ Amazon Channel": "2026-11-09",
    "Paramount Plus Essential": null,
-   "Philo": "2026-11-09",
-   "MGM Plus": null
+   "Philo": "2026-11-09"
   },
   "652": {
    "Philo": null,
@@ -380,9 +380,11 @@
    "MGM Plus": null,
    "Paramount+ Roku Premium Channel": null
   },
+  "764": {
+   "Sony Pictures Core Amazon Channel": null
+  },
   "765": {
-   "HBO Max Amazon Channel": null,
-   "HBO Max": null,
+   "Lionsgate+ Amazon Channel": "2026-12-03",
    "IndieFlix Shorts Amazon Channel": null
   },
   "771": {
@@ -399,8 +401,7 @@
   "807": {
    "fuboTV": null,
    "Paramount Plus Premium": null,
-   "Paramount Plus Essential": null,
-   "Criterion Channel": "2026-11-23"
+   "Paramount Plus Essential": null
   },
   "808": {
    "Peacock Premium": null,
@@ -416,13 +417,12 @@
    "Hulu": null
   },
   "931": {
+   "MGM+ Amazon Channel": "2026-12-03",
+   "Philo": "2026-12-03",
    "MGM Plus Roku Premium Channel": "2026-12-01",
-   "Criterion Channel": "2026-11-23",
    "MGM Plus": null
   },
   "947": {
-   "Netflix": null,
-   "Netflix Standard with Ads": null,
    "Sony Pictures Core Amazon Channel": null
   },
   "949": {
@@ -477,7 +477,6 @@
    "Hulu": null,
    "Peacock Premium": null,
    "VIX ": null,
-   "ViX Premium Amazon Channel": null,
    "Amazon Prime Video with Ads": null,
    "Peacock Premium Plus": null
   },
@@ -549,9 +548,7 @@
    "Paramount Plus Essential": null,
    "Paramount+ Amazon Channel": null,
    "Paramount+ Roku Premium Channel": null,
-   "Cinemax Amazon Channel": "2026-11-09",
-   "HBO Max": "2026-11-09",
-   "Cinemax Apple TV channel": "2026-11-09"
+   "HBO Max": "2026-11-09"
   },
   "4512": {
    "Howdy Amazon Channel": null
@@ -584,14 +581,12 @@
    "YouTube TV": null
   },
   "7345": {
-   "Amazon Prime Video": "2026-11-23",
    "fuboTV": null,
    "Paramount Plus Premium": null,
    "Paramount Plus Essential": null,
    "Paramount+ Amazon Channel": null,
    "Kanopy": null,
-   "Paramount+ Roku Premium Channel": null,
-   "Amazon Prime Video with Ads": "2026-11-23"
+   "Paramount+ Roku Premium Channel": null
   },
   "7972": {
    "Amazon Prime Video": null,
@@ -667,8 +662,8 @@
    "Howdy Amazon Channel": null
   },
   "11036": {
-   "fuboTV": "2026-12-01",
-   "Philo": null
+   "Apple TV": "2026-12-03",
+   "Apple TV Amazon Channel": "2026-12-03"
   },
   "11174": {
    "Viaplay Amazon Channel": null
@@ -861,7 +856,6 @@
   },
   "29437": {
    "Amazon Prime Video": null,
-   "Philo": null,
    "AMC+ Amazon Channel": null,
    "Shudder": null,
    "Night Flight Plus": null,
@@ -942,6 +936,9 @@
    "Paramount Plus Essential": null,
    "Paramount+ Amazon Channel": null,
    "Paramount+ Roku Premium Channel": null
+  },
+  "48231": {
+   "Howdy Amazon Channel": null
   },
   "49014": {
    "Philo": "2026-11-09",
@@ -1038,10 +1035,10 @@
    "Amazon Prime Video with Ads": null
   },
   "97630": {
+   "Netflix": "2026-12-03",
    "Paramount Plus Premium": null,
    "Paramount Plus Essential": null,
-   "Paramount+ Amazon Channel": null,
-   "Paramount+ Roku Premium Channel": "2026-11-23",
+   "Netflix Standard with Ads": "2026-12-03",
    "Sony Pictures Core Amazon Channel": null
   },
   "100402": {
@@ -1079,10 +1076,9 @@
    "ARROW": null
   },
   "122081": {
+   "Netflix": "2026-12-03",
    "HBO Max Amazon Channel": null,
-   "Cinemax Amazon Channel": null,
-   "HBO Max": null,
-   "Cinemax Apple TV channel": null
+   "Netflix Standard with Ads": "2026-12-03"
   },
   "126889": {
    "HBO Max Amazon Channel": null,
@@ -1112,8 +1108,8 @@
    "Magnolia Selects Amazon Channel": null
   },
   "146233": {
-   "Apple TV": null,
-   "Apple TV Amazon Channel": null
+   "HBO Max Amazon Channel": "2026-12-03",
+   "HBO Max": "2026-12-03"
   },
   "150540": {
    "Disney Plus": null
@@ -2012,6 +2008,10 @@
    "Netflix": null,
    "Netflix Standard with Ads": null
   },
+  "798286": {
+   "Amazon Prime Video": null,
+   "Amazon Prime Video with Ads": null
+  },
   "814776": {
    "Amazon Prime Video": null
   },
@@ -2188,6 +2188,10 @@
    "Amazon Prime Video with Ads": null
   },
   "1042834": {
+   "Netflix": null,
+   "Netflix Standard with Ads": null
+  },
+  "1043808": {
    "Netflix": null,
    "Netflix Standard with Ads": null
   },
