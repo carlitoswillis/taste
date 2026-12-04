@@ -417,6 +417,7 @@
    "Hulu": null
   },
   "931": {
+   "fuboTV": "2026-12-04",
    "MGM+ Amazon Channel": "2026-12-03",
    "Philo": "2026-12-03",
    "MGM Plus Roku Premium Channel": "2026-12-01",
@@ -476,7 +477,6 @@
    "Amazon Prime Video": null,
    "Hulu": null,
    "Peacock Premium": null,
-   "VIX ": null,
    "Amazon Prime Video with Ads": null,
    "Peacock Premium Plus": null
   },
@@ -857,7 +857,6 @@
   "29437": {
    "Amazon Prime Video": null,
    "AMC+ Amazon Channel": null,
-   "Shudder": null,
    "Night Flight Plus": null,
    "Shudder Amazon Channel": null,
    "Screambox Amazon Channel": null,
@@ -1036,7 +1035,6 @@
   },
   "97630": {
    "Netflix": "2026-12-03",
-   "Paramount Plus Premium": null,
    "Paramount Plus Essential": null,
    "Netflix Standard with Ads": "2026-12-03",
    "Sony Pictures Core Amazon Channel": null
@@ -2072,7 +2070,6 @@
    "HBO Max Amazon Channel": null,
    "YouTube TV": null,
    "Cinemax Amazon Channel": null,
-   "TNT": "2026-11-30",
    "HBO Max": null,
    "Cinemax Apple TV channel": null
   },

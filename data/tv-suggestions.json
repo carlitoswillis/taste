@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T11:31:06.898Z",
+  "generated": "2026-12-04T17:56:54.801Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -129,7 +129,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/mXmZJy8AtOF5s5SMW3WfAVxYG7V.jpg",
       "providers": {
         "flatrate": [
-          "Hulu",
           "YouTube TV",
           "Adult Swim"
         ],
@@ -147,7 +146,7 @@
       "year": 2013,
       "tmdbId": 58957,
       "tmdbRating": 8.246,
-      "votes": 351,
+      "votes": 352,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -186,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.753,
-      "votes": 1096,
+      "tmdbRating": 7.754,
+      "votes": 1097,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -296,7 +295,7 @@
       "year": 2000,
       "tmdbId": 1431,
       "tmdbRating": 7.589,
-      "votes": 1459,
+      "votes": 1460,
       "score": 3.0400000000000005,
       "rank": 9,
       "creators": [
@@ -336,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.581,
-      "votes": 5791,
+      "votes": 5795,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -372,7 +371,7 @@
       "year": 2022,
       "tmdbId": 204284,
       "tmdbRating": 8,
-      "votes": 307,
+      "votes": 308,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -765,8 +764,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.666,
-      "votes": 1959,
+      "tmdbRating": 7.665,
+      "votes": 1960,
       "score": 1.92,
       "rank": 22,
       "creators": [
