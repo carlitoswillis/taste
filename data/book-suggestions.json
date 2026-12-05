@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T17:57:10.890Z",
+  "generated": "2026-12-05T17:59:25.127Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -7,74 +7,6 @@
   },
   "head": 12,
   "items": [
-    {
-      "title": "Odyssey",
-      "author": "Homer",
-      "olWork": "OL61982W",
-      "year": 1488,
-      "pages": 374,
-      "cover": "https://covers.openlibrary.org/b/id/9045853-M.jpg",
-      "editionCount": 1064,
-      "olRating": {
-        "average": 4.0434785,
-        "count": 161
-      },
-      "weight": 10.48,
-      "rankScore": 25,
-      "why": "the book behind The Odyssey (2026) 5★",
-      "rank": 1
-    },
-    {
-      "title": "Iliad",
-      "author": "Homer",
-      "olWork": "OL34350313W",
-      "year": 1954,
-      "pages": 618,
-      "cover": "https://covers.openlibrary.org/b/id/14626179-M.jpg",
-      "editionCount": 9,
-      "olRating": {
-        "average": 3.75,
-        "count": 4
-      },
-      "weight": 7.68,
-      "rankScore": 19.11,
-      "why": "Homer — wrote the book behind The Odyssey (2026) 5★",
-      "rank": 2
-    },
-    {
-      "title": "No Country for Old Men",
-      "author": "Cormac McCarthy",
-      "olWork": "OL40875W",
-      "year": 1900,
-      "pages": 304,
-      "cover": "https://covers.openlibrary.org/b/id/9296899-M.jpg",
-      "editionCount": 45,
-      "olRating": {
-        "average": 4.111111,
-        "count": 36
-      },
-      "weight": 6.5,
-      "rankScore": 17.11,
-      "why": "the book behind No Country for Old Men (2007) 4.5★",
-      "rank": 3
-    },
-    {
-      "title": "The Prestige",
-      "author": "Christopher Priest",
-      "olWork": "OL166497W",
-      "year": 1901,
-      "pages": 384,
-      "cover": "https://covers.openlibrary.org/b/id/3850762-M.jpg",
-      "editionCount": 24,
-      "olRating": {
-        "average": 3.625,
-        "count": 8
-      },
-      "weight": 6.18,
-      "rankScore": 15.99,
-      "why": "the book behind The Prestige (2006) 4.5★",
-      "rank": 4
-    },
     {
       "title": "Poor Things",
       "author": "Alasdair Gray",
@@ -90,7 +22,7 @@
       "weight": 5.22,
       "rankScore": 14.94,
       "why": "the book behind Poor Things (2023) 4.5★",
-      "rank": 5
+      "rank": 1
     },
     {
       "title": "American Prometheus",
@@ -107,58 +39,7 @@
       "weight": 5.08,
       "rankScore": 14.07,
       "why": "the book behind Oppenheimer (2023) 4★",
-      "rank": 6
-    },
-    {
-      "title": "Cities of the Plain",
-      "author": "Cormac McCarthy",
-      "olWork": "OL40869W",
-      "year": 1998,
-      "pages": 294,
-      "cover": "https://covers.openlibrary.org/b/id/9158767-M.jpg",
-      "editionCount": 29,
-      "olRating": {
-        "average": 4.5,
-        "count": 4
-      },
-      "weight": 4.4,
-      "rankScore": 13.3,
-      "why": "Cormac McCarthy — wrote the book behind No Country for Old Men (2007) 4.5★",
-      "rank": 7
-    },
-    {
-      "title": "Le bourgeois gentilhomme",
-      "author": "Molière",
-      "olWork": "OL83253W",
-      "year": 1674,
-      "pages": 152,
-      "cover": "https://covers.openlibrary.org/b/id/7200190-M.jpg",
-      "editionCount": 63,
-      "olRating": {
-        "average": 5,
-        "count": 1
-      },
-      "weight": 3.84,
-      "rankScore": 12.68,
-      "why": "Molière — Ingmar Bergman adapted him (Misantropen)",
-      "rank": 8
-    },
-    {
-      "title": "Le Malade imaginaire",
-      "author": "Molière",
-      "olWork": "OL83248W",
-      "year": 1772,
-      "pages": 168,
-      "cover": "https://covers.openlibrary.org/b/id/8243180-M.jpg",
-      "editionCount": 61,
-      "olRating": {
-        "average": 5,
-        "count": 1
-      },
-      "weight": 3.84,
-      "rankScore": 12.68,
-      "why": "Molière — Ingmar Bergman adapted him (Misantropen)",
-      "rank": 9
+      "rank": 2
     },
     {
       "title": "Four Screenplays of Ingmar Bergman",
@@ -175,24 +56,7 @@
       "weight": 3.84,
       "rankScore": 12.68,
       "why": "Ingmar Bergman adapted him (The Seventh Seal)",
-      "rank": 10
-    },
-    {
-      "title": "The Affirmation",
-      "author": "Christopher Priest",
-      "olWork": "OL166482W",
-      "year": 1981,
-      "pages": 224,
-      "cover": "https://covers.openlibrary.org/b/id/4377814-M.jpg",
-      "editionCount": 16,
-      "olRating": {
-        "average": 4,
-        "count": 1
-      },
-      "weight": 4.08,
-      "rankScore": 12.16,
-      "why": "Christopher Priest — wrote the book behind The Prestige (2006) 4.5★",
-      "rank": 11
+      "rank": 3
     },
     {
       "title": "Scener ur ett äktenskap",
@@ -209,109 +73,7 @@
       "weight": 3.84,
       "rankScore": 11.68,
       "why": "Ingmar Bergman adapted him (The Seventh Seal)",
-      "rank": 12
-    },
-    {
-      "title": "Stella Maris",
-      "author": "Cormac McCarthy",
-      "olWork": "OL28018177W",
-      "year": 2022,
-      "pages": null,
-      "cover": "https://covers.openlibrary.org/b/id/13011479-M.jpg",
-      "editionCount": 8,
-      "olRating": {
-        "average": 4.5,
-        "count": 2
-      },
-      "weight": 4.4,
-      "rankScore": 13.3,
-      "why": "Cormac McCarthy — wrote the book behind No Country for Old Men (2007) 4.5★",
-      "rank": 13
-    },
-    {
-      "title": "Suttree",
-      "author": "Cormac McCarthy",
-      "olWork": "OL40885W",
-      "year": 1979,
-      "pages": 561,
-      "cover": "https://covers.openlibrary.org/b/id/9296908-M.jpg",
-      "editionCount": 23,
-      "olRating": {
-        "average": 4.3333335,
-        "count": 9
-      },
-      "weight": 4.4,
-      "rankScore": 13.13,
-      "why": "Cormac McCarthy — wrote the book behind No Country for Old Men (2007) 4.5★",
-      "rank": 14
-    },
-    {
-      "title": "The Dream Archipelago",
-      "author": "Christopher Priest",
-      "olWork": "OL166484W",
-      "year": 1981,
-      "pages": 320,
-      "cover": "https://covers.openlibrary.org/b/id/404577-M.jpg",
-      "editionCount": 8,
-      "olRating": {
-        "average": 4,
-        "count": 1
-      },
-      "weight": 4.08,
-      "rankScore": 12.16,
-      "why": "Christopher Priest — wrote the book behind The Prestige (2006) 4.5★",
-      "rank": 15
-    },
-    {
-      "title": "The extremes",
-      "author": "Christopher Priest",
-      "olWork": "OL166485W",
-      "year": 1998,
-      "pages": 393,
-      "cover": "https://covers.openlibrary.org/b/id/288113-M.jpg",
-      "editionCount": 9,
-      "olRating": {
-        "average": 4,
-        "count": 1
-      },
-      "weight": 4.08,
-      "rankScore": 12.16,
-      "why": "Christopher Priest — wrote the book behind The Prestige (2006) 4.5★",
-      "rank": 16
-    },
-    {
-      "title": "L' avare",
-      "author": "Molière",
-      "olWork": "OL15724689W",
-      "year": 1674,
-      "pages": 142,
-      "cover": "https://covers.openlibrary.org/b/id/7199852-M.jpg",
-      "editionCount": 64,
-      "olRating": {
-        "average": 4.3333335,
-        "count": 3
-      },
-      "weight": 3.84,
-      "rankScore": 12.01,
-      "why": "Molière — Ingmar Bergman adapted him (Misantropen)",
-      "rank": 17
-    },
-    {
-      "title": "Les Precieuses Ridicules",
-      "author": "Molière",
-      "olWork": "OL6714276W",
-      "year": 1923,
-      "pages": 127,
-      "cover": "https://covers.openlibrary.org/b/id/965334-M.jpg",
-      "editionCount": 10,
-      "olRating": {
-        "average": 4,
-        "count": 3
-      },
-      "weight": 3.84,
-      "rankScore": 11.68,
-      "why": "Molière — Ingmar Bergman adapted him (Misantropen)",
-      "rank": 18
+      "rank": 4
     },
     {
       "title": "Lanark",
@@ -328,7 +90,7 @@
       "weight": 3.12,
       "rankScore": 11.24,
       "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
-      "rank": 19
+      "rank": 5
     },
     {
       "title": "The Dog of the South",
@@ -345,7 +107,7 @@
       "weight": 3.2,
       "rankScore": 10.9,
       "why": "Charles Portis — Joel Coen adapted him (True Grit)",
-      "rank": 20
+      "rank": 6
     },
     {
       "title": "True Grit",
@@ -362,58 +124,24 @@
       "weight": 3.2,
       "rankScore": 10.47,
       "why": "Charles Portis — Joel Coen adapted him (True Grit)",
-      "rank": 21
+      "rank": 7
     },
     {
-      "title": "Norwood",
-      "author": "Charles Portis",
-      "olWork": "OL104534W",
-      "year": 1966,
-      "pages": 191,
-      "cover": "https://covers.openlibrary.org/b/id/6946396-M.jpg",
-      "editionCount": 12,
+      "title": "Odyssey",
+      "author": "Homer",
+      "olWork": "OL61982W",
+      "year": 1488,
+      "pages": 374,
+      "cover": "https://covers.openlibrary.org/b/id/9045853-M.jpg",
+      "editionCount": 1064,
       "olRating": {
-        "average": 4,
-        "count": 2
+        "average": 4.0434785,
+        "count": 161
       },
-      "weight": 3.2,
-      "rankScore": 10.4,
-      "why": "Charles Portis — Joel Coen adapted him (True Grit)",
-      "rank": 22
-    },
-    {
-      "title": "1982 Janine",
-      "author": "Alasdair Gray",
-      "olWork": "OL2466628W",
-      "year": 1984,
-      "pages": 352,
-      "cover": "https://covers.openlibrary.org/b/id/401182-M.jpg",
-      "editionCount": 10,
-      "olRating": {
-        "average": 4,
-        "count": 1
-      },
-      "weight": 3.12,
-      "rankScore": 10.24,
-      "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
-      "rank": 23
-    },
-    {
-      "title": "Unlikely stories mostly",
-      "author": "Alasdair Gray",
-      "olWork": "OL2466629W",
-      "year": 1983,
-      "pages": 275,
-      "cover": "https://covers.openlibrary.org/b/id/93888-M.jpg",
-      "editionCount": 10,
-      "olRating": {
-        "average": 4,
-        "count": 1
-      },
-      "weight": 3.12,
-      "rankScore": 10.24,
-      "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
-      "rank": 24
+      "weight": 2.8,
+      "rankScore": 9.64,
+      "why": "the book behind The Odyssey (2026) 5★",
+      "rank": 8
     },
     {
       "title": "Wildwood: The Wildwood Chronicles",
@@ -430,7 +158,41 @@
       "weight": 2.8,
       "rankScore": 9.43,
       "why": "the book behind Wildwood (2026) 5★",
-      "rank": 25
+      "rank": 9
+    },
+    {
+      "title": "No Country for Old Men",
+      "author": "Cormac McCarthy",
+      "olWork": "OL40875W",
+      "year": 1900,
+      "pages": 304,
+      "cover": "https://covers.openlibrary.org/b/id/9296899-M.jpg",
+      "editionCount": 45,
+      "olRating": {
+        "average": 4.111111,
+        "count": 36
+      },
+      "weight": 2.1,
+      "rankScore": 8.31,
+      "why": "the book behind No Country for Old Men (2007) 4.5★",
+      "rank": 10
+    },
+    {
+      "title": "The Prestige",
+      "author": "Christopher Priest",
+      "olWork": "OL166497W",
+      "year": 1901,
+      "pages": 384,
+      "cover": "https://covers.openlibrary.org/b/id/3850762-M.jpg",
+      "editionCount": 24,
+      "olRating": {
+        "average": 3.625,
+        "count": 8
+      },
+      "weight": 2.1,
+      "rankScore": 7.82,
+      "why": "the book behind The Prestige (2006) 4.5★",
+      "rank": 11
     },
     {
       "title": "Sunrise on the Reaping",
@@ -447,7 +209,58 @@
       "weight": 1.4,
       "rankScore": 7.39,
       "why": "the book behind The Hunger Games: Sunrise on the Reaping (2026) 4★",
-      "rank": 26
+      "rank": 12
+    },
+    {
+      "title": "Norwood",
+      "author": "Charles Portis",
+      "olWork": "OL104534W",
+      "year": 1966,
+      "pages": 191,
+      "cover": "https://covers.openlibrary.org/b/id/6946396-M.jpg",
+      "editionCount": 12,
+      "olRating": {
+        "average": 4,
+        "count": 2
+      },
+      "weight": 3.2,
+      "rankScore": 10.4,
+      "why": "Charles Portis — Joel Coen adapted him (True Grit)",
+      "rank": 13
+    },
+    {
+      "title": "1982 Janine",
+      "author": "Alasdair Gray",
+      "olWork": "OL2466628W",
+      "year": 1984,
+      "pages": 352,
+      "cover": "https://covers.openlibrary.org/b/id/401182-M.jpg",
+      "editionCount": 10,
+      "olRating": {
+        "average": 4,
+        "count": 1
+      },
+      "weight": 3.12,
+      "rankScore": 10.24,
+      "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
+      "rank": 14
+    },
+    {
+      "title": "Unlikely stories mostly",
+      "author": "Alasdair Gray",
+      "olWork": "OL2466629W",
+      "year": 1983,
+      "pages": 275,
+      "cover": "https://covers.openlibrary.org/b/id/93888-M.jpg",
+      "editionCount": 10,
+      "olRating": {
+        "average": 4,
+        "count": 1
+      },
+      "weight": 3.12,
+      "rankScore": 10.24,
+      "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
+      "rank": 15
     },
     {
       "title": "Works (Carrie / Night Shift / 'Salem's Lot / Shining)",
@@ -464,7 +277,7 @@
       "weight": 1.17,
       "rankScore": 7.16,
       "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
-      "rank": 27
+      "rank": 16
     },
     {
       "title": "Wood painting",
@@ -481,7 +294,7 @@
       "weight": 2.8,
       "rankScore": 6.6,
       "why": "the book behind The Seventh Seal (1957) 5★",
-      "rank": 28
+      "rank": 17
     },
     {
       "title": "Project Hail Mary",
@@ -498,7 +311,7 @@
       "weight": 0.91,
       "rankScore": 6.36,
       "why": "thriller on the page — you over-index on it in film · science fiction on the page — you over-index on it in film",
-      "rank": 29
+      "rank": 18
     },
     {
       "title": "The Orchid Thief",
@@ -515,7 +328,7 @@
       "weight": 1.4,
       "rankScore": 6.23,
       "why": "the book behind Adaptation. (2002) 4★",
-      "rank": 30
+      "rank": 19
     },
     {
       "title": "The Martian",
@@ -532,7 +345,7 @@
       "weight": 0.91,
       "rankScore": 6.22,
       "why": "thriller on the page — you over-index on it in film · science fiction on the page — you over-index on it in film",
-      "rank": 31
+      "rank": 20
     },
     {
       "title": "The Complete Sherlock Holmes [4 novels, 56 stories]",
@@ -543,13 +356,13 @@
       "cover": "https://covers.openlibrary.org/b/id/12501284-M.jpg",
       "editionCount": 118,
       "olRating": {
-        "average": 4.54,
-        "count": 50
+        "average": 4.5,
+        "count": 52
       },
       "weight": 0.8,
-      "rankScore": 6.14,
+      "rankScore": 6.1,
       "why": "thriller on the page — you over-index on it in film · mystery on the page — you over-index on it in film",
-      "rank": 32
+      "rank": 21
     },
     {
       "title": "The Green Mile",
@@ -566,7 +379,7 @@
       "weight": 0.86,
       "rankScore": 6.04,
       "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
-      "rank": 33
+      "rank": 22
     },
     {
       "title": "Six of Crows",
@@ -583,7 +396,7 @@
       "weight": 0.73,
       "rankScore": 6,
       "why": "science fiction on the page — you over-index on it in film · mystery on the page — you over-index on it in film",
-      "rank": 34
+      "rank": 23
     },
     {
       "title": "Watchmen",
@@ -600,7 +413,7 @@
       "weight": 0.73,
       "rankScore": 5.93,
       "why": "science fiction on the page — you over-index on it in film · mystery on the page — you over-index on it in film",
-      "rank": 35
+      "rank": 24
     },
     {
       "title": "The Shining",
@@ -617,7 +430,7 @@
       "weight": 0.86,
       "rankScore": 5.92,
       "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
-      "rank": 36
+      "rank": 25
     },
     {
       "title": "The Sea of Monsters",
@@ -634,7 +447,7 @@
       "weight": 0.49,
       "rankScore": 5.43,
       "why": "thriller on the page — you over-index on it in film",
-      "rank": 37
+      "rank": 26
     },
     {
       "title": "The Throne of Fire",
@@ -651,7 +464,7 @@
       "weight": 0.42,
       "rankScore": 5.43,
       "why": "science fiction on the page — you over-index on it in film",
-      "rank": 38
+      "rank": 27
     },
     {
       "title": "The Hitchhiker's Guide to the Galaxy",
@@ -668,7 +481,7 @@
       "weight": 0.42,
       "rankScore": 5.37,
       "why": "science fiction on the page — you over-index on it in film",
-      "rank": 39
+      "rank": 28
     },
     {
       "title": "The Silver Eyes (Five Nights At Freddy's #1)",
@@ -684,6 +497,193 @@
       },
       "weight": 0.37,
       "rankScore": 5.33,
+      "why": "horror on the page — you over-index on it in film",
+      "rank": 29
+    },
+    {
+      "title": "Season of Mists",
+      "author": "Neil Gaiman",
+      "olWork": "OL14975242W",
+      "year": 1991,
+      "pages": 224,
+      "cover": "https://covers.openlibrary.org/b/id/797933-M.jpg",
+      "editionCount": 15,
+      "olRating": {
+        "average": 4.5434785,
+        "count": 46
+      },
+      "weight": 0.37,
+      "rankScore": 5.28,
+      "why": "horror on the page — you over-index on it in film",
+      "rank": 30
+    },
+    {
+      "title": "The Stand",
+      "author": "Stephen King",
+      "olWork": "OL81618W",
+      "year": 1978,
+      "pages": 1153,
+      "cover": "https://covers.openlibrary.org/b/id/9255992-M.jpg",
+      "editionCount": 87,
+      "olRating": {
+        "average": 4.294737,
+        "count": 95
+      },
+      "weight": 0.49,
+      "rankScore": 5.27,
+      "why": "thriller on the page — you over-index on it in film",
+      "rank": 31
+    },
+    {
+      "title": "Stories of Your Life and Others",
+      "author": "Ted Chiang",
+      "olWork": "OL6216050W",
+      "year": 2002,
+      "pages": 317,
+      "cover": "https://covers.openlibrary.org/b/id/524046-M.jpg",
+      "editionCount": 34,
+      "olRating": {
+        "average": 4.431579,
+        "count": 95
+      },
+      "weight": 0.42,
+      "rankScore": 5.27,
+      "why": "science fiction on the page — you over-index on it in film",
+      "rank": 32
+    },
+    {
+      "title": "Le Comte de Monte-Cristo",
+      "author": "Alexandre Dumas",
+      "olWork": "OL36287W",
+      "year": 1830,
+      "pages": 599,
+      "cover": "https://covers.openlibrary.org/b/id/14566393-M.jpg",
+      "editionCount": 737,
+      "olRating": {
+        "average": 4.2740383,
+        "count": 208
+      },
+      "weight": 0.49,
+      "rankScore": 5.25,
+      "why": "thriller on the page — you over-index on it in film",
+      "rank": 33
+    },
+    {
+      "title": "Maus I",
+      "author": "Art Spiegelman",
+      "olWork": "OL2056818W",
+      "year": 1986,
+      "pages": 295,
+      "cover": "https://covers.openlibrary.org/b/id/10210168-M.jpg",
+      "editionCount": 66,
+      "olRating": {
+        "average": 4.5057473,
+        "count": 174
+      },
+      "weight": 0.37,
+      "rankScore": 5.25,
+      "why": "horror on the page — you over-index on it in film",
+      "rank": 34
+    },
+    {
+      "title": "Feet of Clay",
+      "author": "Terry Pratchett",
+      "olWork": "OL453743W",
+      "year": 1996,
+      "pages": 379,
+      "cover": "https://covers.openlibrary.org/b/id/14648799-M.jpg",
+      "editionCount": 42,
+      "olRating": {
+        "average": 4.4736843,
+        "count": 38
+      },
+      "weight": 0.37,
+      "rankScore": 5.21,
+      "why": "horror on the page — you over-index on it in film",
+      "rank": 35
+    },
+    {
+      "title": "And Then There Were None",
+      "author": "Agatha Christie",
+      "olWork": "OL471565W",
+      "year": 1939,
+      "pages": 222,
+      "cover": "https://covers.openlibrary.org/b/id/11172296-M.jpg",
+      "editionCount": 215,
+      "olRating": {
+        "average": 4.2222223,
+        "count": 189
+      },
+      "weight": 0.49,
+      "rankScore": 5.2,
+      "why": "thriller on the page — you over-index on it in film",
+      "rank": 36
+    },
+    {
+      "title": "The Two Towers",
+      "author": "J.R.R. Tolkien",
+      "olWork": "OL27479W",
+      "year": 1954,
+      "pages": 434,
+      "cover": "https://covers.openlibrary.org/b/id/14627564-M.jpg",
+      "editionCount": 291,
+      "olRating": {
+        "average": 4.359833,
+        "count": 239
+      },
+      "weight": 0.42,
+      "rankScore": 5.2,
+      "why": "science fiction on the page — you over-index on it in film",
+      "rank": 37
+    },
+    {
+      "title": "Ender's Game",
+      "author": "Orson Scott Card",
+      "olWork": "OL49488W",
+      "year": 1985,
+      "pages": 349,
+      "cover": "https://covers.openlibrary.org/b/id/12996033-M.jpg",
+      "editionCount": 105,
+      "olRating": {
+        "average": 4.3528037,
+        "count": 428
+      },
+      "weight": 0.42,
+      "rankScore": 5.19,
+      "why": "science fiction on the page — you over-index on it in film",
+      "rank": 38
+    },
+    {
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "olWork": "OL893414W",
+      "year": 1965,
+      "pages": 605,
+      "cover": "https://covers.openlibrary.org/b/id/11481354-M.jpg",
+      "editionCount": 155,
+      "olRating": {
+        "average": 4.3170214,
+        "count": 470
+      },
+      "weight": 0.42,
+      "rankScore": 5.16,
+      "why": "science fiction on the page — you over-index on it in film",
+      "rank": 39
+    },
+    {
+      "title": "The Raven",
+      "author": "Edgar Allan Poe",
+      "olWork": "OL41081W",
+      "year": 1845,
+      "pages": 42,
+      "cover": "https://covers.openlibrary.org/b/id/8246077-M.jpg",
+      "editionCount": 287,
+      "olRating": {
+        "average": 4.415385,
+        "count": 65
+      },
+      "weight": 0.37,
+      "rankScore": 5.16,
       "why": "horror on the page — you over-index on it in film",
       "rank": 40
     }
