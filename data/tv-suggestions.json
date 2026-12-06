@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T17:58:58.029Z",
+  "generated": "2026-12-06T17:53:18.328Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -57,7 +57,7 @@
         "rent": []
       },
       "scores": {
-        "rt": null,
+        "rt": 87,
         "metacritic": null,
         "imdb": 8.5
       },
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.754,
-      "votes": 1097,
+      "tmdbRating": 7.755,
+      "votes": 1098,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -295,7 +295,7 @@
       "year": 2000,
       "tmdbId": 1431,
       "tmdbRating": 7.589,
-      "votes": 1460,
+      "votes": 1462,
       "score": 3.0400000000000005,
       "rank": 9,
       "creators": [
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.581,
-      "votes": 5796,
+      "votes": 5797,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -370,8 +370,8 @@
       "title": "The Rehearsal",
       "year": 2022,
       "tmdbId": 204284,
-      "tmdbRating": 8,
-      "votes": 308,
+      "tmdbRating": 7.974,
+      "votes": 309,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -551,7 +551,7 @@
       "year": 2020,
       "tmdbId": 85021,
       "tmdbRating": 7.805,
-      "votes": 740,
+      "votes": 741,
       "score": 2.7,
       "rank": 16,
       "creators": [
@@ -765,7 +765,7 @@
       "year": 2018,
       "tmdbId": 73375,
       "tmdbRating": 7.665,
-      "votes": 1960,
+      "votes": 1961,
       "score": 1.92,
       "rank": 22,
       "creators": [
