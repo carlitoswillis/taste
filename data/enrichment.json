@@ -104364,5 +104364,311 @@
       "metacritic": null,
       "imdb": null
     }
+  },
+  "Focker In-Law (2026)": {
+    "id": "m:1400336",
+    "tmdbId": 1400336,
+    "imdbId": "tt34966140",
+    "director": [
+      {
+        "id": 17871,
+        "name": "John Hamburg"
+      }
+    ],
+    "writers": [
+      {
+        "id": 17871,
+        "name": "John Hamburg"
+      },
+      {
+        "id": 17871,
+        "name": "John Hamburg"
+      },
+      {
+        "id": 1325716,
+        "name": "Ilana Glazer"
+      },
+      {
+        "id": 1305694,
+        "name": "Austen Earl"
+      }
+    ],
+    "cast": [
+      {
+        "id": 7399,
+        "name": "Ben Stiller"
+      },
+      {
+        "id": 380,
+        "name": "Robert De Niro"
+      },
+      {
+        "id": 226001,
+        "name": "Ariana Grande"
+      },
+      {
+        "id": 61263,
+        "name": "Skyler Gisondo"
+      },
+      {
+        "id": 10399,
+        "name": "Teri Polo"
+      },
+      {
+        "id": 1496393,
+        "name": "Beanie Feldstein"
+      },
+      {
+        "id": 1653235,
+        "name": "Eduardo Franco"
+      },
+      {
+        "id": 887,
+        "name": "Owen Wilson"
+      }
+    ],
+    "keywords": [
+      {
+        "id": 6038,
+        "name": "marriage"
+      },
+      {
+        "id": 9799,
+        "name": "romcom"
+      },
+      {
+        "id": 10235,
+        "name": "family relationships"
+      },
+      {
+        "id": 9663,
+        "name": "sequel"
+      },
+      {
+        "id": 154796,
+        "name": "overbearing father"
+      },
+      {
+        "id": 252875,
+        "name": "daughter–in–law father–in–law relationship"
+      },
+      {
+        "id": 319397,
+        "name": "witty"
+      },
+      {
+        "id": 325814,
+        "name": "familiar"
+      }
+    ],
+    "runtime": 105,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tmdbRating": 7.017,
+    "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+    "tagline": "Every family has its traditions.",
+    "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+    "backdrop": "/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+    "providers": {
+      "flatrate": [],
+      "rent": [],
+      "buy": []
+    },
+    "providersLink": null,
+    "providersAt": 1796682920047,
+    "region": "US",
+    "scores": {
+      "rt": 38,
+      "metacritic": null,
+      "imdb": null
+    }
+  },
+  "Wuthering Heights (2026)": {
+    "id": "m:1316092",
+    "tmdbId": 1316092,
+    "imdbId": "tt32897959",
+    "director": [
+      {
+        "id": 1252934,
+        "name": "Emerald Fennell"
+      }
+    ],
+    "writers": [
+      {
+        "id": 1252934,
+        "name": "Emerald Fennell"
+      }
+    ],
+    "cast": [
+      {
+        "id": 234352,
+        "name": "Margot Robbie"
+      },
+      {
+        "id": 2034418,
+        "name": "Jacob Elordi"
+      },
+      {
+        "id": 1360317,
+        "name": "Hong Chau"
+      },
+      {
+        "id": 1370832,
+        "name": "Shazad Latif"
+      },
+      {
+        "id": 2981449,
+        "name": "Alison Oliver"
+      },
+      {
+        "id": 22159,
+        "name": "Martin Clunes"
+      },
+      {
+        "id": 1829122,
+        "name": "Ewan Mitchell"
+      },
+      {
+        "id": 1639205,
+        "name": "Amy Morgan"
+      }
+    ],
+    "keywords": [
+      {
+        "id": 3737,
+        "name": "dying and death"
+      },
+      {
+        "id": 1326,
+        "name": "infidelity"
+      },
+      {
+        "id": 818,
+        "name": "based on novel or book"
+      },
+      {
+        "id": 3691,
+        "name": "forbidden love"
+      },
+      {
+        "id": 9872,
+        "name": "grief"
+      },
+      {
+        "id": 13014,
+        "name": "orphan"
+      },
+      {
+        "id": 15060,
+        "name": "period drama"
+      },
+      {
+        "id": 33439,
+        "name": "sexual sadism"
+      },
+      {
+        "id": 155271,
+        "name": "kinky"
+      },
+      {
+        "id": 155643,
+        "name": "foster child"
+      },
+      {
+        "id": 160279,
+        "name": "18th century"
+      },
+      {
+        "id": 187056,
+        "name": "woman director"
+      },
+      {
+        "id": 221882,
+        "name": "gothic romance"
+      },
+      {
+        "id": 232473,
+        "name": "whitewashing"
+      },
+      {
+        "id": 283057,
+        "name": "passion and romance"
+      },
+      {
+        "id": 304976,
+        "name": "romantic drama"
+      },
+      {
+        "id": 312898,
+        "name": "violence"
+      },
+      {
+        "id": 324429,
+        "name": "romantic"
+      },
+      {
+        "id": 338068,
+        "name": "gothic period"
+      },
+      {
+        "id": 358899,
+        "name": "pettiness"
+      },
+      {
+        "id": 361772,
+        "name": "period romance"
+      },
+      {
+        "id": 362757,
+        "name": "sensual"
+      },
+      {
+        "id": 378681,
+        "name": "steamy romance"
+      }
+    ],
+    "runtime": 136,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "tmdbRating": 6.602,
+    "overview": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England.",
+    "tagline": "Come undone.",
+    "poster": "https://image.tmdb.org/t/p/w342/tHEUPDaoE9qZHNT6d6Bo4jKedbr.jpg",
+    "backdrop": "/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg",
+    "providers": {
+      "flatrate": [
+        "Amazon Prime Video",
+        "HBO Max Amazon Channel",
+        "HBO Max",
+        "Amazon Prime Video with Ads"
+      ],
+      "rent": [
+        "Amazon Video",
+        "Apple TV Store",
+        "Google Play Movies",
+        "YouTube",
+        "Fandango At Home",
+        "Plex"
+      ],
+      "buy": [
+        "Amazon Video",
+        "Apple TV Store",
+        "Google Play Movies",
+        "YouTube",
+        "Fandango At Home"
+      ]
+    },
+    "providersLink": "https://www.themoviedb.org/movie/1316092-wuthering-heights/watch?locale=US",
+    "providersAt": 1796682920208,
+    "region": "US",
+    "scores": {
+      "rt": 57,
+      "metacritic": 55,
+      "imdb": 6.1
+    }
   }
 }
