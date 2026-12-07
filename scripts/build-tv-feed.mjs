@@ -292,7 +292,27 @@ globalThis.__ambientPool = ambPool.length;
 // bulk import's, not real watch dates. TV_FEED_WATCHED_MAX can cap it.
 const WATCHED_MAX = Number(process.env.TV_FEED_WATCHED_MAX ?? Infinity);
 const rewatched = new Set(LB_DIARY.filter((r) => r.rewatch).map((r) => normTitle(r.title, r.year)));
-const watched = WATCHED_ROWS.filter((w) => w.watched && daysBetween(w.watched, today) >= 0)
+// Extra profiles' watched history (config.watchedProfiles; label from config.watchedLabels, else the username). Pages carry no
+// watch dates, so a film is dated by the day the sync first saw it (`firstSeen`). `by` on a ledger entry lists who watched it
+// (display labels, the owner's as config.ownerLabel, default "You"); absent = the owner alone, as before. A film both watched is
+// one entry, `by: [owner, ...others]`, under the owner's own date.
+const ownerLabel = typeof cfg.ownerLabel === "string" && cfg.ownerLabel.trim() ? cfg.ownerLabel.trim() : "You";
+const byFilm = new Map(); // normTitle -> labels of the other watchers
+const otherRows = [];
+for (const u of (Array.isArray(cfg.watchedProfiles) ? cfg.watchedProfiles : []).filter((u) => typeof u === "string" && /^[A-Za-z0-9_]+$/.test(u) && u !== cfg.letterboxd)) {
+  const label = String(cfg.watchedLabels?.[u] ?? u).trim().slice(0, 24) || u;
+  for (const f of readJson(`data/letterboxd-watched-${u}.json`, {}).items ?? []) {
+    const k = normTitle(f.title, f.year);
+    byFilm.set(k, [...(byFilm.get(k) ?? []), label]);
+    otherRows.push({ title: f.title, year: f.year, watched: f.firstSeen, by: [label] });
+  }
+}
+const ownerKeys = new Set(WATCHED_ROWS.map((w) => normTitle(w.title, w.year)));
+const ledgerRows = [
+  ...WATCHED_ROWS.map((w) => (byFilm.has(normTitle(w.title, w.year)) ? { ...w, by: [ownerLabel, ...byFilm.get(normTitle(w.title, w.year))] } : w)),
+  ...otherRows.filter((r) => !ownerKeys.has(normTitle(r.title, r.year))),
+];
+const watched = ledgerRows.filter((w) => w.watched && daysBetween(w.watched, today) >= 0)
   .sort((a, b) => (a.watched < b.watched ? 1 : a.watched > b.watched ? -1 : 0)).slice(0, WATCHED_MAX).map((w) => {
     const e = enrichOf(w.title, w.year) ?? {};
     const p = e.providers ?? {};
@@ -303,6 +323,7 @@ const watched = WATCHED_ROWS.filter((w) => w.watched && daysBetween(w.watched, t
       ...(director ? { director } : {}), ...(details(e).runtime ? { runtime: details(e).runtime } : {}),
       apps: mapItem(p).apps, providers: { flatrate: p.flatrate ?? [], free: p.free ?? [], rent: stores(p.rent), buy: stores(p.buy) },
       ...(b ? { backdropUrl: `${IMG}/w780${b}` } : {}), rewatch: rewatched.has(normTitle(w.title, w.year)),
+      ...(w.by ? { by: w.by } : {}),
     };
   });
 

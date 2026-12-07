@@ -66,7 +66,8 @@ test("tonight: a film already in watched.json has no tonight (Dead Ringers)", ()
 test("watched: the whole dated history up to the build date, newest first, same provider shape as list items", () => {
   const rows = JSON.parse(readFileSync(path.join(root, "data/watched.json"), "utf8"));
   for (const [i, doc] of feeds.entries()) {
-    assert.equal(doc.watched.length, rows.filter((w) => w.watched && w.watched <= days[i]).length);
+    // The owner's rows, plus films only an extra profile watched (`by` of one name); a film both watched is already one of the rows.
+    assert.equal(doc.watched.length - doc.watched.filter((w) => w.by?.length === 1).length, rows.filter((w) => w.watched && w.watched <= days[i]).length);
     const dates = doc.watched.map((w) => w.date);
     assert.deepEqual(dates, [...dates].sort().reverse());
     for (const w of doc.watched) {
@@ -86,4 +87,20 @@ test("your list: every unwatched Letterboxd watchlist film is in the row, once",
     for (const i of doc.list.items) assert.ok(!seen.has(norm(i.title, i.year)), i.title);
     assert.ok(doc.list.items.filter((i) => i.source === "letterboxd").length > 60);
   }
+});
+
+test("watched ledger: `by` is optional, a film both watched is one entry marked with both names, none duplicated", () => {
+  for (const doc of feeds) {
+    const tagged = doc.watched.filter((w) => w.by).map((w) => `${w.title}|${w.year}`);
+    assert.equal(new Set(tagged).size, tagged.length, "a tagged film appears once");
+    for (const w of doc.watched) {
+      if (!("by" in w)) continue;
+      assert.ok(Array.isArray(w.by) && w.by.length >= 1 && w.by.every((n) => typeof n === "string" && n), JSON.stringify(w));
+      if (w.by.length > 1) assert.equal(w.by[0], "You", "owner first when both watched");
+    }
+  }
+  // Her films are dated by first sight (2026-12-07 or the sync day), so only the last build date is past them all.
+  const last = feeds[feeds.length - 1];
+  assert.ok(last.watched.some((w) => w.by?.length > 1), "overlap case: at least one film both watched");
+  assert.ok(last.watched.some((w) => w.by?.length === 1), "hers-only case");
 });

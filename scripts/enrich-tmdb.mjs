@@ -63,6 +63,10 @@ let lbWatchlist = [];
     try { lbWatchlist.push(...(JSON.parse(await readFile(path.join(root, file), "utf8")).items ?? [])); } catch {}
   }
   films.push(...lbWatchlist);
+  // Extra profiles' watched history (config.watchedProfiles) shows in the TV Watched ledger, which wants the same enrichment.
+  for (const u of (Array.isArray(cfg.watchedProfiles) ? cfg.watchedProfiles : []).filter((u) => typeof u === "string" && /^[A-Za-z0-9_]+$/.test(u))) {
+    try { films.push(...(JSON.parse(await readFile(path.join(root, `data/letterboxd-watched-${u}.json`), "utf8")).items ?? [])); } catch {}
+  }
 }
 
 // The recommender's picks (data/suggestions.json, { items }) carry a tmdbId; the TV feed's "Picked for you"

@@ -13,6 +13,7 @@ Four tabs: **Watch next** (the ranked queue — logging a film clears it automat
 ```
 config.json          who you are (letterboxd user, region, headline stats);
                      watchedProfiles: extra Letterboxd usernames whose public watched history counts as seen (leaves "Your list")
+                     watchedLabels/ownerLabel: names shown on the TV Watched ledger (`by`) for those profiles / for the owner
                      watchlistProfiles: extra Letterboxd usernames whose public watchlists join the TV "Your list" row
 data/
   profile.json       the prose: thesis, section intros, footnotes
