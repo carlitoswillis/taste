@@ -36,6 +36,11 @@ jobs:
         continue-on-error: true
         run: node scripts/fetch-letterboxd-watchlist.mjs
 
+      # Watched history of each config.watchedProfiles user (public /films/ pages); those films count as seen on the TV.
+      - name: Fetch Letterboxd watched (extra profiles)
+        continue-on-error: true
+        run: node scripts/fetch-letterboxd-watched.mjs
+
       - name: Enrich from TMDB (skipped if no key configured)
         if: ${{ env.TMDB_API_KEY != '' }}
         run: node scripts/enrich-tmdb.mjs
@@ -90,7 +95,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/letterboxd.json data/ratings.json data/watched.json data/enrichment.json data/suggestions.json data/stats.json data/themes.json \
             data/tv-enrichment.json data/tv-suggestions.json data/book-enrichment.json data/book-suggestions.json data/adaptations.json \
-            data/letterboxd-watchlist*.json data/tv-backdrops.json data/tv-provider-seen.json
+            data/letterboxd-watchlist*.json data/letterboxd-watched-*.json data/tv-backdrops.json data/tv-provider-seen.json
           if git diff --cached --quiet; then
             echo "No changes."
           else

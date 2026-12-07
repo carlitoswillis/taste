@@ -153,6 +153,9 @@ const primary = [...fromWatch, ...fromLb];
 const today = process.env.TV_FEED_DATE || dateKey();
 const seenFilm = new Set();
 for (const f of [...readJson("data/watched.json", []), ...readJson("data/ratings.json", []), ...(readJson("data/letterboxd.json", {}).entries ?? [])]) seenFilm.add(normTitle(f.title, f.year));
+// Extra profiles' watched history (config.watchedProfiles -> scripts/fetch-letterboxd-watched.mjs) counts as seen too.
+for (const u of (Array.isArray(cfg.watchedProfiles) ? cfg.watchedProfiles : []).filter((u) => typeof u === "string" && /^[A-Za-z0-9_]+$/.test(u)))
+  for (const f of readJson(`data/letterboxd-watched-${u}.json`, {}).items ?? []) seenFilm.add(normTitle(f.title, f.year));
 // Every unwatched watchlist film is in the row (owner 2026-11-23, "show the whole lists"); only the order rotates.
 const lbPick = fromLb.filter((c) => !seenFilm.has(normTitle(c.title, c.year)));
 const taken = new Set([...fromWatch, ...lbPick].map((c) => c.tmdbId));
