@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T17:52:01.828Z",
+  "generated": "2026-12-07T22:27:03.623Z",
   "edges": [
     {
       "book": {
@@ -1253,7 +1253,7 @@
       "book": {
         "title": "The Return of the King",
         "author": "J. R. R. Tolkien",
-        "olWork": "OL27479W",
+        "olWork": "OL27516W",
         "wikidata": "Q332581"
       },
       "screen": "The Lord of the Rings: The Return of the King (2003)",
@@ -2020,12 +2020,6 @@
       "olKey": "OL18404A",
       "adaptedBy": [
         {
-          "director": "Christopher Nolan",
-          "films": [
-            "The Odyssey"
-          ]
-        },
-        {
           "director": "Joel Coen",
           "films": [
             "O Brother, Where Art Thou?"
@@ -2035,6 +2029,12 @@
           "director": "Ethan Coen",
           "films": [
             "O Brother, Where Art Thou?"
+          ]
+        },
+        {
+          "director": "Christopher Nolan",
+          "films": [
+            "The Odyssey"
           ]
         }
       ],
@@ -2165,6 +2165,20 @@
       "weight": 2.88
     },
     {
+      "name": "Kai Bird",
+      "wikidata": "Q6347357",
+      "olKey": "OL228106A",
+      "adaptedBy": [
+        {
+          "director": "Christopher Nolan",
+          "films": [
+            "Oppenheimer"
+          ]
+        }
+      ],
+      "weight": 2.88
+    },
+    {
       "name": "Jonathan Nolan",
       "wikidata": "Q372788",
       "olKey": null,
@@ -2193,20 +2207,6 @@
       "weight": 2.88
     },
     {
-      "name": "Kai Bird",
-      "wikidata": "Q6347357",
-      "olKey": "OL228106A",
-      "adaptedBy": [
-        {
-          "director": "Christopher Nolan",
-          "films": [
-            "Oppenheimer"
-          ]
-        }
-      ],
-      "weight": 2.88
-    },
-    {
       "name": "Alasdair Gray",
       "wikidata": "Q729121",
       "olKey": "OL343363A",
@@ -2221,20 +2221,6 @@
       "weight": 1.92
     },
     {
-      "name": "Susan Orlean",
-      "wikidata": "Q273168",
-      "olKey": "OL20986A",
-      "adaptedBy": [
-        {
-          "director": "Spike Jonze",
-          "films": [
-            "Adaptation"
-          ]
-        }
-      ],
-      "weight": 1.6
-    },
-    {
       "name": "William Shakespeare",
       "wikidata": "Q692",
       "olKey": "OL9388A",
@@ -2243,6 +2229,20 @@
           "director": "Joel Coen",
           "films": [
             "The Tragedy of Macbeth"
+          ]
+        }
+      ],
+      "weight": 1.6
+    },
+    {
+      "name": "Susan Orlean",
+      "wikidata": "Q273168",
+      "olKey": "OL20986A",
+      "adaptedBy": [
+        {
+          "director": "Spike Jonze",
+          "films": [
+            "Adaptation"
           ]
         }
       ],

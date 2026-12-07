@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T17:53:18.328Z",
+  "generated": "2026-12-07T22:28:51.786Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -145,8 +145,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.246,
-      "votes": 352,
+      "tmdbRating": 8.249,
+      "votes": 354,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.755,
-      "votes": 1098,
+      "tmdbRating": 7.754,
+      "votes": 1099,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -294,8 +294,8 @@
       "title": "CSI: Crime Scene Investigation",
       "year": 2000,
       "tmdbId": 1431,
-      "tmdbRating": 7.589,
-      "votes": 1462,
+      "tmdbRating": 7.592,
+      "votes": 1464,
       "score": 3.0400000000000005,
       "rank": 9,
       "creators": [
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.581,
-      "votes": 5797,
+      "tmdbRating": 8.582,
+      "votes": 5800,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -371,7 +371,7 @@
       "year": 2022,
       "tmdbId": 204284,
       "tmdbRating": 7.974,
-      "votes": 309,
+      "votes": 311,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -404,8 +404,8 @@
       "title": "Who Is America?",
       "year": 2018,
       "tmdbId": 80730,
-      "tmdbRating": 7.377,
-      "votes": 203,
+      "tmdbRating": 7.39,
+      "votes": 204,
       "score": 3.3600000000000003,
       "rank": 12,
       "creators": [
@@ -442,8 +442,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.649,
-      "votes": 582,
+      "tmdbRating": 7.648,
+      "votes": 583,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -481,8 +481,8 @@
       "title": "DAVE",
       "year": 2020,
       "tmdbId": 97084,
-      "tmdbRating": 7.324,
-      "votes": 204,
+      "tmdbRating": 7.322,
+      "votes": 205,
       "score": 3.0400000000000005,
       "rank": 14,
       "creators": [
@@ -550,7 +550,7 @@
       "title": "Gangs of London",
       "year": 2020,
       "tmdbId": 85021,
-      "tmdbRating": 7.805,
+      "tmdbRating": 7.804,
       "votes": 741,
       "score": 2.7,
       "rank": 16,
@@ -764,8 +764,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.665,
-      "votes": 1961,
+      "tmdbRating": 7.666,
+      "votes": 1962,
       "score": 1.92,
       "rank": 22,
       "creators": [

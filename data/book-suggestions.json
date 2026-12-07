@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T17:53:33.895Z",
+  "generated": "2026-12-07T22:29:07.070Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -314,6 +314,23 @@
       "rank": 18
     },
     {
+      "title": "Det Sjunde Inseglet",
+      "author": "Ingmar Bergman",
+      "olWork": "OL2810871W",
+      "year": 1960,
+      "pages": 83,
+      "cover": "https://covers.openlibrary.org/b/id/8276446-M.jpg",
+      "editionCount": 13,
+      "olRating": {
+        "average": 4,
+        "count": 1
+      },
+      "weight": 3.84,
+      "rankScore": 11.68,
+      "why": "Ingmar Bergman adapted him (The Seventh Seal)",
+      "rank": 19
+    },
+    {
       "title": "Lanark",
       "author": "Alasdair Gray",
       "olWork": "OL2466637W",
@@ -328,7 +345,7 @@
       "weight": 3.12,
       "rankScore": 11.24,
       "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
-      "rank": 19
+      "rank": 20
     },
     {
       "title": "The Dog of the South",
@@ -345,7 +362,7 @@
       "weight": 3.2,
       "rankScore": 10.9,
       "why": "Charles Portis — Joel Coen adapted him (True Grit)",
-      "rank": 20
+      "rank": 21
     },
     {
       "title": "True Grit",
@@ -362,7 +379,7 @@
       "weight": 3.2,
       "rankScore": 10.47,
       "why": "Charles Portis — Joel Coen adapted him (True Grit)",
-      "rank": 21
+      "rank": 22
     },
     {
       "title": "Norwood",
@@ -379,7 +396,7 @@
       "weight": 3.2,
       "rankScore": 10.4,
       "why": "Charles Portis — Joel Coen adapted him (True Grit)",
-      "rank": 22
+      "rank": 23
     },
     {
       "title": "1982 Janine",
@@ -396,7 +413,7 @@
       "weight": 3.12,
       "rankScore": 10.24,
       "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
-      "rank": 23
+      "rank": 24
     },
     {
       "title": "Unlikely stories mostly",
@@ -413,7 +430,7 @@
       "weight": 3.12,
       "rankScore": 10.24,
       "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
-      "rank": 24
+      "rank": 25
     },
     {
       "title": "Wildwood: The Wildwood Chronicles",
@@ -430,7 +447,7 @@
       "weight": 2.8,
       "rankScore": 9.43,
       "why": "the book behind Wildwood (2026) 5★",
-      "rank": 25
+      "rank": 26
     },
     {
       "title": "Sunrise on the Reaping",
@@ -447,7 +464,7 @@
       "weight": 1.4,
       "rankScore": 7.32,
       "why": "the book behind The Hunger Games: Sunrise on the Reaping (2026) 4★",
-      "rank": 26
+      "rank": 27
     },
     {
       "title": "Works (Carrie / Night Shift / 'Salem's Lot / Shining)",
@@ -464,7 +481,7 @@
       "weight": 1.17,
       "rankScore": 7.16,
       "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
-      "rank": 27
+      "rank": 28
     },
     {
       "title": "Wood painting",
@@ -481,7 +498,7 @@
       "weight": 2.8,
       "rankScore": 6.6,
       "why": "the book behind The Seventh Seal (1957) 5★",
-      "rank": 28
+      "rank": 29
     },
     {
       "title": "Project Hail Mary",
@@ -490,15 +507,15 @@
       "year": 2021,
       "pages": 496,
       "cover": "https://covers.openlibrary.org/b/id/11200092-M.jpg",
-      "editionCount": 32,
+      "editionCount": 33,
       "olRating": {
-        "average": 4.536946,
-        "count": 203
+        "average": 4.5365853,
+        "count": 205
       },
       "weight": 0.91,
       "rankScore": 6.36,
       "why": "thriller on the page — you over-index on it in film · science fiction on the page — you over-index on it in film",
-      "rank": 29
+      "rank": 30
     },
     {
       "title": "The Orchid Thief",
@@ -515,7 +532,7 @@
       "weight": 1.4,
       "rankScore": 6.23,
       "why": "the book behind Adaptation. (2002) 4★",
-      "rank": 30
+      "rank": 31
     },
     {
       "title": "The Martian",
@@ -532,7 +549,7 @@
       "weight": 0.91,
       "rankScore": 6.22,
       "why": "thriller on the page — you over-index on it in film · science fiction on the page — you over-index on it in film",
-      "rank": 31
+      "rank": 32
     },
     {
       "title": "The Complete Sherlock Holmes [4 novels, 56 stories]",
@@ -549,7 +566,7 @@
       "weight": 0.8,
       "rankScore": 6.1,
       "why": "thriller on the page — you over-index on it in film · mystery on the page — you over-index on it in film",
-      "rank": 32
+      "rank": 33
     },
     {
       "title": "The Green Mile",
@@ -566,7 +583,7 @@
       "weight": 0.86,
       "rankScore": 6.04,
       "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
-      "rank": 33
+      "rank": 34
     },
     {
       "title": "Six of Crows",
@@ -583,7 +600,7 @@
       "weight": 0.73,
       "rankScore": 6,
       "why": "science fiction on the page — you over-index on it in film · mystery on the page — you over-index on it in film",
-      "rank": 34
+      "rank": 35
     },
     {
       "title": "Watchmen",
@@ -600,7 +617,7 @@
       "weight": 0.73,
       "rankScore": 5.93,
       "why": "science fiction on the page — you over-index on it in film · mystery on the page — you over-index on it in film",
-      "rank": 35
+      "rank": 36
     },
     {
       "title": "The Shining",
@@ -611,13 +628,13 @@
       "cover": "https://covers.openlibrary.org/b/id/12376585-M.jpg",
       "editionCount": 98,
       "olRating": {
-        "average": 4.1953645,
-        "count": 302
+        "average": 4.1848183,
+        "count": 303
       },
       "weight": 0.86,
-      "rankScore": 5.92,
+      "rankScore": 5.9,
       "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
-      "rank": 36
+      "rank": 37
     },
     {
       "title": "The Sea of Monsters",
@@ -634,7 +651,7 @@
       "weight": 0.49,
       "rankScore": 5.43,
       "why": "thriller on the page — you over-index on it in film",
-      "rank": 37
+      "rank": 38
     },
     {
       "title": "The Throne of Fire",
@@ -651,7 +668,7 @@
       "weight": 0.42,
       "rankScore": 5.43,
       "why": "science fiction on the page — you over-index on it in film",
-      "rank": 38
+      "rank": 39
     },
     {
       "title": "The Hitchhiker's Guide to the Galaxy",
@@ -668,23 +685,6 @@
       "weight": 0.42,
       "rankScore": 5.37,
       "why": "science fiction on the page — you over-index on it in film",
-      "rank": 39
-    },
-    {
-      "title": "The Silver Eyes (Five Nights At Freddy's #1)",
-      "author": "Scott Cawthon",
-      "olWork": "OL17793648W",
-      "year": 2001,
-      "pages": 400,
-      "cover": "https://covers.openlibrary.org/b/id/8075533-M.jpg",
-      "editionCount": 22,
-      "olRating": {
-        "average": 4.5875,
-        "count": 80
-      },
-      "weight": 0.37,
-      "rankScore": 5.33,
-      "why": "horror on the page — you over-index on it in film",
       "rank": 40
     }
   ]

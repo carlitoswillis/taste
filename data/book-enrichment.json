@@ -1130,7 +1130,7 @@
       }
     ],
     "firstPublished": 1989,
-    "pages": null,
+    "pages": 277,
     "subjects": [
       "Impostors and imposture",
       "Fraud",
@@ -1141,7 +1141,7 @@
     ],
     "coverId": 4650043,
     "cover": "https://covers.openlibrary.org/b/id/4650043-M.jpg",
-    "description": null,
+    "description": "The world's most sought-after con man wrote $2.5 million in bad checks, practiced law without a license, practiced medicine with no medical training, and co-piloted a Pan Am Jet with a fake license. Slated for production at Dream Works Entertainment, and now updated with a new Afterworld, Catch Me If You Can contains all of the elements of the most wildly imaginative fiction, except that Abagnale's exploits actually happened.",
     "editionCount": 3,
     "olRating": {
       "average": 2,
@@ -1970,10 +1970,16 @@
       "Vatican city, fiction",
       "New York Times reviewed",
       "Fiction, thrillers, general",
-      "Fiction, thrillers, suspense"
+      "Fiction, thrillers, suspense",
+      "Popes",
+      "Election",
+      "Fiction",
+      "Cardinals",
+      "Papacy",
+      "Literary"
     ],
-    "coverId": 14432640,
-    "cover": "https://covers.openlibrary.org/b/id/14432640-M.jpg",
+    "coverId": 15393976,
+    "cover": "https://covers.openlibrary.org/b/id/15393976-M.jpg",
     "description": "The pope is dead. Behind the locked doors of the Sistine Chapel, one hundred and eighteen cardinals from all over the globe will gather to cast their votes in the world's most secretive election. They are holy men. But they are not immune to the human temptations of power and glory. And they are not above the tribalism and factionalism that consumes humanity. When all is said and done, one of them will become the most powerful spiritual figure on Earth.",
     "editionCount": 6,
     "olRating": {
@@ -2462,8 +2468,8 @@
     "description": "One Ring to rule them all, One Ring to find them, One Ring to bring them all and in the darkness bind them.\r\n\r\n“A unique, wholly realized other world, evoked from deep in the well of Time, massively detailed, absorbingly entertaining, profound in meaning.”—The New York Times\r\n\r\nIn ancient times the Rings of Power were crafted by the Elven-smiths, and Sauron, the Dark Lord, forged the One Ring, filling it with his own power so that he could rule all others. But the One Ring was taken from him, and though he sought it throughout Middle-earth, it remained lost to him. After many ages it fell into",
     "editionCount": 319,
     "olRating": {
-      "average": 4.346247,
-      "count": 413
+      "average": 4.3493977,
+      "count": 415
     },
     "adaptedAs": [
       "The Lord of the Rings: The Fellowship of the Ring (2001)"
@@ -2529,8 +2535,7 @@
       "count": 229
     },
     "adaptedAs": [
-      "The Lord of the Rings: The Two Towers (2002)",
-      "The Lord of the Rings: The Return of the King (2003)"
+      "The Lord of the Rings: The Two Towers (2002)"
     ]
   },
   "American Psycho (Bret Easton Ellis)": {
@@ -2584,7 +2589,7 @@
       }
     ],
     "firstPublished": 1986,
-    "pages": 245,
+    "pages": 248,
     "subjects": [
       "Vietnam Conflict",
       "College football",
@@ -2604,8 +2609,8 @@
     "description": "A man named Forest Gump sits at a bus stop and tells everyone about his life. It starts in a doctor's office when he gets leg braces. Then he goes to school where he meets Jenny, and his entire school career and football. Then it goes on to college football. then to Vietnam where he meets bubba. then bubba dies and forest saves a whole platoon. After the war forest gets a medal of honor and runs across America. Then his mom dies. Then he finds jenny again. They have a kid and get married. Then jenny dies. Then the book ends but there is more than this in the town of Greenbow Alabama.",
     "editionCount": 41,
     "olRating": {
-      "average": 4,
-      "count": 9
+      "average": 4.1666665,
+      "count": 12
     },
     "adaptedAs": [
       "Forrest Gump (1994)"
