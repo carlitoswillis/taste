@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T22:50:47.693Z",
+  "generated": "2026-12-08T21:22:32.521Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -455,14 +455,14 @@
       "olWork": "OL43426400W",
       "year": 2025,
       "pages": 400,
-      "cover": "https://covers.openlibrary.org/b/id/14847912-M.jpg",
+      "cover": "https://covers.openlibrary.org/b/id/14847911-M.jpg",
       "editionCount": 12,
       "olRating": {
-        "average": 4.5238094,
-        "count": 42
+        "average": 4.5348835,
+        "count": 43
       },
       "weight": 1.4,
-      "rankScore": 7.32,
+      "rankScore": 7.33,
       "why": "the book behind The Hunger Games: Sunrise on the Reaping (2026) 4★",
       "rank": 27
     },

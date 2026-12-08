@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T22:50:16.908Z",
+  "generated": "2026-12-08T21:21:58.885Z",
   "basedOn": 38,
   "head": 12,
   "items": [
@@ -236,8 +236,8 @@
       "title": "In Bruges",
       "year": 2008,
       "tmdbId": 8321,
-      "tmdbRating": 7.503,
-      "votes": 6157,
+      "tmdbRating": 7.5,
+      "votes": 6159,
       "themes": [
         "cruel-comedy"
       ],
@@ -276,7 +276,7 @@
       "year": 2022,
       "tmdbId": 674324,
       "tmdbRating": 7.466,
-      "votes": 3709,
+      "votes": 3710,
       "themes": [
         "cruel-comedy"
       ],
@@ -390,9 +390,9 @@
       "title": "The Florida Project",
       "year": 2017,
       "tmdbId": 394117,
-      "tmdbRating": 7.425,
-      "votes": 3263,
-      "score": 6.36,
+      "tmdbRating": 7.4,
+      "votes": 3264,
+      "score": 6.3,
       "rank": 11,
       "director": [
         "Sean Baker"
@@ -571,8 +571,8 @@
       "title": "Barton Fink",
       "year": 1991,
       "tmdbId": 290,
-      "tmdbRating": 7.46,
-      "votes": 2011,
+      "tmdbRating": 7.459,
+      "votes": 2012,
       "score": 10.9,
       "rank": 16,
       "director": [
@@ -607,9 +607,9 @@
       "title": "Miller's Crossing",
       "year": 1990,
       "tmdbId": 379,
-      "tmdbRating": 7.448,
-      "votes": 1970,
-      "score": 10.83,
+      "tmdbRating": 7.449,
+      "votes": 1972,
+      "score": 10.84,
       "rank": 17,
       "director": [
         "Joel Coen",
@@ -644,7 +644,7 @@
       "year": 1985,
       "tmdbId": 11368,
       "tmdbRating": 7.249,
-      "votes": 1736,
+      "votes": 1737,
       "score": 9.3,
       "rank": 18,
       "director": [
@@ -749,8 +749,8 @@
       "title": "Three Billboards Outside Ebbing, Missouri",
       "year": 2017,
       "tmdbId": 359940,
-      "tmdbRating": 8.048,
-      "votes": 11407,
+      "tmdbRating": 8.049,
+      "votes": 11408,
       "score": 6.48,
       "rank": 21,
       "director": [
@@ -790,7 +790,7 @@
       "year": 2006,
       "tmdbId": 1255,
       "tmdbRating": 6.981,
-      "votes": 3337,
+      "votes": 3338,
       "score": 5.6,
       "rank": 22,
       "director": [
@@ -860,7 +860,7 @@
       "year": 2016,
       "tmdbId": 313297,
       "tmdbRating": 7.652,
-      "votes": 4033,
+      "votes": 4034,
       "score": 4.68,
       "rank": 24,
       "director": [
@@ -899,11 +899,11 @@
       "year": 2024,
       "tmdbId": 1029955,
       "tmdbRating": 6.468,
-      "votes": 1425,
+      "votes": 1426,
       "themes": [
         "cruel-comedy"
       ],
-      "score": 3.59,
+      "score": 3.6,
       "rank": 25,
       "director": [
         "Yorgos Lanthimos"
@@ -954,6 +954,7 @@
       "providers": {
         "flatrate": [
           "fuboTV",
+          "JustWatch TV Plus",
           "Magnolia Selects Amazon Channel"
         ],
         "rent": [
@@ -974,49 +975,13 @@
       "why": "Sean Baker wrote and directed this — you rated Anora 5★"
     },
     {
-      "title": "The Hateful Eight",
-      "year": 2015,
-      "tmdbId": 273248,
-      "tmdbRating": 7.758,
-      "votes": 15928,
-      "score": 4.56,
-      "rank": 27,
-      "director": [
-        "Quentin Tarantino"
-      ],
-      "runtime": 188,
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Western"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg",
-      "providers": {
-        "flatrate": [
-          "MovieSphere+ Amazon Channel"
-        ],
-        "rent": [
-          "Amazon Video",
-          "Apple TV Store",
-          "Google Play Movies",
-          "YouTube"
-        ]
-      },
-      "scores": {
-        "rt": 74,
-        "metacritic": 68,
-        "imdb": 7.8
-      },
-      "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
-    },
-    {
       "title": "Kill Bill: Vol. 2",
       "year": 2004,
       "tmdbId": 393,
-      "tmdbRating": 7.872,
-      "votes": 15777,
+      "tmdbRating": 7.871,
+      "votes": 15778,
       "score": 4.56,
-      "rank": 28,
+      "rank": 27,
       "director": [
         "Quentin Tarantino"
       ],
@@ -1045,6 +1010,42 @@
         "rt": 84,
         "metacritic": 83,
         "imdb": 8
+      },
+      "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
+    },
+    {
+      "title": "The Hateful Eight",
+      "year": 2015,
+      "tmdbId": 273248,
+      "tmdbRating": 7.758,
+      "votes": 15930,
+      "score": 4.56,
+      "rank": 28,
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "runtime": 188,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Western"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg",
+      "providers": {
+        "flatrate": [
+          "MovieSphere+ Amazon Channel"
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ]
+      },
+      "scores": {
+        "rt": 74,
+        "metacritic": 68,
+        "imdb": 7.8
       },
       "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
     },
@@ -1202,8 +1203,8 @@
       "title": "Thelma & Louise",
       "year": 1991,
       "tmdbId": 1541,
-      "tmdbRating": 7.598,
-      "votes": 4121,
+      "tmdbRating": 7.6,
+      "votes": 4122,
       "themes": [
         "surveillance"
       ],
@@ -1325,7 +1326,7 @@
       "year": 2026,
       "tmdbId": 454639,
       "tmdbRating": 7.056,
-      "votes": 2416,
+      "votes": 2418,
       "score": 3.68,
       "rank": 36,
       "director": [
@@ -1384,7 +1385,7 @@
       "year": 2007,
       "tmdbId": 1991,
       "tmdbRating": 6.838,
-      "votes": 5936,
+      "votes": 5937,
       "score": 3.56,
       "rank": 38,
       "director": [
@@ -1398,7 +1399,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/vtu6H4NWnQVqEp3aanUq3hNeeot.jpg",
       "providers": {
         "flatrate": [
-          "fuboTV",
           "Shudder",
           "MovieSphere+ Amazon Channel",
           "Howdy Amazon Channel"
@@ -1460,7 +1460,7 @@
       "year": 2024,
       "tmdbId": 957304,
       "tmdbRating": 5.5,
-      "votes": 652,
+      "votes": 653,
       "score": 3.39,
       "rank": 40,
       "director": [
@@ -1497,8 +1497,8 @@
       "title": "The Dog Stars",
       "year": 2026,
       "tmdbId": 1384216,
-      "tmdbRating": 7.174,
-      "votes": 1178,
+      "tmdbRating": 7.169,
+      "votes": 1192,
       "themes": [
         "grief-horror"
       ],
@@ -1556,8 +1556,8 @@
       "title": "I'm Here",
       "year": 2010,
       "tmdbId": 37058,
-      "tmdbRating": 7.202,
-      "votes": 203,
+      "tmdbRating": 7.206,
+      "votes": 204,
       "score": 3.26,
       "rank": 43,
       "director": [
@@ -1646,8 +1646,8 @@
       "title": "Mad Max 2",
       "year": 1981,
       "tmdbId": 8810,
-      "tmdbRating": 7.396,
-      "votes": 4432,
+      "tmdbRating": 7.395,
+      "votes": 4438,
       "score": 3.21,
       "rank": 46,
       "director": [
@@ -1677,8 +1677,8 @@
       "title": "Where the Wild Things Are",
       "year": 2009,
       "tmdbId": 16523,
-      "tmdbRating": 6.5,
-      "votes": 2110,
+      "tmdbRating": 6.501,
+      "votes": 2111,
       "score": 3.06,
       "rank": 47,
       "director": [
@@ -1740,9 +1740,9 @@
       "title": "IF",
       "year": 2024,
       "tmdbId": 639720,
-      "tmdbRating": 6.919,
+      "tmdbRating": 6.9,
       "votes": 1752,
-      "score": 2.95,
+      "score": 2.92,
       "rank": 49,
       "director": [
         "John Krasinski"
@@ -1813,7 +1813,7 @@
       "year": 1982,
       "tmdbId": 78,
       "tmdbRating": 7.935,
-      "votes": 15770,
+      "votes": 15774,
       "score": 2.88,
       "rank": 51,
       "director": [
@@ -1842,7 +1842,7 @@
       "year": 2001,
       "tmdbId": 855,
       "tmdbRating": 7.412,
-      "votes": 6782,
+      "votes": 6783,
       "score": 2.88,
       "rank": 52,
       "director": [
@@ -1871,44 +1871,13 @@
       "why": "Ridley Scott directed this — you rated Prometheus 4.5★"
     },
     {
-      "title": "Street Fighter",
-      "year": 2026,
-      "tmdbId": 1153576,
-      "tmdbRating": 6.5,
-      "votes": 590,
-      "score": 2.84,
-      "rank": 53,
-      "director": [
-        "Kitao Sakurai"
-      ],
-      "runtime": 120,
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "providers": {
-        "flatrate": [],
-        "rent": [
-          "Amazon Video",
-          "Apple TV Store",
-          "JustWatch TV Store",
-          "Google Play Movies",
-          "YouTube",
-          "Fandango At Home",
-          "Plex"
-        ]
-      },
-      "why": "Kitao Sakurai wrote and directed this — you rated Bad Trip 4★"
-    },
-    {
       "title": "Bumblebee",
       "year": 2018,
       "tmdbId": 424783,
       "tmdbRating": 6.728,
-      "votes": 6988,
+      "votes": 6991,
       "score": 2.84,
-      "rank": 54,
+      "rank": 53,
       "director": [
         "Travis Knight"
       ],
@@ -1940,15 +1909,46 @@
       "why": "Travis Knight directed this — you rated Wildwood 5★"
     },
     {
+      "title": "Street Fighter",
+      "year": 2026,
+      "tmdbId": 1153576,
+      "tmdbRating": 6.464,
+      "votes": 603,
+      "score": 2.81,
+      "rank": 54,
+      "director": [
+        "Kitao Sakurai"
+      ],
+      "runtime": 120,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "providers": {
+        "flatrate": [],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "JustWatch TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home",
+          "Plex"
+        ]
+      },
+      "why": "Kitao Sakurai wrote and directed this — you rated Bad Trip 4★"
+    },
+    {
       "title": "Love Lies Bleeding",
       "year": 2024,
       "tmdbId": 948549,
-      "tmdbRating": 6.587,
-      "votes": 1085,
+      "tmdbRating": 6.584,
+      "votes": 1086,
       "themes": [
         "body-horror"
       ],
-      "score": 2.12,
+      "score": 2.11,
       "rank": 55,
       "director": [
         "Rose Glass"
@@ -1983,8 +1983,8 @@
       "score": 2.61,
       "rank": 56,
       "director": [
-        "Bong Joon Ho",
         "Leos Carax",
+        "Bong Joon Ho",
         "Michel Gondry"
       ],
       "runtime": 112,
@@ -2008,7 +2008,7 @@
       "year": 1993,
       "tmdbId": 9386,
       "tmdbRating": 6.979,
-      "votes": 1934,
+      "votes": 1936,
       "themes": [
         "surveillance"
       ],
@@ -2138,8 +2138,8 @@
       "title": "Mad Max",
       "year": 1979,
       "tmdbId": 9659,
-      "tmdbRating": 6.683,
-      "votes": 5239,
+      "tmdbRating": 6.682,
+      "votes": 5244,
       "score": 2.32,
       "rank": 61,
       "director": [
@@ -2172,9 +2172,9 @@
       "title": "The Hollars",
       "year": 2016,
       "tmdbId": 325346,
-      "tmdbRating": 6.309,
-      "votes": 343,
-      "score": 2.27,
+      "tmdbRating": 6.32,
+      "votes": 344,
+      "score": 2.28,
       "rank": 62,
       "director": [
         "John Krasinski"
@@ -2204,8 +2204,8 @@
       "title": "Sacrifice",
       "year": 2026,
       "tmdbId": 1284186,
-      "tmdbRating": 5.413,
-      "votes": 184,
+      "tmdbRating": 5.422,
+      "votes": 186,
       "themes": [
         "grief-horror",
         "cruel-comedy"
@@ -2235,8 +2235,8 @@
       "title": "The Witches of Eastwick",
       "year": 1987,
       "tmdbId": 6069,
-      "tmdbRating": 6.531,
-      "votes": 1677,
+      "tmdbRating": 6.532,
+      "votes": 1680,
       "score": 2.09,
       "rank": 64,
       "director": [
@@ -2299,8 +2299,8 @@
       "title": "Havoc",
       "year": 2025,
       "tmdbId": 668489,
-      "tmdbRating": 6.372,
-      "votes": 1419,
+      "tmdbRating": 6.368,
+      "votes": 1420,
       "score": 1.93,
       "rank": 66,
       "director": [
@@ -2328,7 +2328,7 @@
       "year": 2015,
       "tmdbId": 166424,
       "tmdbRating": 4.432,
-      "votes": 6652,
+      "votes": 6654,
       "themes": [
         "body-horror"
       ],
@@ -2401,7 +2401,7 @@
       "year": 2013,
       "tmdbId": 49521,
       "tmdbRating": 6.665,
-      "votes": 16908,
+      "votes": 16914,
       "score": 1.47,
       "rank": 69,
       "director": [
@@ -2460,8 +2460,8 @@
       "title": "Minority Report",
       "year": 2002,
       "tmdbId": 180,
-      "tmdbRating": 7.36,
-      "votes": 10212,
+      "tmdbRating": 7.361,
+      "votes": 10215,
       "themes": [
         "grief-horror"
       ],
@@ -2569,13 +2569,13 @@
       "title": "Haunt",
       "year": 2019,
       "tmdbId": 517116,
-      "tmdbRating": 6.653,
-      "votes": 1462,
+      "tmdbRating": 6.651,
+      "votes": 1464,
       "score": 1.14,
       "rank": 74,
       "director": [
-        "Scott Beck",
-        "Bryan Woods"
+        "Bryan Woods",
+        "Scott Beck"
       ],
       "runtime": 93,
       "genres": [
@@ -2602,7 +2602,7 @@
       "year": 1998,
       "tmdbId": 9313,
       "tmdbRating": 6.649,
-      "votes": 4317,
+      "votes": 4318,
       "themes": [
         "doubling"
       ],
@@ -2708,8 +2708,8 @@
       "title": "65",
       "year": 2023,
       "tmdbId": 700391,
-      "tmdbRating": 5.937,
-      "votes": 3071,
+      "tmdbRating": 5.936,
+      "votes": 3073,
       "score": 0.73,
       "rank": 78,
       "director": [
@@ -2742,8 +2742,8 @@
       "title": "Creed II",
       "year": 2018,
       "tmdbId": 480530,
-      "tmdbRating": 7.032,
-      "votes": 6026,
+      "tmdbRating": 7.033,
+      "votes": 6030,
       "score": 0.71,
       "rank": 79,
       "director": [
@@ -2809,7 +2809,7 @@
       "year": 2022,
       "tmdbId": 539681,
       "tmdbRating": 7.124,
-      "votes": 1825,
+      "votes": 1826,
       "score": 0.64,
       "rank": 81,
       "director": [
@@ -2846,8 +2846,8 @@
       "title": "Next Gen",
       "year": 2018,
       "tmdbId": 523777,
-      "tmdbRating": 6.997,
-      "votes": 898,
+      "tmdbRating": 6.996,
+      "votes": 900,
       "score": 0.58,
       "rank": 82,
       "director": [
@@ -2933,7 +2933,7 @@
       "year": 2021,
       "tmdbId": 379686,
       "tmdbRating": 6.603,
-      "votes": 4353,
+      "votes": 4355,
       "score": 0.46,
       "rank": 85,
       "director": [
@@ -2970,7 +2970,7 @@
       "year": 2002,
       "tmdbId": 4912,
       "tmdbRating": 6.669,
-      "votes": 1341,
+      "votes": 1345,
       "score": 0.4,
       "rank": 86,
       "director": [
@@ -3098,7 +3098,7 @@
       "year": 2019,
       "tmdbId": 458253,
       "tmdbRating": 6.883,
-      "votes": 990,
+      "votes": 991,
       "score": 0.35,
       "rank": 90,
       "director": [
@@ -3130,8 +3130,8 @@
       "title": "The Boogeyman",
       "year": 2023,
       "tmdbId": 532408,
-      "tmdbRating": 6.367,
-      "votes": 1232,
+      "tmdbRating": 6.369,
+      "votes": 1233,
       "score": 0.33,
       "rank": 91,
       "director": [
@@ -3163,7 +3163,7 @@
       "year": 2001,
       "tmdbId": 441,
       "tmdbRating": 5.978,
-      "votes": 312,
+      "votes": 313,
       "score": 0.33,
       "rank": 92,
       "director": [
@@ -3221,7 +3221,7 @@
       "year": 2016,
       "tmdbId": 333385,
       "tmdbRating": 6.445,
-      "votes": 1533,
+      "votes": 1535,
       "score": 0.29,
       "rank": 94,
       "director": [
@@ -3255,13 +3255,13 @@
       "score": 0.27,
       "rank": 95,
       "director": [
-        "Adam Wingard",
-        "Gregg Hale",
-        "Eduardo Sánchez",
         "Simon Barrett",
+        "Adam Wingard",
+        "Eduardo Sánchez",
+        "Gregg Hale",
         "Timo Tjahjanto",
-        "Jason Eisener",
-        "Gareth Evans"
+        "Gareth Evans",
+        "Jason Eisener"
       ],
       "runtime": 96,
       "genres": [
@@ -3288,7 +3288,7 @@
       "year": 2017,
       "tmdbId": 400106,
       "tmdbRating": 6.162,
-      "votes": 6194,
+      "votes": 6196,
       "score": 0.17,
       "rank": 96,
       "director": [
@@ -3350,7 +3350,7 @@
       "year": 1954,
       "tmdbId": 567,
       "tmdbRating": 8.333,
-      "votes": 7554,
+      "votes": 7555,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3431,7 +3431,7 @@
       "year": 1998,
       "tmdbId": 10494,
       "tmdbRating": 8.292,
-      "votes": 3480,
+      "votes": 3483,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3496,7 +3496,7 @@
       "year": 1950,
       "tmdbId": 599,
       "tmdbRating": 8.271,
-      "votes": 3124,
+      "votes": 3126,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3526,8 +3526,8 @@
       "title": "Life Is Beautiful",
       "year": 1997,
       "tmdbId": 637,
-      "tmdbRating": 8.4,
-      "votes": 14474,
+      "tmdbRating": 8.434,
+      "votes": 14475,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3592,8 +3592,8 @@
       "title": "The Great Dictator",
       "year": 1940,
       "tmdbId": 914,
-      "tmdbRating": 8.281,
-      "votes": 3907,
+      "tmdbRating": 8.28,
+      "votes": 3909,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [

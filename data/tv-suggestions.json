@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T22:50:30.238Z",
+  "generated": "2026-12-08T21:22:13.663Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -145,8 +145,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.249,
-      "votes": 354,
+      "tmdbRating": 8.3,
+      "votes": 355,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -186,7 +186,7 @@
       "year": 2023,
       "tmdbId": 154385,
       "tmdbRating": 7.754,
-      "votes": 1099,
+      "votes": 1100,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -260,7 +260,7 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.799,
+      "tmdbRating": 7.8,
       "votes": 1003,
       "score": 3.0400000000000005,
       "rank": 8,
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.582,
-      "votes": 5800,
+      "votes": 5806,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -481,8 +481,8 @@
       "title": "DAVE",
       "year": 2020,
       "tmdbId": 97084,
-      "tmdbRating": 7.322,
-      "votes": 205,
+      "tmdbRating": 7.33,
+      "votes": 206,
       "score": 3.0400000000000005,
       "rank": 14,
       "creators": [
@@ -515,7 +515,7 @@
       "title": "Butterfly",
       "year": 2025,
       "tmdbId": 227114,
-      "tmdbRating": 7.169,
+      "tmdbRating": 7.2,
       "votes": 157,
       "score": 3.0400000000000005,
       "rank": 15,
@@ -590,8 +590,8 @@
       "title": "Mr. Pickles",
       "year": 2014,
       "tmdbId": 61593,
-      "tmdbRating": 8.125,
-      "votes": 881,
+      "tmdbRating": 8.122,
+      "votes": 882,
       "score": 2.16,
       "rank": 17,
       "creators": [
@@ -664,8 +664,8 @@
       "title": "Blue Mountain State",
       "year": 2010,
       "tmdbId": 31941,
-      "tmdbRating": 7.572,
-      "votes": 493,
+      "tmdbRating": 7.576,
+      "votes": 495,
       "score": 2.16,
       "rank": 19,
       "creators": [

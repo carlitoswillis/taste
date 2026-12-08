@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T22:49:20.875Z",
+  "generated": "2026-12-08T21:20:56.662Z",
   "edges": [
     {
       "book": {
@@ -55,19 +55,6 @@
     },
     {
       "book": {
-        "title": "No Country for Old Men",
-        "author": "Cormac McCarthy",
-        "olWork": "OL40875W",
-        "wikidata": "Q611689"
-      },
-      "screen": "No Country for Old Men (2007)",
-      "screenId": "m:6977",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
         "title": "Poor Things",
         "author": "Alasdair Gray",
         "olWork": "OL2466636W",
@@ -75,6 +62,19 @@
       },
       "screen": "Poor Things (2023)",
       "screenId": "m:792307",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "No Country for Old Men",
+        "author": "Cormac McCarthy",
+        "olWork": "OL40875W",
+        "wikidata": "Q611689"
+      },
+      "screen": "No Country for Old Men (2007)",
+      "screenId": "m:6977",
       "status": "confirmed",
       "source": "wikidata",
       "read": false
@@ -536,6 +536,357 @@
     },
     {
       "book": {
+        "title": "Dracula",
+        "author": "Bram Stoker",
+        "olWork": "OL85892W",
+        "wikidata": "Q41542"
+      },
+      "screen": "Nosferatu (2024)",
+      "screenId": "m:426063",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Harry Potter and the Philosopher's Stone",
+        "author": "J. K. Rowling",
+        "olWork": "OL82563W",
+        "wikidata": "Q43361"
+      },
+      "screen": "Harry Potter and the Philosopher's Stone (2001)",
+      "screenId": "m:671",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Harry Potter and the Prisoner of Azkaban",
+        "author": "J. K. Rowling",
+        "olWork": "OL82536W",
+        "wikidata": "Q47598"
+      },
+      "screen": "Harry Potter and the Prisoner of Azkaban (2004)",
+      "screenId": "m:673",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Frankenstein; or, The Modern Prometheus",
+        "author": "Mary Shelley",
+        "olWork": "OL450063W",
+        "wikidata": "Q150827"
+      },
+      "screen": "Victor Frankenstein (2015)",
+      "screenId": "m:228066",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Nosferatu",
+        "author": "F. W. Murnau",
+        "olWork": null,
+        "wikidata": "Q151895"
+      },
+      "screen": "Nosferatu (2024)",
+      "screenId": "m:426063",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Fellowship of the Ring",
+        "author": "J. R. R. Tolkien",
+        "olWork": "OL14933414W",
+        "wikidata": "Q208002"
+      },
+      "screen": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+      "screenId": "m:120",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Return of the King",
+        "author": "J. R. R. Tolkien",
+        "olWork": "OL27516W",
+        "wikidata": "Q332581"
+      },
+      "screen": "The Lord of the Rings: The Return of the King (2003)",
+      "screenId": "m:122",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Crow",
+        "author": "James O'Barr",
+        "olWork": null,
+        "wikidata": "Q466708"
+      },
+      "screen": "The Crow (1994)",
+      "screenId": "m:9495",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Dead Zone",
+        "author": "Stephen King",
+        "olWork": "OL81630W",
+        "wikidata": "Q466790"
+      },
+      "screen": "The Dead Zone (1983)",
+      "screenId": "m:11336",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Coraline",
+        "author": "Neil Gaiman",
+        "olWork": "OL679358W",
+        "wikidata": "Q475125"
+      },
+      "screen": "Coraline (2009)",
+      "screenId": "m:14836",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Do Androids Dream of Electric Sheep?",
+        "author": "Philip K. Dick",
+        "olWork": "OL2172372W",
+        "wikidata": "Q605249"
+      },
+      "screen": "Blade Runner (1982)",
+      "screenId": "m:78",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Hellblazer",
+        "author": "Alan Moore, Garth Ennis, Jamie Delano",
+        "olWork": null,
+        "wikidata": "Q1035139"
+      },
+      "screen": "Constantine (2005)",
+      "screenId": "m:561",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Jaws",
+        "author": "Peter Benchley",
+        "olWork": "OL3454888W",
+        "wikidata": "Q1322449"
+      },
+      "screen": "Jaws (1975)",
+      "screenId": "m:578",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Invisible Man",
+        "author": "H. G. Wells",
+        "olWork": "OL52266W",
+        "wikidata": "Q1539509"
+      },
+      "screen": "The Invisible Man (2020)",
+      "screenId": "m:570670",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Notebook",
+        "author": "Nicholas Sparks",
+        "olWork": "OL995215M",
+        "wikidata": "Q1886814"
+      },
+      "screen": "The Notebook (2004)",
+      "screenId": "m:11036",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Brokeback Mountain",
+        "author": "Annie Proulx",
+        "olWork": "OL265677W",
+        "wikidata": "Q2699263"
+      },
+      "screen": "Brokeback Mountain (2005)",
+      "screenId": "m:142",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Fingersmith",
+        "author": "Sarah Waters",
+        "olWork": "OL35581651W",
+        "wikidata": "Q2756027"
+      },
+      "screen": "The Handmaiden (2016)",
+      "screenId": "m:290098",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Giving Tree",
+        "author": "Shel Silverstein",
+        "olWork": "OL20944735M",
+        "wikidata": "Q2915384"
+      },
+      "screen": "I'm Here (2010)",
+      "screenId": "m:37058",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Under the Skin",
+        "author": "Michel Faber",
+        "olWork": "OL56004W",
+        "wikidata": "Q3965250"
+      },
+      "screen": "Under the Skin (2013)",
+      "screenId": "m:97370",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Memento Mori",
+        "author": "Jonathan Nolan",
+        "olWork": null,
+        "wikidata": "Q6815203"
+      },
+      "screen": "Memento (2000)",
+      "screenId": "m:77",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Martian",
+        "author": "Andy Weir",
+        "olWork": "OL32815550M",
+        "wikidata": "Q17111624"
+      },
+      "screen": "The Martian (2015)",
+      "screenId": "m:286217",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Be Cool",
+        "author": "Elmore Leonard",
+        "olWork": "OL111640W",
+        "wikidata": "Q20888931"
+      },
+      "screen": "Be Cool (2005)",
+      "screenId": "m:4551",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Power of the Dog",
+        "author": "Thomas Savage",
+        "olWork": "OL4649188W",
+        "wikidata": "Q108587556"
+      },
+      "screen": "The Power of the Dog (2021)",
+      "screenId": "m:600583",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Last Duel",
+        "author": "Eric Jager",
+        "olWork": "OL15827118W",
+        "wikidata": "Q7745728"
+      },
+      "screen": "The Last Duel (2021)",
+      "screenId": "m:617653",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Bullet Train",
+        "author": "Kōtarō Isaka",
+        "olWork": "OL24375262W",
+        "wikidata": "Q11340979"
+      },
+      "screen": "Bullet Train (2022)",
+      "screenId": "m:718930",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Djinn in the Nightingale's Eye",
+        "author": "A. S. Byatt",
+        "olWork": "OL115631W",
+        "wikidata": "Q21584316"
+      },
+      "screen": "Three Thousand Years of Longing (2022)",
+      "screenId": "m:556694",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Ballad of Songbirds and Snakes",
+        "author": "Suzanne Collins",
+        "olWork": "OL28122267M",
+        "wikidata": "Q81925268"
+      },
+      "screen": "The Hunger Games: The Ballad of Songbirds & Snakes (2023)",
+      "screenId": "m:695721",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
         "title": "Seven Pillars of Wisdom",
         "author": "T. E. Lawrence",
         "olWork": "OL830503W",
@@ -829,695 +1180,6 @@
       },
       "screen": "Don't Look Now (1973)",
       "screenId": "m:931",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Where the Wild Things Are",
-        "author": "Maurice Sendak",
-        "olWork": "OL15638539W",
-        "wikidata": "Q13912"
-      },
-      "screen": "Where the Wild Things Are (2009)",
-      "screenId": "m:16523",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Harry Potter and the Goblet of Fire",
-        "author": "J. K. Rowling",
-        "olWork": "OL82560W",
-        "wikidata": "Q46751"
-      },
-      "screen": "Harry Potter and the Goblet of Fire (2005)",
-      "screenId": "m:674",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Harry Potter and the Chamber of Secrets",
-        "author": "J. K. Rowling",
-        "olWork": "OL82537W",
-        "wikidata": "Q47209"
-      },
-      "screen": "Harry Potter and the Chamber of Secrets (2002)",
-      "screenId": "m:672",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "King Lear",
-        "author": "William Shakespeare",
-        "olWork": "OL259026W",
-        "wikidata": "Q181598"
-      },
-      "screen": "Ran (1985)",
-      "screenId": "m:11645",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Eclipse",
-        "author": "Stephenie Meyer",
-        "olWork": "OL5720035W",
-        "wikidata": "Q212473"
-      },
-      "screen": "The Twilight Saga: Eclipse (2010)",
-      "screenId": "m:24021",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "One Day",
-        "author": "David Nicholls",
-        "olWork": "OL15424701W",
-        "wikidata": "Q232153"
-      },
-      "screen": "One Day (2011)",
-      "screenId": "m:51828",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "It",
-        "author": "Stephen King",
-        "olWork": "OL81613W",
-        "wikidata": "Q602288"
-      },
-      "screen": "It (2017)",
-      "screenId": "m:346364",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Vicomte of Bragelonne: Ten Years Later",
-        "author": "Alexandre Dumas",
-        "olWork": "OL36856W",
-        "wikidata": "Q769001"
-      },
-      "screen": "The Man in the Iron Mask (1998)",
-      "screenId": "m:9313",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Fight Club",
-        "author": "Chuck Palahniuk",
-        "olWork": "OL18941W",
-        "wikidata": "Q837283"
-      },
-      "screen": "Fight Club (1999)",
-      "screenId": "m:550",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Roadside Picnic",
-        "author": "Arkady and Boris Strugatsky",
-        "olWork": "OL16465148W",
-        "wikidata": "Q848517"
-      },
-      "screen": "Stalker (1979)",
-      "screenId": "m:1398",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Silence of the Lambs",
-        "author": "Thomas Harris",
-        "olWork": "OL24376962M",
-        "wikidata": "Q897685"
-      },
-      "screen": "The Silence of the Lambs (1991)",
-      "screenId": "m:274",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "City of God",
-        "author": "Paulo Lins",
-        "olWork": "OL1756960W",
-        "wikidata": "Q946496"
-      },
-      "screen": "City of God (2002)",
-      "screenId": "m:598",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Cosmopolis",
-        "author": "Don DeLillo",
-        "olWork": "OL3562808M",
-        "wikidata": "Q1083795"
-      },
-      "screen": "Cosmopolis (2012)",
-      "screenId": "m:49014",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Double",
-        "author": "José Saramago",
-        "olWork": "OL7923009W",
-        "wikidata": "Q1192973"
-      },
-      "screen": "Enemy (2013)",
-      "screenId": "m:181886",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Psycho",
-        "author": "Robert Bloch",
-        "olWork": null,
-        "wikidata": "Q1275361"
-      },
-      "screen": "Psycho (1960)",
-      "screenId": "m:539",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Pelle the Conqueror",
-        "author": "Martin Andersen Nexø",
-        "olWork": null,
-        "wikidata": "Q1642629"
-      },
-      "screen": "Pelle the Conqueror (1987)",
-      "screenId": "m:11174",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Old Boy",
-        "author": "Garon Tsuchiya, Nobuaki Minegishi",
-        "olWork": null,
-        "wikidata": "Q1648035"
-      },
-      "screen": "Oldboy (2003)",
-      "screenId": "m:670",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Super-Toys Last All Summer Long",
-        "author": "Brian Aldiss",
-        "olWork": "OL892461W",
-        "wikidata": "Q1956434"
-      },
-      "screen": "A.I. Artificial Intelligence (2001)",
-      "screenId": "m:644",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Sentinel",
-        "author": "Arthur C. Clarke",
-        "olWork": null,
-        "wikidata": "Q2688051"
-      },
-      "screen": "2001: A Space Odyssey (1968)",
-      "screenId": "m:62",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Rum Punch",
-        "author": "Elmore Leonard",
-        "olWork": "OL111696W",
-        "wikidata": "Q3281349"
-      },
-      "screen": "Jackie Brown (1997)",
-      "screenId": "m:184",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Encounter in the Dawn",
-        "author": "Arthur C. Clarke",
-        "olWork": null,
-        "wikidata": "Q5375577"
-      },
-      "screen": "2001: A Space Odyssey (1968)",
-      "screenId": "m:62",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Oil!",
-        "author": "Upton Sinclair",
-        "olWork": "OL115071W",
-        "wikidata": "Q7081270"
-      },
-      "screen": "There Will Be Blood (2007)",
-      "screenId": "m:7345",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Three-Ten to Yuma",
-        "author": "Elmore Leonard",
-        "olWork": null,
-        "wikidata": "Q7797235"
-      },
-      "screen": "3:10 to Yuma (2007)",
-      "screenId": "m:5176",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "What Dreams May Come",
-        "author": "Richard Matheson",
-        "olWork": null,
-        "wikidata": "Q7991087"
-      },
-      "screen": "What Dreams May Come (1998)",
-      "screenId": "m:12159",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Catch Me If You Can",
-        "author": "Frank Abagnale, Jr.",
-        "olWork": "OL4494342W",
-        "wikidata": "Q12857422"
-      },
-      "screen": "Catch Me If You Can (2002)",
-      "screenId": "m:640",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Annihilation",
-        "author": "Jeff VanderMeer",
-        "olWork": "OL17268007W",
-        "wikidata": "Q16961640"
-      },
-      "screen": "Annihilation (2018)",
-      "screenId": "m:300668",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Dracula",
-        "author": "Bram Stoker",
-        "olWork": "OL85892W",
-        "wikidata": "Q41542"
-      },
-      "screen": "Nosferatu (2024)",
-      "screenId": "m:426063",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Harry Potter and the Philosopher's Stone",
-        "author": "J. K. Rowling",
-        "olWork": "OL82563W",
-        "wikidata": "Q43361"
-      },
-      "screen": "Harry Potter and the Philosopher's Stone (2001)",
-      "screenId": "m:671",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Harry Potter and the Prisoner of Azkaban",
-        "author": "J. K. Rowling",
-        "olWork": "OL82536W",
-        "wikidata": "Q47598"
-      },
-      "screen": "Harry Potter and the Prisoner of Azkaban (2004)",
-      "screenId": "m:673",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Frankenstein; or, The Modern Prometheus",
-        "author": "Mary Shelley",
-        "olWork": "OL450063W",
-        "wikidata": "Q150827"
-      },
-      "screen": "Victor Frankenstein (2015)",
-      "screenId": "m:228066",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Nosferatu",
-        "author": "F. W. Murnau",
-        "olWork": null,
-        "wikidata": "Q151895"
-      },
-      "screen": "Nosferatu (2024)",
-      "screenId": "m:426063",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Fellowship of the Ring",
-        "author": "J. R. R. Tolkien",
-        "olWork": "OL14933414W",
-        "wikidata": "Q208002"
-      },
-      "screen": "The Lord of the Rings: The Fellowship of the Ring (2001)",
-      "screenId": "m:120",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Return of the King",
-        "author": "J. R. R. Tolkien",
-        "olWork": "OL27479W",
-        "wikidata": "Q332581"
-      },
-      "screen": "The Lord of the Rings: The Return of the King (2003)",
-      "screenId": "m:122",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Crow",
-        "author": "James O'Barr",
-        "olWork": null,
-        "wikidata": "Q466708"
-      },
-      "screen": "The Crow (1994)",
-      "screenId": "m:9495",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Dead Zone",
-        "author": "Stephen King",
-        "olWork": "OL81630W",
-        "wikidata": "Q466790"
-      },
-      "screen": "The Dead Zone (1983)",
-      "screenId": "m:11336",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Coraline",
-        "author": "Neil Gaiman",
-        "olWork": "OL679358W",
-        "wikidata": "Q475125"
-      },
-      "screen": "Coraline (2009)",
-      "screenId": "m:14836",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Do Androids Dream of Electric Sheep?",
-        "author": "Philip K. Dick",
-        "olWork": "OL2172372W",
-        "wikidata": "Q605249"
-      },
-      "screen": "Blade Runner (1982)",
-      "screenId": "m:78",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Hellblazer",
-        "author": "Alan Moore, Garth Ennis, Jamie Delano",
-        "olWork": null,
-        "wikidata": "Q1035139"
-      },
-      "screen": "Constantine (2005)",
-      "screenId": "m:561",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Jaws",
-        "author": "Peter Benchley",
-        "olWork": "OL3454888W",
-        "wikidata": "Q1322449"
-      },
-      "screen": "Jaws (1975)",
-      "screenId": "m:578",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Invisible Man",
-        "author": "H. G. Wells",
-        "olWork": "OL52266W",
-        "wikidata": "Q1539509"
-      },
-      "screen": "The Invisible Man (2020)",
-      "screenId": "m:570670",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Notebook",
-        "author": "Nicholas Sparks",
-        "olWork": "OL995215M",
-        "wikidata": "Q1886814"
-      },
-      "screen": "The Notebook (2004)",
-      "screenId": "m:11036",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Brokeback Mountain",
-        "author": "Annie Proulx",
-        "olWork": "OL265677W",
-        "wikidata": "Q2699263"
-      },
-      "screen": "Brokeback Mountain (2005)",
-      "screenId": "m:142",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Fingersmith",
-        "author": "Sarah Waters",
-        "olWork": "OL35581651W",
-        "wikidata": "Q2756027"
-      },
-      "screen": "The Handmaiden (2016)",
-      "screenId": "m:290098",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Giving Tree",
-        "author": "Shel Silverstein",
-        "olWork": "OL20944735M",
-        "wikidata": "Q2915384"
-      },
-      "screen": "I'm Here (2010)",
-      "screenId": "m:37058",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Under the Skin",
-        "author": "Michel Faber",
-        "olWork": "OL56004W",
-        "wikidata": "Q3965250"
-      },
-      "screen": "Under the Skin (2013)",
-      "screenId": "m:97370",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Memento Mori",
-        "author": "Jonathan Nolan",
-        "olWork": null,
-        "wikidata": "Q6815203"
-      },
-      "screen": "Memento (2000)",
-      "screenId": "m:77",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Martian",
-        "author": "Andy Weir",
-        "olWork": "OL32815550M",
-        "wikidata": "Q17111624"
-      },
-      "screen": "The Martian (2015)",
-      "screenId": "m:286217",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Be Cool",
-        "author": "Elmore Leonard",
-        "olWork": "OL111640W",
-        "wikidata": "Q20888931"
-      },
-      "screen": "Be Cool (2005)",
-      "screenId": "m:4551",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Power of the Dog",
-        "author": "Thomas Savage",
-        "olWork": "OL4649188W",
-        "wikidata": "Q108587556"
-      },
-      "screen": "The Power of the Dog (2021)",
-      "screenId": "m:600583",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Last Duel",
-        "author": "Eric Jager",
-        "olWork": "OL15827118W",
-        "wikidata": "Q7745728"
-      },
-      "screen": "The Last Duel (2021)",
-      "screenId": "m:617653",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "Bullet Train",
-        "author": "Kōtarō Isaka",
-        "olWork": "OL24375262W",
-        "wikidata": "Q11340979"
-      },
-      "screen": "Bullet Train (2022)",
-      "screenId": "m:718930",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Djinn in the Nightingale's Eye",
-        "author": "A. S. Byatt",
-        "olWork": "OL115631W",
-        "wikidata": "Q21584316"
-      },
-      "screen": "Three Thousand Years of Longing (2022)",
-      "screenId": "m:556694",
-      "status": "confirmed",
-      "source": "wikidata",
-      "read": false
-    },
-    {
-      "book": {
-        "title": "The Ballad of Songbirds and Snakes",
-        "author": "Suzanne Collins",
-        "olWork": "OL28122267M",
-        "wikidata": "Q81925268"
-      },
-      "screen": "The Hunger Games: The Ballad of Songbirds & Snakes (2023)",
-      "screenId": "m:695721",
       "status": "confirmed",
       "source": "wikidata",
       "read": false
@@ -1989,6 +1651,344 @@
       "status": "confirmed",
       "source": "wikidata",
       "read": false
+    },
+    {
+      "book": {
+        "title": "Where the Wild Things Are",
+        "author": "Maurice Sendak",
+        "olWork": "OL15638539W",
+        "wikidata": "Q13912"
+      },
+      "screen": "Where the Wild Things Are (2009)",
+      "screenId": "m:16523",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Harry Potter and the Goblet of Fire",
+        "author": "J. K. Rowling",
+        "olWork": "OL82560W",
+        "wikidata": "Q46751"
+      },
+      "screen": "Harry Potter and the Goblet of Fire (2005)",
+      "screenId": "m:674",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Harry Potter and the Chamber of Secrets",
+        "author": "J. K. Rowling",
+        "olWork": "OL82537W",
+        "wikidata": "Q47209"
+      },
+      "screen": "Harry Potter and the Chamber of Secrets (2002)",
+      "screenId": "m:672",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "King Lear",
+        "author": "William Shakespeare",
+        "olWork": "OL259026W",
+        "wikidata": "Q181598"
+      },
+      "screen": "Ran (1985)",
+      "screenId": "m:11645",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Eclipse",
+        "author": "Stephenie Meyer",
+        "olWork": "OL5720035W",
+        "wikidata": "Q212473"
+      },
+      "screen": "The Twilight Saga: Eclipse (2010)",
+      "screenId": "m:24021",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "One Day",
+        "author": "David Nicholls",
+        "olWork": "OL15424701W",
+        "wikidata": "Q232153"
+      },
+      "screen": "One Day (2011)",
+      "screenId": "m:51828",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "It",
+        "author": "Stephen King",
+        "olWork": "OL81613W",
+        "wikidata": "Q602288"
+      },
+      "screen": "It (2017)",
+      "screenId": "m:346364",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Vicomte of Bragelonne: Ten Years Later",
+        "author": "Alexandre Dumas",
+        "olWork": "OL36856W",
+        "wikidata": "Q769001"
+      },
+      "screen": "The Man in the Iron Mask (1998)",
+      "screenId": "m:9313",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Fight Club",
+        "author": "Chuck Palahniuk",
+        "olWork": "OL18941W",
+        "wikidata": "Q837283"
+      },
+      "screen": "Fight Club (1999)",
+      "screenId": "m:550",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Roadside Picnic",
+        "author": "Arkady and Boris Strugatsky",
+        "olWork": "OL16465148W",
+        "wikidata": "Q848517"
+      },
+      "screen": "Stalker (1979)",
+      "screenId": "m:1398",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Silence of the Lambs",
+        "author": "Thomas Harris",
+        "olWork": "OL24376962M",
+        "wikidata": "Q897685"
+      },
+      "screen": "The Silence of the Lambs (1991)",
+      "screenId": "m:274",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "City of God",
+        "author": "Paulo Lins",
+        "olWork": "OL1756960W",
+        "wikidata": "Q946496"
+      },
+      "screen": "City of God (2002)",
+      "screenId": "m:598",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Cosmopolis",
+        "author": "Don DeLillo",
+        "olWork": "OL3562808M",
+        "wikidata": "Q1083795"
+      },
+      "screen": "Cosmopolis (2012)",
+      "screenId": "m:49014",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Double",
+        "author": "José Saramago",
+        "olWork": "OL7923009W",
+        "wikidata": "Q1192973"
+      },
+      "screen": "Enemy (2013)",
+      "screenId": "m:181886",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Psycho",
+        "author": "Robert Bloch",
+        "olWork": null,
+        "wikidata": "Q1275361"
+      },
+      "screen": "Psycho (1960)",
+      "screenId": "m:539",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Pelle the Conqueror",
+        "author": "Martin Andersen Nexø",
+        "olWork": null,
+        "wikidata": "Q1642629"
+      },
+      "screen": "Pelle the Conqueror (1987)",
+      "screenId": "m:11174",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Old Boy",
+        "author": "Garon Tsuchiya, Nobuaki Minegishi",
+        "olWork": null,
+        "wikidata": "Q1648035"
+      },
+      "screen": "Oldboy (2003)",
+      "screenId": "m:670",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Super-Toys Last All Summer Long",
+        "author": "Brian Aldiss",
+        "olWork": "OL892461W",
+        "wikidata": "Q1956434"
+      },
+      "screen": "A.I. Artificial Intelligence (2001)",
+      "screenId": "m:644",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Sentinel",
+        "author": "Arthur C. Clarke",
+        "olWork": null,
+        "wikidata": "Q2688051"
+      },
+      "screen": "2001: A Space Odyssey (1968)",
+      "screenId": "m:62",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Rum Punch",
+        "author": "Elmore Leonard",
+        "olWork": "OL111696W",
+        "wikidata": "Q3281349"
+      },
+      "screen": "Jackie Brown (1997)",
+      "screenId": "m:184",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Encounter in the Dawn",
+        "author": "Arthur C. Clarke",
+        "olWork": null,
+        "wikidata": "Q5375577"
+      },
+      "screen": "2001: A Space Odyssey (1968)",
+      "screenId": "m:62",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Oil!",
+        "author": "Upton Sinclair",
+        "olWork": "OL115071W",
+        "wikidata": "Q7081270"
+      },
+      "screen": "There Will Be Blood (2007)",
+      "screenId": "m:7345",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Three-Ten to Yuma",
+        "author": "Elmore Leonard",
+        "olWork": null,
+        "wikidata": "Q7797235"
+      },
+      "screen": "3:10 to Yuma (2007)",
+      "screenId": "m:5176",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "What Dreams May Come",
+        "author": "Richard Matheson",
+        "olWork": null,
+        "wikidata": "Q7991087"
+      },
+      "screen": "What Dreams May Come (1998)",
+      "screenId": "m:12159",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Catch Me If You Can",
+        "author": "Frank Abagnale, Jr.",
+        "olWork": "OL4494342W",
+        "wikidata": "Q12857422"
+      },
+      "screen": "Catch Me If You Can (2002)",
+      "screenId": "m:640",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "Annihilation",
+        "author": "Jeff VanderMeer",
+        "olWork": "OL17268007W",
+        "wikidata": "Q16961640"
+      },
+      "screen": "Annihilation (2018)",
+      "screenId": "m:300668",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
     }
   ],
   "rejected": [],
@@ -2178,6 +2178,20 @@
       "weight": 2.88
     },
     {
+      "name": "Kai Bird",
+      "wikidata": "Q6347357",
+      "olKey": "OL228106A",
+      "adaptedBy": [
+        {
+          "director": "Christopher Nolan",
+          "films": [
+            "Oppenheimer"
+          ]
+        }
+      ],
+      "weight": 2.88
+    },
+    {
       "name": "Jonathan Nolan",
       "wikidata": "Q372788",
       "olKey": null,
@@ -2200,20 +2214,6 @@
           "director": "Christopher Nolan",
           "films": [
             "The Prestige"
-          ]
-        }
-      ],
-      "weight": 2.88
-    },
-    {
-      "name": "Kai Bird",
-      "wikidata": "Q6347357",
-      "olKey": "OL228106A",
-      "adaptedBy": [
-        {
-          "director": "Christopher Nolan",
-          "films": [
-            "Oppenheimer"
           ]
         }
       ],
