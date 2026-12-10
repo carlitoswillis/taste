@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T21:22:13.663Z",
+  "generated": "2026-12-10T00:05:15.105Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -7,7 +7,7 @@
       "title": "Fanny and Alexander",
       "year": 1984,
       "tmdbId": 33153,
-      "tmdbRating": 8.279,
+      "tmdbRating": 8.3,
       "votes": 154,
       "score": 18.4,
       "rank": 1,
@@ -186,7 +186,7 @@
       "year": 2023,
       "tmdbId": 154385,
       "tmdbRating": 7.754,
-      "votes": 1100,
+      "votes": 1101,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -222,8 +222,8 @@
       "title": "Jackass",
       "year": 2000,
       "tmdbId": 1795,
-      "tmdbRating": 6.758,
-      "votes": 324,
+      "tmdbRating": 6.762,
+      "votes": 325,
       "score": 4,
       "rank": 7,
       "creators": [
@@ -294,8 +294,8 @@
       "title": "CSI: Crime Scene Investigation",
       "year": 2000,
       "tmdbId": 1431,
-      "tmdbRating": 7.592,
-      "votes": 1464,
+      "tmdbRating": 7.591,
+      "votes": 1466,
       "score": 3.0400000000000005,
       "rank": 9,
       "creators": [
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.582,
-      "votes": 5806,
+      "tmdbRating": 8.6,
+      "votes": 5808,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -404,8 +404,8 @@
       "title": "Who Is America?",
       "year": 2018,
       "tmdbId": 80730,
-      "tmdbRating": 7.39,
-      "votes": 204,
+      "tmdbRating": 7.383,
+      "votes": 205,
       "score": 3.3600000000000003,
       "rank": 12,
       "creators": [
@@ -442,8 +442,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.648,
-      "votes": 583,
+      "tmdbRating": 7.647,
+      "votes": 584,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -590,8 +590,8 @@
       "title": "Mr. Pickles",
       "year": 2014,
       "tmdbId": 61593,
-      "tmdbRating": 8.122,
-      "votes": 882,
+      "tmdbRating": 8.12,
+      "votes": 883,
       "score": 2.16,
       "rank": 17,
       "creators": [
@@ -664,8 +664,8 @@
       "title": "Blue Mountain State",
       "year": 2010,
       "tmdbId": 31941,
-      "tmdbRating": 7.576,
-      "votes": 495,
+      "tmdbRating": 7.577,
+      "votes": 496,
       "score": 2.16,
       "rank": 19,
       "creators": [
@@ -764,8 +764,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.666,
-      "votes": 1962,
+      "tmdbRating": 7.665,
+      "votes": 1965,
       "score": 1.92,
       "rank": 22,
       "creators": [
@@ -799,8 +799,8 @@
       "title": "Suburgatory",
       "year": 2011,
       "tmdbId": 39357,
-      "tmdbRating": 6.692,
-      "votes": 242,
+      "tmdbRating": 6.689,
+      "votes": 243,
       "score": 2.16,
       "rank": 23,
       "creators": [

@@ -1455,8 +1455,8 @@
       "count": 238
     },
     "adaptedAs": [
-      "Nosferatu (2024)",
-      "Nosferatu (1922)"
+      "Nosferatu (1922)",
+      "Nosferatu (2024)"
     ]
   },
   "Barbie (Ruth Handler)": {
@@ -1552,41 +1552,40 @@
     ]
   },
   "The Return of the King (J. R. R. Tolkien)": {
-    "id": "b:OL27479W",
-    "olWork": "OL27479W",
+    "id": "b:OL27455W",
+    "olWork": "OL27455W",
     "authors": [
       {
         "key": "OL26320A",
         "name": "J.R.R. Tolkien"
       }
     ],
-    "firstPublished": 1954,
-    "pages": 434,
+    "firstPublished": 1950,
+    "pages": 499,
     "subjects": [
-      "Ents",
-      "Orcs",
-      "hobbits",
-      "Ficción fantástica inglesa",
-      "Ficción",
-      "translations into Spanish",
-      "readers for new literates",
+      "Elves",
+      "Hobbits",
       "The Lord of the Rings",
-      "English Fantasy fiction",
-      "Open Library Staff Picks",
       "Fiction",
-      "Fantasy"
+      "Fantasy",
+      "English Fantasy fiction",
+      "Juvenile fiction",
+      "Fantastic fiction",
+      "Textual Criticism",
+      "Middle Earth (Imaginary place)",
+      "Chinese language materials",
+      "Adventure"
     ],
-    "coverId": 14627564,
-    "cover": "https://covers.openlibrary.org/b/id/14627564-M.jpg",
-    "description": "The Lord of the Rings, J.R.R. Tolkien's three-volume epic, is set in the imaginary world of Middle-earth -- home to many strange beings, and most notably hobbits, a peace-loving \"little people,\" cheerful and shy. Since its original British publication in 1954-55, the saga has entranced readers of all ages. It is at once a classic myth and a modern fairy tale. Critic Michael Straight has hailed it as one of the \"very few works of genius in recent literature.\" Middle-earth is a world receptive to poets, scholars, children, and all other people of good will. Donald Barr has described it as \"a scr",
-    "editionCount": 291,
+    "coverId": 14627062,
+    "cover": "https://covers.openlibrary.org/b/id/14627062-M.jpg",
+    "description": "THE RETURN OF THE KING, which brings to a close the great epic of war and adventure begun in The Fellowship of the Ring and continued in The Two Towers, is the third and final part of J. R. R. Tolkien's masterpiece, \"The Lord of the Rings.\"\r\n\r\nIn these three books, which form one continuous narrative, Tolkien created the saga of the Hobbits of Middle-earth and the great War of the Rings. Praised by such writers and poets as W. H. Auden, Richard Hughes and C. S. Lewis, \"The Lord of the Rings\" - that special world of beauty and terror and meaning - holds a secure place among the books that will ",
+    "editionCount": 287,
     "olRating": {
-      "average": 4.3632655,
-      "count": 245
+      "average": 4.460177,
+      "count": 113
     },
     "adaptedAs": [
-      "The Lord of the Rings: The Return of the King (2003)",
-      "The Lord of the Rings: The Two Towers (2002)"
+      "The Lord of the Rings: The Return of the King (2003)"
     ]
   },
   "The Crow (James O'Barr)": {
@@ -3522,8 +3521,8 @@
     "description": "**Book Two in the Magnificent Dune Chronicles—the Bestselling Science Fiction Adventure of All Time**\r\n\r\nDune Messiah continues the story of Paul Atreides, better known—and feared—as the man christened Muad’Dib. As Emperor of the known universe, he possesses more power than a single man was ever meant to wield. Worshipped as a religious icon by the fanatical Fremen, Paul faces the enmity of the political houses he displaced when he assumed the throne—and a conspiracy conducted within his own sphere of influence.\r\n\r\nAnd even as House Atreides begins to crumble around him from the machinations o",
     "editionCount": 101,
     "olRating": {
-      "average": 3.8940396,
-      "count": 151
+      "average": 3.9013157,
+      "count": 152
     },
     "adaptedAs": [
       "Dune: Part Three (2026)"

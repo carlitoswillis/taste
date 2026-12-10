@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T21:22:32.521Z",
+  "generated": "2026-12-10T00:05:32.476Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -369,12 +369,12 @@
       "author": "Charles Portis",
       "olWork": "OL104535W",
       "year": 1968,
-      "pages": 215,
+      "pages": 216,
       "cover": "https://covers.openlibrary.org/b/id/488237-M.jpg",
-      "editionCount": 26,
+      "editionCount": 27,
       "olRating": {
-        "average": 4.071429,
-        "count": 14
+        "average": 4.0666666,
+        "count": 15
       },
       "weight": 3.2,
       "rankScore": 10.47,
