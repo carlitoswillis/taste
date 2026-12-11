@@ -1561,7 +1561,7 @@
       }
     ],
     "firstPublished": 1950,
-    "pages": 499,
+    "pages": 502,
     "subjects": [
       "Elves",
       "Hobbits",
@@ -1908,8 +1908,8 @@
     "description": "The Martian is a 2011 science fiction novel written by Andy Weir. It was his debut novel under his own name. It was originally self-published in 2011; Crown Publishing purchased the rights and re-released it in 2014. The story follows an American astronaut, Mark Watney, as he becomes stranded alone on Mars in 2035 and must improvise in order to survive.",
     "editionCount": 74,
     "olRating": {
-      "average": 4.401146,
-      "count": 349
+      "average": 4.3960114,
+      "count": 351
     },
     "adaptedAs": [
       "The Martian (2015)"
@@ -4034,8 +4034,8 @@
     "description": "Edward's soft voice came from behind me. I turned to see him spring lightly up the porch steps, his hair windblown from running. He pulled me into his arms at once, just like he had in the parking lot, and kissed me again. This kiss frightened me. There was too much tension, too strong an edge to the way his lips crushed mine -- like he was afraid we had only so much time left to us. As Seattle is ravaged by a string of mysterious killings and a malicious vampire continues her quest for revenge, Bella once again finds herself surrounded by danger. In the midst of it all, she is forced to choos",
     "editionCount": 94,
     "olRating": {
-      "average": 3.4761906,
-      "count": 126
+      "average": 3.5038168,
+      "count": 131
     },
     "adaptedAs": [
       "The Twilight Saga: Eclipse (2010)"
@@ -4330,8 +4330,8 @@
     "description": "From Shel Silverstein, New York Times bestselling author of Where the Sidewalk Ends and A Light in the Attic, comes a poignant picture book about love and acceptance, cherished for over fifty years. This classic is perfect for both young readers and lifelong fans.\r\n\r\n\"Once there was a tree...and she loved a little boy.\"\r\n\r\nSo begins a story of unforgettable perception, beautifully written and illustrated by the gifted and versatile Shel Silverstein. This moving parable for all ages offers a touching interpretation of the gift of giving and a serene acceptance of another's capacity to love in r",
     "editionCount": 61,
     "olRating": {
-      "average": 4.2033896,
-      "count": 118
+      "average": 4.2083335,
+      "count": 120
     },
     "adaptedAs": [
       "I'm Here (2010)"
@@ -4616,7 +4616,9 @@
       "Adventure",
       "Science Fiction Fantasy",
       "Juegos del hambre",
-      "Serie:The_Hunger_Games"
+      "Serie:The_Hunger_Games",
+      "Survival",
+      "Juvenile fiction"
     ],
     "coverId": 14847911,
     "cover": "https://covers.openlibrary.org/b/id/14847911-M.jpg",

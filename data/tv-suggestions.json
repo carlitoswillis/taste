@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T00:05:15.105Z",
+  "generated": "2026-12-11T02:37:08.341Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -67,8 +67,8 @@
       "title": "The Curse",
       "year": 2023,
       "tmdbId": 114655,
-      "tmdbRating": 6.414,
-      "votes": 191,
+      "tmdbRating": 6.42,
+      "votes": 193,
       "score": 4.2,
       "themes": [
         "cruel-comedy"
@@ -109,8 +109,8 @@
       "title": "The Eric Andre Show",
       "year": 2012,
       "tmdbId": 56590,
-      "tmdbRating": 7.829,
-      "votes": 181,
+      "tmdbRating": 7.841,
+      "votes": 182,
       "score": 3.0400000000000005,
       "themes": [
         "surveillance"
@@ -145,8 +145,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.3,
-      "votes": 355,
+      "tmdbRating": 8.253,
+      "votes": 356,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -260,8 +260,8 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.8,
-      "votes": 1003,
+      "tmdbRating": 7.799,
+      "votes": 1004,
       "score": 3.0400000000000005,
       "rank": 8,
       "creators": [
@@ -295,7 +295,7 @@
       "year": 2000,
       "tmdbId": 1431,
       "tmdbRating": 7.591,
-      "votes": 1466,
+      "votes": 1467,
       "score": 3.0400000000000005,
       "rank": 9,
       "creators": [
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.6,
-      "votes": 5808,
+      "tmdbRating": 8.583,
+      "votes": 5811,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
