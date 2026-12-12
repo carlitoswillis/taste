@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T02:37:08.341Z",
+  "generated": "2026-12-12T02:27:41.730Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -145,8 +145,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.253,
-      "votes": 356,
+      "tmdbRating": 8.252,
+      "votes": 357,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.754,
-      "votes": 1101,
+      "tmdbRating": 7.755,
+      "votes": 1102,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -222,8 +222,8 @@
       "title": "Jackass",
       "year": 2000,
       "tmdbId": 1795,
-      "tmdbRating": 6.762,
-      "votes": 325,
+      "tmdbRating": 6.75,
+      "votes": 326,
       "score": 4,
       "rank": 7,
       "creators": [
@@ -261,7 +261,7 @@
       "year": 1994,
       "tmdbId": 4588,
       "tmdbRating": 7.799,
-      "votes": 1004,
+      "votes": 1005,
       "score": 3.0400000000000005,
       "rank": 8,
       "creators": [
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.583,
-      "votes": 5811,
+      "votes": 5817,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -370,8 +370,8 @@
       "title": "The Rehearsal",
       "year": 2022,
       "tmdbId": 204284,
-      "tmdbRating": 7.974,
-      "votes": 311,
+      "tmdbRating": 7.976,
+      "votes": 312,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -442,8 +442,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.647,
-      "votes": 584,
+      "tmdbRating": 7.644,
+      "votes": 585,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -590,8 +590,8 @@
       "title": "Mr. Pickles",
       "year": 2014,
       "tmdbId": 61593,
-      "tmdbRating": 8.12,
-      "votes": 883,
+      "tmdbRating": 8.118,
+      "votes": 884,
       "score": 2.16,
       "rank": 17,
       "creators": [
@@ -764,8 +764,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.665,
-      "votes": 1965,
+      "tmdbRating": 7.662,
+      "votes": 1968,
       "score": 1.92,
       "rank": 22,
       "creators": [

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T02:36:52.088Z",
+  "generated": "2026-12-12T02:27:27.416Z",
   "basedOn": 38,
   "head": 12,
   "items": [
@@ -7,7 +7,7 @@
       "title": "Wild Strawberries",
       "year": 1957,
       "tmdbId": 614,
-      "tmdbRating": 8.067,
+      "tmdbRating": 8.1,
       "votes": 1901,
       "score": 23.64,
       "rank": 1,
@@ -42,9 +42,9 @@
       "title": "Autumn Sonata",
       "year": 1978,
       "tmdbId": 12761,
-      "tmdbRating": 7.964,
-      "votes": 755,
-      "score": 22.17,
+      "tmdbRating": 7.962,
+      "votes": 756,
+      "score": 22.16,
       "rank": 2,
       "director": [
         "Ingmar Bergman"
@@ -79,7 +79,7 @@
       "year": 1999,
       "tmdbId": 11660,
       "tmdbRating": 7.108,
-      "votes": 2043,
+      "votes": 2045,
       "themes": [
         "surveillance"
       ],
@@ -122,7 +122,7 @@
       "year": 2002,
       "tmdbId": 320,
       "tmdbRating": 6.959,
-      "votes": 5702,
+      "votes": 5704,
       "score": 12.08,
       "rank": 4,
       "director": [
@@ -158,12 +158,12 @@
       "year": 2010,
       "tmdbId": 44264,
       "tmdbRating": 7.305,
-      "votes": 6072,
+      "votes": 6077,
       "score": 11.12,
       "rank": 5,
       "director": [
-        "Ethan Coen",
-        "Joel Coen"
+        "Joel Coen",
+        "Ethan Coen"
       ],
       "runtime": 110,
       "genres": [
@@ -198,23 +198,24 @@
       "why": "Joel Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★ · Ethan Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★"
     },
     {
-      "title": "The Man Who Wasn't There",
-      "year": 2001,
-      "tmdbId": 10778,
-      "tmdbRating": 7.497,
-      "votes": 1869,
-      "score": 10.95,
+      "title": "Barton Fink",
+      "year": 1991,
+      "tmdbId": 290,
+      "tmdbRating": 7.5,
+      "votes": 2014,
+      "score": 11.05,
       "rank": 6,
       "director": [
         "Joel Coen",
         "Ethan Coen"
       ],
-      "runtime": 116,
+      "runtime": 117,
       "genres": [
-        "Crime",
-        "Drama"
+        "Comedy",
+        "Drama",
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/lrCgt8NNMyFsfmXyXiSSCRXNH4u.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/oDkp5iClJ9WKJGtKHz8BydodHC3.jpg",
       "providers": {
         "flatrate": [],
         "rent": [
@@ -226,9 +227,9 @@
         ]
       },
       "scores": {
-        "rt": 81,
-        "metacritic": 73,
-        "imdb": 7.5
+        "rt": 89,
+        "metacritic": 69,
+        "imdb": 7.6
       },
       "why": "Joel Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★ · Ethan Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★"
     },
@@ -236,8 +237,8 @@
       "title": "In Bruges",
       "year": 2008,
       "tmdbId": 8321,
-      "tmdbRating": 7.5,
-      "votes": 6167,
+      "tmdbRating": 7.503,
+      "votes": 6170,
       "themes": [
         "cruel-comedy"
       ],
@@ -275,8 +276,8 @@
       "title": "The Banshees of Inisherin",
       "year": 2022,
       "tmdbId": 674324,
-      "tmdbRating": 7.468,
-      "votes": 3719,
+      "tmdbRating": 7.469,
+      "votes": 3724,
       "themes": [
         "cruel-comedy"
       ],
@@ -353,7 +354,7 @@
       "year": 2018,
       "tmdbId": 375262,
       "tmdbRating": 7.481,
-      "votes": 6174,
+      "votes": 6178,
       "themes": [
         "cruel-comedy"
       ],
@@ -390,8 +391,8 @@
       "title": "The Florida Project",
       "year": 2017,
       "tmdbId": 394117,
-      "tmdbRating": 7.424,
-      "votes": 3268,
+      "tmdbRating": 7.425,
+      "votes": 3270,
       "score": 6.36,
       "rank": 11,
       "director": [
@@ -425,7 +426,7 @@
       "year": 2013,
       "tmdbId": 110415,
       "tmdbRating": 6.911,
-      "votes": 10910,
+      "votes": 10914,
       "score": 5.63,
       "rank": 12,
       "director": [
@@ -536,9 +537,9 @@
       "title": "Through a Glass Darkly",
       "year": 1961,
       "tmdbId": 11602,
-      "tmdbRating": 7.776,
-      "votes": 560,
-      "score": 21.15,
+      "tmdbRating": 7.8,
+      "votes": 561,
+      "score": 21.26,
       "rank": 15,
       "director": [
         "Ingmar Bergman"
@@ -568,24 +569,23 @@
       "why": "Ingmar Bergman wrote and directed this — you rated The Seventh Seal 5★, Persona 5★, Hour of the Wolf 5★"
     },
     {
-      "title": "Barton Fink",
-      "year": 1991,
-      "tmdbId": 290,
-      "tmdbRating": 7.457,
-      "votes": 2013,
-      "score": 10.89,
+      "title": "The Man Who Wasn't There",
+      "year": 2001,
+      "tmdbId": 10778,
+      "tmdbRating": 7.497,
+      "votes": 1869,
+      "score": 10.95,
       "rank": 16,
       "director": [
         "Joel Coen",
         "Ethan Coen"
       ],
-      "runtime": 117,
+      "runtime": 116,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Thriller"
+        "Crime",
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/oDkp5iClJ9WKJGtKHz8BydodHC3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/lrCgt8NNMyFsfmXyXiSSCRXNH4u.jpg",
       "providers": {
         "flatrate": [],
         "rent": [
@@ -597,9 +597,9 @@
         ]
       },
       "scores": {
-        "rt": 89,
-        "metacritic": 69,
-        "imdb": 7.6
+        "rt": 81,
+        "metacritic": 73,
+        "imdb": 7.5
       },
       "why": "Joel Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★ · Ethan Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★"
     },
@@ -608,7 +608,7 @@
       "year": 1990,
       "tmdbId": 379,
       "tmdbRating": 7.449,
-      "votes": 1974,
+      "votes": 1975,
       "score": 10.84,
       "rank": 17,
       "director": [
@@ -750,7 +750,7 @@
       "year": 2017,
       "tmdbId": 359940,
       "tmdbRating": 8.048,
-      "votes": 11417,
+      "votes": 11421,
       "score": 6.48,
       "rank": 21,
       "director": [
@@ -790,7 +790,7 @@
       "year": 2006,
       "tmdbId": 1255,
       "tmdbRating": 6.983,
-      "votes": 3343,
+      "votes": 3345,
       "score": 5.61,
       "rank": 22,
       "director": [
@@ -832,9 +832,9 @@
       "title": "The Strange Thing About the Johnsons",
       "year": 2011,
       "tmdbId": 164052,
-      "tmdbRating": 6.796,
+      "tmdbRating": 6.8,
       "votes": 412,
-      "score": 5.39,
+      "score": 5.4,
       "rank": 23,
       "director": [
         "Ari Aster"
@@ -860,8 +860,8 @@
       "title": "Kubo and the Two Strings",
       "year": 2016,
       "tmdbId": 313297,
-      "tmdbRating": 7.652,
-      "votes": 4036,
+      "tmdbRating": 7.653,
+      "votes": 4038,
       "score": 4.68,
       "rank": 24,
       "director": [
@@ -900,7 +900,7 @@
       "year": 2024,
       "tmdbId": 1029955,
       "tmdbRating": 6.466,
-      "votes": 1430,
+      "votes": 1431,
       "themes": [
         "cruel-comedy"
       ],
@@ -980,7 +980,7 @@
       "year": 2004,
       "tmdbId": 393,
       "tmdbRating": 7.871,
-      "votes": 15792,
+      "votes": 15795,
       "score": 4.56,
       "rank": 27,
       "director": [
@@ -1018,8 +1018,8 @@
       "title": "The Hateful Eight",
       "year": 2015,
       "tmdbId": 273248,
-      "tmdbRating": 7.758,
-      "votes": 15947,
+      "tmdbRating": 7.757,
+      "votes": 15952,
       "score": 4.56,
       "rank": 28,
       "director": [
@@ -1055,7 +1055,7 @@
       "year": 2011,
       "tmdbId": 414419,
       "tmdbRating": 8.112,
-      "votes": 1513,
+      "votes": 1514,
       "score": 4.56,
       "rank": 29,
       "director": [
@@ -1093,7 +1093,7 @@
       "year": 1997,
       "tmdbId": 184,
       "tmdbRating": 7.357,
-      "votes": 7290,
+      "votes": 7292,
       "score": 4.56,
       "rank": 30,
       "director": [
@@ -1205,7 +1205,7 @@
       "year": 1991,
       "tmdbId": 1541,
       "tmdbRating": 7.6,
-      "votes": 4127,
+      "votes": 4128,
       "themes": [
         "surveillance"
       ],
@@ -1249,7 +1249,7 @@
       "year": 2007,
       "tmdbId": 4982,
       "tmdbRating": 7.598,
-      "votes": 6443,
+      "votes": 6447,
       "themes": [
         "surveillance"
       ],
@@ -1326,8 +1326,8 @@
       "title": "Masters of the Universe",
       "year": 2026,
       "tmdbId": 454639,
-      "tmdbRating": 7.056,
-      "votes": 2421,
+      "tmdbRating": 7.054,
+      "votes": 2424,
       "score": 3.68,
       "rank": 36,
       "director": [
@@ -1385,8 +1385,8 @@
       "title": "Death Proof",
       "year": 2007,
       "tmdbId": 1991,
-      "tmdbRating": 6.837,
-      "votes": 5943,
+      "tmdbRating": 6.836,
+      "votes": 5947,
       "score": 3.56,
       "rank": 38,
       "director": [
@@ -1459,8 +1459,8 @@
       "title": "Drive-Away Dolls",
       "year": 2024,
       "tmdbId": 957304,
-      "tmdbRating": 5.474,
-      "votes": 655,
+      "tmdbRating": 5.475,
+      "votes": 656,
       "score": 3.35,
       "rank": 40,
       "director": [
@@ -1497,12 +1497,12 @@
       "title": "The Dog Stars",
       "year": 2026,
       "tmdbId": 1384216,
-      "tmdbRating": 7.151,
-      "votes": 1222,
+      "tmdbRating": 7.141,
+      "votes": 1236,
       "themes": [
         "grief-horror"
       ],
-      "score": 2.34,
+      "score": 2.33,
       "rank": 41,
       "director": [
         "Ridley Scott"
@@ -1581,7 +1581,7 @@
       "year": 2014,
       "tmdbId": 180299,
       "tmdbRating": 7.61,
-      "votes": 2768,
+      "votes": 2769,
       "score": 3.24,
       "rank": 44,
       "director": [
@@ -1614,7 +1614,7 @@
       "year": 2012,
       "tmdbId": 94329,
       "tmdbRating": 7.415,
-      "votes": 4160,
+      "votes": 4161,
       "score": 3.22,
       "rank": 45,
       "director": [
@@ -1647,7 +1647,7 @@
       "year": 1981,
       "tmdbId": 8810,
       "tmdbRating": 7.396,
-      "votes": 4446,
+      "votes": 4448,
       "score": 3.21,
       "rank": 46,
       "director": [
@@ -1678,7 +1678,7 @@
       "year": 2009,
       "tmdbId": 16523,
       "tmdbRating": 6.501,
-      "votes": 2113,
+      "votes": 2114,
       "score": 3.06,
       "rank": 47,
       "director": [
@@ -1705,12 +1705,12 @@
       "why": "Spike Jonze directed this — you rated Being John Malkovich 4.5★, Adaptation. 4★"
     },
     {
-      "title": "La Llamada",
+      "title": "Holy Camp!",
       "year": 2017,
       "tmdbId": 426338,
-      "tmdbRating": 6.766,
+      "tmdbRating": 6.8,
       "votes": 374,
-      "score": 3.01,
+      "score": 3.04,
       "rank": 48,
       "director": [
         "Javier Calvo",
@@ -1738,8 +1738,8 @@
       "title": "IF",
       "year": 2024,
       "tmdbId": 639720,
-      "tmdbRating": 6.918,
-      "votes": 1753,
+      "tmdbRating": 6.919,
+      "votes": 1754,
       "score": 2.95,
       "rank": 49,
       "director": [
@@ -1775,7 +1775,7 @@
       "year": 2018,
       "tmdbId": 396461,
       "tmdbRating": 6.327,
-      "votes": 1732,
+      "votes": 1733,
       "themes": [
         "cruel-comedy"
       ],
@@ -1810,8 +1810,8 @@
       "title": "Blade Runner",
       "year": 1982,
       "tmdbId": 78,
-      "tmdbRating": 7.936,
-      "votes": 15794,
+      "tmdbRating": 7.935,
+      "votes": 15804,
       "score": 2.88,
       "rank": 51,
       "director": [
@@ -1839,8 +1839,8 @@
       "title": "Black Hawk Down",
       "year": 2001,
       "tmdbId": 855,
-      "tmdbRating": 7.412,
-      "votes": 6789,
+      "tmdbRating": 7.413,
+      "votes": 6794,
       "score": 2.88,
       "rank": 52,
       "director": [
@@ -1873,7 +1873,7 @@
       "year": 2018,
       "tmdbId": 424783,
       "tmdbRating": 6.728,
-      "votes": 6996,
+      "votes": 6999,
       "score": 2.84,
       "rank": 53,
       "director": [
@@ -1910,8 +1910,8 @@
       "title": "Street Fighter",
       "year": 2026,
       "tmdbId": 1153576,
-      "tmdbRating": 6.457,
-      "votes": 624,
+      "tmdbRating": 6.46,
+      "votes": 637,
       "score": 2.81,
       "rank": 54,
       "director": [
@@ -1941,8 +1941,8 @@
       "title": "Love Lies Bleeding",
       "year": 2024,
       "tmdbId": 948549,
-      "tmdbRating": 6.586,
-      "votes": 1087,
+      "tmdbRating": 6.589,
+      "votes": 1088,
       "themes": [
         "body-horror"
       ],
@@ -1981,8 +1981,8 @@
       "score": 2.61,
       "rank": 56,
       "director": [
-        "Bong Joon Ho",
         "Leos Carax",
+        "Bong Joon Ho",
         "Michel Gondry"
       ],
       "runtime": 112,
@@ -2136,8 +2136,8 @@
       "title": "Mad Max",
       "year": 1979,
       "tmdbId": 9659,
-      "tmdbRating": 6.683,
-      "votes": 5252,
+      "tmdbRating": 6.682,
+      "votes": 5254,
       "score": 2.32,
       "rank": 61,
       "director": [
@@ -2202,8 +2202,8 @@
       "title": "Sacrifice",
       "year": 2026,
       "tmdbId": 1284186,
-      "tmdbRating": 5.5,
-      "votes": 187,
+      "tmdbRating": 5.426,
+      "votes": 189,
       "themes": [
         "grief-horror",
         "cruel-comedy"
@@ -2299,9 +2299,9 @@
       "title": "Havoc",
       "year": 2025,
       "tmdbId": 668489,
-      "tmdbRating": 6.368,
-      "votes": 1420,
-      "score": 1.93,
+      "tmdbRating": 6.364,
+      "votes": 1422,
+      "score": 1.92,
       "rank": 66,
       "director": [
         "Gareth Evans"
@@ -2328,7 +2328,7 @@
       "year": 2015,
       "tmdbId": 166424,
       "tmdbRating": 4.432,
-      "votes": 6658,
+      "votes": 6659,
       "themes": [
         "body-horror"
       ],
@@ -2401,7 +2401,7 @@
       "year": 2013,
       "tmdbId": 49521,
       "tmdbRating": 6.665,
-      "votes": 16919,
+      "votes": 16925,
       "score": 1.47,
       "rank": 69,
       "director": [
@@ -2460,8 +2460,8 @@
       "title": "Minority Report",
       "year": 2002,
       "tmdbId": 180,
-      "tmdbRating": 7.361,
-      "votes": 10224,
+      "tmdbRating": 7.4,
+      "votes": 10230,
       "themes": [
         "grief-horror"
       ],
@@ -2500,9 +2500,9 @@
       "title": "Capone",
       "year": 2020,
       "tmdbId": 429422,
-      "tmdbRating": 5.062,
-      "votes": 476,
-      "score": 1.22,
+      "tmdbRating": 5.06,
+      "votes": 477,
+      "score": 1.21,
       "rank": 72,
       "director": [
         "Josh Trank"
@@ -2574,8 +2574,8 @@
       "score": 1.14,
       "rank": 74,
       "director": [
-        "Bryan Woods",
-        "Scott Beck"
+        "Scott Beck",
+        "Bryan Woods"
       ],
       "runtime": 93,
       "genres": [
@@ -2673,7 +2673,7 @@
       "year": 2016,
       "tmdbId": 300671,
       "tmdbRating": 7.284,
-      "votes": 4177,
+      "votes": 4178,
       "score": 0.73,
       "rank": 77,
       "director": [
@@ -2708,13 +2708,13 @@
       "title": "65",
       "year": 2023,
       "tmdbId": 700391,
-      "tmdbRating": 5.936,
-      "votes": 3076,
+      "tmdbRating": 5.935,
+      "votes": 3078,
       "score": 0.73,
       "rank": 78,
       "director": [
-        "Scott Beck",
-        "Bryan Woods"
+        "Bryan Woods",
+        "Scott Beck"
       ],
       "runtime": 92,
       "genres": [
@@ -2931,8 +2931,8 @@
       "title": "Space Jam: A New Legacy",
       "year": 2021,
       "tmdbId": 379686,
-      "tmdbRating": 6.6,
-      "votes": 4359,
+      "tmdbRating": 6.601,
+      "votes": 4360,
       "score": 0.46,
       "rank": 85,
       "director": [
@@ -2968,8 +2968,8 @@
       "title": "Confessions of a Dangerous Mind",
       "year": 2002,
       "tmdbId": 4912,
-      "tmdbRating": 6.668,
-      "votes": 1349,
+      "tmdbRating": 6.669,
+      "votes": 1350,
       "score": 0.4,
       "rank": 86,
       "director": [
@@ -3254,13 +3254,13 @@
       "score": 0.27,
       "rank": 95,
       "director": [
-        "Adam Wingard",
-        "Gregg Hale",
         "Eduardo Sánchez",
-        "Simon Barrett",
         "Timo Tjahjanto",
+        "Gareth Evans",
+        "Gregg Hale",
+        "Simon Barrett",
         "Jason Eisener",
-        "Gareth Evans"
+        "Adam Wingard"
       ],
       "runtime": 96,
       "genres": [
@@ -3287,7 +3287,7 @@
       "year": 2017,
       "tmdbId": 400106,
       "tmdbRating": 6.162,
-      "votes": 6199,
+      "votes": 6201,
       "score": 0.17,
       "rank": 96,
       "director": [
@@ -3349,7 +3349,7 @@
       "year": 1954,
       "tmdbId": 567,
       "tmdbRating": 8.333,
-      "votes": 7562,
+      "votes": 7564,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3401,7 +3401,7 @@
       "year": 2006,
       "tmdbId": 582,
       "tmdbRating": 8.039,
-      "votes": 4408,
+      "votes": 4410,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3429,8 +3429,8 @@
       "title": "Perfect Blue",
       "year": 1998,
       "tmdbId": 10494,
-      "tmdbRating": 8.293,
-      "votes": 3488,
+      "tmdbRating": 8.295,
+      "votes": 3492,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3461,7 +3461,7 @@
       "year": 1936,
       "tmdbId": 3082,
       "tmdbRating": 8.286,
-      "votes": 4304,
+      "votes": 4306,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3495,7 +3495,7 @@
       "year": 1950,
       "tmdbId": 599,
       "tmdbRating": 8.271,
-      "votes": 3131,
+      "votes": 3133,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3525,8 +3525,8 @@
       "title": "Life Is Beautiful",
       "year": 1997,
       "tmdbId": 637,
-      "tmdbRating": 8.433,
-      "votes": 14486,
+      "tmdbRating": 8.4,
+      "votes": 14489,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3559,8 +3559,8 @@
       "title": "I Swear",
       "year": 2025,
       "tmdbId": 1317149,
-      "tmdbRating": 8.291,
-      "votes": 724,
+      "tmdbRating": 8.289,
+      "votes": 729,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3592,7 +3592,7 @@
       "year": 1940,
       "tmdbId": 914,
       "tmdbRating": 8.28,
-      "votes": 3909,
+      "votes": 3911,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3660,8 +3660,8 @@
       "title": "20 Days in Mariupol",
       "year": 2023,
       "tmdbId": 1058616,
-      "tmdbRating": 8.074,
-      "votes": 336,
+      "tmdbRating": 8.071,
+      "votes": 338,
       "theme": "grief-horror",
       "why": "grief-horror — the thread through 4 of your loved films",
       "director": [
@@ -3690,7 +3690,7 @@
       "year": 2008,
       "tmdbId": 15584,
       "tmdbRating": 8.074,
-      "votes": 632,
+      "votes": 634,
       "theme": "grief-horror",
       "why": "grief-horror — the thread through 4 of your loved films",
       "director": [
@@ -3749,8 +3749,8 @@
       "title": "Incendies",
       "year": 2010,
       "tmdbId": 46738,
-      "tmdbRating": 8.105,
-      "votes": 3624,
+      "tmdbRating": 8.106,
+      "votes": 3626,
       "theme": "doubling",
       "why": "doubling — the thread through 2 of your loved films",
       "director": [
@@ -3778,8 +3778,8 @@
       "title": "The Young Girls of Rochefort",
       "year": 1967,
       "tmdbId": 2433,
-      "tmdbRating": 7.7,
-      "votes": 691,
+      "tmdbRating": 7.666,
+      "votes": 694,
       "theme": "doubling",
       "why": "doubling — the thread through 2 of your loved films",
       "director": [

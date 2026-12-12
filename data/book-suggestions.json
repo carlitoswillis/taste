@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T02:37:22.481Z",
+  "generated": "2026-12-12T02:27:59.777Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -144,23 +144,6 @@
       "rank": 8
     },
     {
-      "title": "Le Malade imaginaire",
-      "author": "Molière",
-      "olWork": "OL83248W",
-      "year": 1772,
-      "pages": 168,
-      "cover": "https://covers.openlibrary.org/b/id/8243180-M.jpg",
-      "editionCount": 61,
-      "olRating": {
-        "average": 5,
-        "count": 1
-      },
-      "weight": 3.84,
-      "rankScore": 12.68,
-      "why": "Molière — Ingmar Bergman adapted him (Misantropen)",
-      "rank": 9
-    },
-    {
       "title": "Four Screenplays of Ingmar Bergman",
       "author": "Ingmar Bergman",
       "olWork": "OL2810823W",
@@ -175,7 +158,7 @@
       "weight": 3.84,
       "rankScore": 12.68,
       "why": "Ingmar Bergman adapted him (The Seventh Seal)",
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "The Affirmation",
@@ -192,6 +175,23 @@
       "weight": 4.08,
       "rankScore": 12.16,
       "why": "Christopher Priest — wrote the book behind The Prestige (2006) 4.5★",
+      "rank": 10
+    },
+    {
+      "title": "L' avare",
+      "author": "Molière",
+      "olWork": "OL15724689W",
+      "year": 1674,
+      "pages": 142,
+      "cover": "https://covers.openlibrary.org/b/id/7199852-M.jpg",
+      "editionCount": 64,
+      "olRating": {
+        "average": 4.3333335,
+        "count": 3
+      },
+      "weight": 3.84,
+      "rankScore": 12.01,
+      "why": "Molière — Ingmar Bergman adapted him (Misantropen)",
       "rank": 11
     },
     {
@@ -280,23 +280,6 @@
       "rank": 16
     },
     {
-      "title": "L' avare",
-      "author": "Molière",
-      "olWork": "OL15724689W",
-      "year": 1674,
-      "pages": 142,
-      "cover": "https://covers.openlibrary.org/b/id/7199852-M.jpg",
-      "editionCount": 64,
-      "olRating": {
-        "average": 4.3333335,
-        "count": 3
-      },
-      "weight": 3.84,
-      "rankScore": 12.01,
-      "why": "Molière — Ingmar Bergman adapted him (Misantropen)",
-      "rank": 17
-    },
-    {
       "title": "Les Precieuses Ridicules",
       "author": "Molière",
       "olWork": "OL6714276W",
@@ -307,6 +290,23 @@
       "olRating": {
         "average": 4,
         "count": 3
+      },
+      "weight": 3.84,
+      "rankScore": 11.68,
+      "why": "Molière — Ingmar Bergman adapted him (Misantropen)",
+      "rank": 17
+    },
+    {
+      "title": "L'Ecole Des Femmes",
+      "author": "Molière",
+      "olWork": "OL6714318W",
+      "year": 1950,
+      "pages": 192,
+      "cover": "https://covers.openlibrary.org/b/id/3082936-M.jpg",
+      "editionCount": 23,
+      "olRating": {
+        "average": 4,
+        "count": 2
       },
       "weight": 3.84,
       "rankScore": 11.68,
