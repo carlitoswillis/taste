@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T02:27:41.730Z",
+  "generated": "2026-12-13T01:10:03.333Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -67,7 +67,7 @@
       "title": "The Curse",
       "year": 2023,
       "tmdbId": 114655,
-      "tmdbRating": 6.42,
+      "tmdbRating": 6.4,
       "votes": 193,
       "score": 4.2,
       "themes": [
@@ -80,7 +80,7 @@
       ],
       "seasons": 1,
       "episodes": 10,
-      "episodeRuntime": 69,
+      "episodeRuntime": 70,
       "showStatus": "Ended",
       "genres": [
         "Comedy",
@@ -145,7 +145,7 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.252,
+      "tmdbRating": 8.3,
       "votes": 357,
       "score": 4.2,
       "rank": 5,
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.755,
-      "votes": 1102,
+      "tmdbRating": 7.754,
+      "votes": 1103,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.583,
-      "votes": 5817,
+      "tmdbRating": 8.6,
+      "votes": 5818,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -404,8 +404,8 @@
       "title": "Who Is America?",
       "year": 2018,
       "tmdbId": 80730,
-      "tmdbRating": 7.383,
-      "votes": 205,
+      "tmdbRating": 7.381,
+      "votes": 206,
       "score": 3.3600000000000003,
       "rank": 12,
       "creators": [
