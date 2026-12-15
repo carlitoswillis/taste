@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T00:52:51.955Z",
+  "generated": "2026-12-15T06:18:22.113Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -37,8 +37,8 @@
       "title": "Scenes from a Marriage",
       "year": 1973,
       "tmdbId": 65170,
-      "tmdbRating": 8.036,
-      "votes": 154,
+      "tmdbRating": 8.042,
+      "votes": 155,
       "score": 18.4,
       "rank": 2,
       "creators": [
@@ -67,7 +67,7 @@
       "title": "The Curse",
       "year": 2023,
       "tmdbId": 114655,
-      "tmdbRating": 6.4,
+      "tmdbRating": 6.425,
       "votes": 193,
       "score": 4.2,
       "themes": [
@@ -145,8 +145,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.3,
-      "votes": 357,
+      "tmdbRating": 8.249,
+      "votes": 358,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.583,
-      "votes": 5822,
+      "votes": 5824,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -370,8 +370,8 @@
       "title": "The Rehearsal",
       "year": 2022,
       "tmdbId": 204284,
-      "tmdbRating": 7.976,
-      "votes": 312,
+      "tmdbRating": 7.97,
+      "votes": 313,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -764,8 +764,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.662,
-      "votes": 1971,
+      "tmdbRating": 7.663,
+      "votes": 1972,
       "score": 1.92,
       "rank": 22,
       "creators": [

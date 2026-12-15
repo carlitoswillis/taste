@@ -281,6 +281,11 @@
    "Lionsgate+ Amazon Channel": null,
    "Howdy Amazon Channel": null
   },
+  "593": {
+   "HBO Max Amazon Channel": null,
+   "Criterion Channel": null,
+   "HBO Max": null
+  },
   "597": {
    "Hulu": null,
    "Paramount Plus Premium": null,
@@ -548,6 +553,9 @@
   },
   "4512": {
    "Howdy Amazon Channel": null
+  },
+  "4564": {
+   "YouTube TV": null
   },
   "4912": {
    "MGM Plus Roku Premium Channel": null
