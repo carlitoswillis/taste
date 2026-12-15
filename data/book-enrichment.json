@@ -37,8 +37,8 @@
     },
     "adaptedAs": [
       "The Odyssey (2026)",
-      "The Return (2024)",
-      "O Brother, Where Art Thou? (2000)"
+      "O Brother, Where Art Thou? (2000)",
+      "The Return (2024)"
     ]
   },
   "No Country for Old Men (Cormac McCarthy)": {
@@ -1455,8 +1455,8 @@
       "count": 238
     },
     "adaptedAs": [
-      "Nosferatu (1922)",
-      "Nosferatu (2024)"
+      "Nosferatu (2024)",
+      "Nosferatu (1922)"
     ]
   },
   "Barbie (Ruth Handler)": {
@@ -4742,6 +4742,43 @@
     },
     "adaptedAs": [
       "Wuthering Heights (2026)"
+    ]
+  },
+  "Solaris (Stanisław Lem)": {
+    "id": "b:OL109524W",
+    "olWork": "OL109524W",
+    "authors": [
+      {
+        "key": "OL29655A",
+        "name": "Stanisław Lem"
+      }
+    ],
+    "firstPublished": 1961,
+    "pages": 229,
+    "subjects": [
+      "Translations into English",
+      "English fiction",
+      "Polish Science fiction",
+      "Polish fiction",
+      "Translations from Polish",
+      "Science fiction",
+      "Fiction, science fiction, general",
+      "Slavic philology",
+      "Life on other planets",
+      "Fiction",
+      "Emotions",
+      "Memory"
+    ],
+    "coverId": 12313764,
+    "cover": "https://covers.openlibrary.org/b/id/12313764-M.jpg",
+    "description": "The cult-classic by Stanislaw Lem that spawned the movie is now available for your Kindle! Until now the only English edition was a 1970 version, which was translated from French and which Lem himself described as a \"poor translation.\" This wonderful new English translation (by Bill Johnston) of Lem's classic Solaris is a must-have for fans of Lem's classic novel.\r\n\r\nTelling of humanity's encounter with an alien intelligence on the planet Solaris, the 1961 novel is a cult classic, exploring the ultimate futility of attempting to communicate with extra-terrestrial life.\r\n\r\nWhen Kris Kelvin arri",
+    "editionCount": 86,
+    "olRating": {
+      "average": 3.8484848,
+      "count": 33
+    },
+    "adaptedAs": [
+      "Solaris (1972)"
     ]
   }
 }
