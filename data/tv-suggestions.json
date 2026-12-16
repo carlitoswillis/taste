@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T04:20:29.678Z",
+  "generated": "2026-12-16T19:29:19.423Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -109,7 +109,7 @@
       "title": "The Eric Andre Show",
       "year": 2012,
       "tmdbId": 56590,
-      "tmdbRating": 7.842,
+      "tmdbRating": 7.8,
       "votes": 183,
       "score": 3.0400000000000005,
       "themes": [
@@ -145,8 +145,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.248,
-      "votes": 359,
+      "tmdbRating": 8.244,
+      "votes": 360,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -765,7 +765,7 @@
       "year": 2018,
       "tmdbId": 73375,
       "tmdbRating": 7.663,
-      "votes": 1973,
+      "votes": 1974,
       "score": 1.92,
       "rank": 22,
       "creators": [
