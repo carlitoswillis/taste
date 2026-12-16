@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T06:36:33.465Z",
+  "generated": "2026-12-16T04:20:29.678Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -145,8 +145,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.249,
-      "votes": 358,
+      "tmdbRating": 8.248,
+      "votes": 359,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -294,8 +294,8 @@
       "title": "CSI: Crime Scene Investigation",
       "year": 2000,
       "tmdbId": 1431,
-      "tmdbRating": 7.591,
-      "votes": 1467,
+      "tmdbRating": 7.593,
+      "votes": 1468,
       "score": 3.0400000000000005,
       "rank": 9,
       "creators": [
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.583,
-      "votes": 5824,
+      "votes": 5828,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -370,7 +370,7 @@
       "title": "The Rehearsal",
       "year": 2022,
       "tmdbId": 204284,
-      "tmdbRating": 7.97,
+      "tmdbRating": 8,
       "votes": 313,
       "score": 4.2,
       "rank": 11,
@@ -442,8 +442,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.644,
-      "votes": 585,
+      "tmdbRating": 7.645,
+      "votes": 586,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -590,7 +590,7 @@
       "title": "Mr. Pickles",
       "year": 2014,
       "tmdbId": 61593,
-      "tmdbRating": 8.118,
+      "tmdbRating": 8.1,
       "votes": 884,
       "score": 2.16,
       "rank": 17,
@@ -664,7 +664,7 @@
       "title": "Blue Mountain State",
       "year": 2010,
       "tmdbId": 31941,
-      "tmdbRating": 7.577,
+      "tmdbRating": 7.576,
       "votes": 497,
       "score": 2.16,
       "rank": 19,
@@ -765,7 +765,7 @@
       "year": 2018,
       "tmdbId": 73375,
       "tmdbRating": 7.663,
-      "votes": 1972,
+      "votes": 1973,
       "score": 1.92,
       "rank": 22,
       "creators": [
