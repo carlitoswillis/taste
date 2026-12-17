@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:29:19.423Z",
+  "generated": "2026-12-17T15:50:53.661Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -145,7 +145,7 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.244,
+      "tmdbRating": 8.25,
       "votes": 360,
       "score": 4.2,
       "rank": 5,
@@ -185,7 +185,7 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.755,
+      "tmdbRating": 7.8,
       "votes": 1104,
       "score": 3.0400000000000005,
       "themes": [
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.583,
-      "votes": 5828,
+      "votes": 5830,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -442,8 +442,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.645,
-      "votes": 586,
+      "tmdbRating": 7.646,
+      "votes": 587,
       "score": 3.0400000000000005,
       "themes": [
         "identity"

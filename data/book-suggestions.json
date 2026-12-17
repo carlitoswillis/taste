@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:29:33.728Z",
+  "generated": "2026-12-17T15:51:09.637Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -507,10 +507,10 @@
       "year": 2021,
       "pages": 496,
       "cover": "https://covers.openlibrary.org/b/id/11200092-M.jpg",
-      "editionCount": 33,
+      "editionCount": 34,
       "olRating": {
-        "average": 4.5365853,
-        "count": 205
+        "average": 4.540284,
+        "count": 211
       },
       "weight": 0.91,
       "rankScore": 6.36,
@@ -541,7 +541,7 @@
       "year": 2011,
       "pages": 407,
       "cover": "https://covers.openlibrary.org/b/id/11447888-M.jpg",
-      "editionCount": 74,
+      "editionCount": 75,
       "olRating": {
         "average": 4.3960114,
         "count": 351
@@ -558,7 +558,7 @@
       "year": 1900,
       "pages": 1122,
       "cover": "https://covers.openlibrary.org/b/id/12501284-M.jpg",
-      "editionCount": 118,
+      "editionCount": 119,
       "olRating": {
         "average": 4.5,
         "count": 52

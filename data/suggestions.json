@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:29:00.904Z",
+  "generated": "2026-12-17T15:50:34.201Z",
   "basedOn": 38,
   "head": 12,
   "items": [
@@ -8,7 +8,7 @@
       "year": 1957,
       "tmdbId": 614,
       "tmdbRating": 8.066,
-      "votes": 1906,
+      "votes": 1907,
       "score": 23.64,
       "rank": 1,
       "director": [
@@ -42,9 +42,9 @@
       "title": "Autumn Sonata",
       "year": 1978,
       "tmdbId": 12761,
-      "tmdbRating": 7.964,
-      "votes": 759,
-      "score": 22.19,
+      "tmdbRating": 7.961,
+      "votes": 760,
+      "score": 22.18,
       "rank": 2,
       "director": [
         "Ingmar Bergman"
@@ -122,7 +122,7 @@
       "year": 2002,
       "tmdbId": 320,
       "tmdbRating": 6.959,
-      "votes": 5711,
+      "votes": 5714,
       "score": 12.09,
       "rank": 4,
       "director": [
@@ -158,12 +158,12 @@
       "year": 2010,
       "tmdbId": 44264,
       "tmdbRating": 7.305,
-      "votes": 6085,
+      "votes": 6086,
       "score": 11.12,
       "rank": 5,
       "director": [
-        "Joel Coen",
-        "Ethan Coen"
+        "Ethan Coen",
+        "Joel Coen"
       ],
       "runtime": 110,
       "genres": [
@@ -202,8 +202,8 @@
       "year": 2001,
       "tmdbId": 10778,
       "tmdbRating": 7.494,
-      "votes": 1872,
-      "score": 10.94,
+      "votes": 1873,
+      "score": 10.95,
       "rank": 6,
       "director": [
         "Joel Coen",
@@ -275,7 +275,7 @@
       "title": "The Banshees of Inisherin",
       "year": 2022,
       "tmdbId": 674324,
-      "tmdbRating": 7.47,
+      "tmdbRating": 7.472,
       "votes": 3739,
       "themes": [
         "cruel-comedy"
@@ -293,7 +293,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/4yFG6cSPaCaPhyJ1vtGOtMD1lgh.jpg",
       "providers": {
         "flatrate": [
-          "Disney Plus",
           "Hulu",
           "fuboTV",
           "YouTube TV",
@@ -317,8 +316,8 @@
       "title": "Okja",
       "year": 2017,
       "tmdbId": 387426,
-      "tmdbRating": 7.313,
-      "votes": 4737,
+      "tmdbRating": 7.314,
+      "votes": 4736,
       "themes": [
         "doubling"
       ],
@@ -352,8 +351,8 @@
       "title": "The Favourite",
       "year": 2018,
       "tmdbId": 375262,
-      "tmdbRating": 7.479,
-      "votes": 6189,
+      "tmdbRating": 7.48,
+      "votes": 6190,
       "themes": [
         "cruel-comedy"
       ],
@@ -390,7 +389,7 @@
       "title": "The Florida Project",
       "year": 2017,
       "tmdbId": 394117,
-      "tmdbRating": 7.423,
+      "tmdbRating": 7.425,
       "votes": 3275,
       "score": 6.36,
       "rank": 11,
@@ -425,7 +424,7 @@
       "year": 2013,
       "tmdbId": 110415,
       "tmdbRating": 6.912,
-      "votes": 10931,
+      "votes": 10934,
       "score": 5.63,
       "rank": 12,
       "director": [
@@ -571,8 +570,8 @@
       "title": "Barton Fink",
       "year": 1991,
       "tmdbId": 290,
-      "tmdbRating": 7.455,
-      "votes": 2018,
+      "tmdbRating": 7.456,
+      "votes": 2020,
       "score": 10.89,
       "rank": 16,
       "director": [
@@ -608,7 +607,7 @@
       "year": 1990,
       "tmdbId": 379,
       "tmdbRating": 7.45,
-      "votes": 1979,
+      "votes": 1981,
       "score": 10.85,
       "rank": 17,
       "director": [
@@ -644,7 +643,7 @@
       "year": 1985,
       "tmdbId": 11368,
       "tmdbRating": 7.251,
-      "votes": 1744,
+      "votes": 1745,
       "score": 9.31,
       "rank": 18,
       "director": [
@@ -750,7 +749,7 @@
       "year": 2017,
       "tmdbId": 359940,
       "tmdbRating": 8.048,
-      "votes": 11435,
+      "votes": 11436,
       "score": 6.48,
       "rank": 21,
       "director": [
@@ -861,7 +860,7 @@
       "year": 2016,
       "tmdbId": 313297,
       "tmdbRating": 7.653,
-      "votes": 4042,
+      "votes": 4044,
       "score": 4.68,
       "rank": 24,
       "director": [
@@ -899,8 +898,8 @@
       "title": "Kinds of Kindness",
       "year": 2024,
       "tmdbId": 1029955,
-      "tmdbRating": 6.462,
-      "votes": 1436,
+      "tmdbRating": 6.465,
+      "votes": 1435,
       "themes": [
         "cruel-comedy"
       ],
@@ -936,13 +935,53 @@
       "why": "Yorgos Lanthimos directed this — you rated Poor Things 4.5★, Bugonia 4.5★ · themes: comedy that's actually cruel"
     },
     {
+      "title": "Tangerine",
+      "year": 2015,
+      "tmdbId": 308084,
+      "tmdbRating": 6.836,
+      "votes": 864,
+      "score": 4.59,
+      "rank": 26,
+      "director": [
+        "Sean Baker"
+      ],
+      "runtime": 87,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/EKLR5c61XQzBTeMokFrmS3kdt8.jpg",
+      "providers": {
+        "flatrate": [
+          "fuboTV",
+          "JustWatch TV Plus",
+          "Magnolia Selects Amazon Channel"
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home",
+          "FlixFling",
+          "Spectrum On Demand"
+        ]
+      },
+      "scores": {
+        "rt": 96,
+        "metacritic": 86,
+        "imdb": 7.1
+      },
+      "why": "Sean Baker wrote and directed this — you rated Anora 5★"
+    },
+    {
       "title": "Kill Bill: Vol. 2",
       "year": 2004,
       "tmdbId": 393,
       "tmdbRating": 7.871,
-      "votes": 15813,
+      "votes": 15816,
       "score": 4.56,
-      "rank": 26,
+      "rank": 27,
       "director": [
         "Quentin Tarantino"
       ],
@@ -955,7 +994,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg",
       "providers": {
         "flatrate": [
-          "Disney Plus",
           "YouTube TV",
           "MovieSphere+ Amazon Channel"
         ],
@@ -979,9 +1017,9 @@
       "year": 2015,
       "tmdbId": 273248,
       "tmdbRating": 7.757,
-      "votes": 15976,
+      "votes": 15977,
       "score": 4.56,
-      "rank": 27,
+      "rank": 28,
       "director": [
         "Quentin Tarantino"
       ],
@@ -1014,10 +1052,10 @@
       "title": "Kill Bill: The Whole Bloody Affair",
       "year": 2011,
       "tmdbId": 414419,
-      "tmdbRating": 8.1,
-      "votes": 1520,
+      "tmdbRating": 8.12,
+      "votes": 1519,
       "score": 4.56,
-      "rank": 28,
+      "rank": 29,
       "director": [
         "Quentin Tarantino"
       ],
@@ -1055,7 +1093,7 @@
       "tmdbRating": 7.357,
       "votes": 7309,
       "score": 4.56,
-      "rank": 29,
+      "rank": 30,
       "director": [
         "Quentin Tarantino"
       ],
@@ -1086,52 +1124,12 @@
       "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
     },
     {
-      "title": "Tangerine",
-      "year": 2015,
-      "tmdbId": 308084,
-      "tmdbRating": 6.8,
-      "votes": 864,
-      "score": 4.53,
-      "rank": 30,
-      "director": [
-        "Sean Baker"
-      ],
-      "runtime": 87,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/EKLR5c61XQzBTeMokFrmS3kdt8.jpg",
-      "providers": {
-        "flatrate": [
-          "fuboTV",
-          "JustWatch TV Plus",
-          "Magnolia Selects Amazon Channel"
-        ],
-        "rent": [
-          "Amazon Video",
-          "Apple TV Store",
-          "Google Play Movies",
-          "YouTube",
-          "Fandango At Home",
-          "FlixFling",
-          "Spectrum On Demand"
-        ]
-      },
-      "scores": {
-        "rt": 96,
-        "metacritic": 86,
-        "imdb": 7.1
-      },
-      "why": "Sean Baker wrote and directed this — you rated Anora 5★"
-    },
-    {
       "title": "Red Rocket",
       "year": 2021,
       "tmdbId": 763329,
-      "tmdbRating": 6.812,
-      "votes": 691,
-      "score": 4.48,
+      "tmdbRating": 6.82,
+      "votes": 690,
+      "score": 4.49,
       "rank": 31,
       "director": [
         "Sean Baker"
@@ -1205,7 +1203,7 @@
       "year": 1991,
       "tmdbId": 1541,
       "tmdbRating": 7.599,
-      "votes": 4135,
+      "votes": 4137,
       "themes": [
         "surveillance"
       ],
@@ -1249,7 +1247,7 @@
       "year": 2007,
       "tmdbId": 4982,
       "tmdbRating": 7.598,
-      "votes": 6459,
+      "votes": 6461,
       "themes": [
         "surveillance"
       ],
@@ -1326,9 +1324,9 @@
       "title": "Masters of the Universe",
       "year": 2026,
       "tmdbId": 454639,
-      "tmdbRating": 7.05,
-      "votes": 2434,
-      "score": 3.67,
+      "tmdbRating": 7.1,
+      "votes": 2435,
+      "score": 3.75,
       "rank": 36,
       "director": [
         "Travis Knight"
@@ -1385,8 +1383,8 @@
       "title": "Death Proof",
       "year": 2007,
       "tmdbId": 1991,
-      "tmdbRating": 6.836,
-      "votes": 5961,
+      "tmdbRating": 6.837,
+      "votes": 5960,
       "score": 3.56,
       "rank": 38,
       "director": [
@@ -1423,7 +1421,7 @@
       "year": 2020,
       "tmdbId": 664416,
       "tmdbRating": 7.524,
-      "votes": 207,
+      "votes": 209,
       "score": 3.41,
       "rank": 39,
       "director": [
@@ -1459,8 +1457,8 @@
       "title": "The Dog Stars",
       "year": 2026,
       "tmdbId": 1384216,
-      "tmdbRating": 7.138,
-      "votes": 1285,
+      "tmdbRating": 7.136,
+      "votes": 1290,
       "themes": [
         "grief-horror"
       ],
@@ -1482,7 +1480,8 @@
         ],
         "rent": [
           "Amazon Video",
-          "Apple TV Store"
+          "Apple TV Store",
+          "Fandango At Home"
         ]
       },
       "scores": {
@@ -1496,8 +1495,8 @@
       "title": "Drive-Away Dolls",
       "year": 2024,
       "tmdbId": 957304,
-      "tmdbRating": 5.475,
-      "votes": 658,
+      "tmdbRating": 5.477,
+      "votes": 661,
       "score": 3.34,
       "rank": 41,
       "director": [
@@ -1616,9 +1615,9 @@
       "title": "The Raid",
       "year": 2012,
       "tmdbId": 94329,
-      "tmdbRating": 7.417,
-      "votes": 4171,
-      "score": 3.22,
+      "tmdbRating": 7.418,
+      "votes": 4170,
+      "score": 3.23,
       "rank": 45,
       "director": [
         "Gareth Evans"
@@ -1649,8 +1648,8 @@
       "title": "Mad Max 2",
       "year": 1981,
       "tmdbId": 8810,
-      "tmdbRating": 7.397,
-      "votes": 4455,
+      "tmdbRating": 7.396,
+      "votes": 4458,
       "score": 3.21,
       "rank": 46,
       "director": [
@@ -1738,44 +1737,13 @@
       "why": "Javier Ambrossi co-wrote and co-directed this — you rated La Bola Negra 4★ · Javier Calvo co-wrote and co-directed this — you rated La Bola Negra 4★"
     },
     {
-      "title": "Street Fighter",
-      "year": 2026,
-      "tmdbId": 1153576,
-      "tmdbRating": 6.6,
-      "votes": 694,
-      "score": 2.95,
-      "rank": 49,
-      "director": [
-        "Kitao Sakurai"
-      ],
-      "runtime": 120,
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "providers": {
-        "flatrate": [],
-        "rent": [
-          "Amazon Video",
-          "Apple TV Store",
-          "JustWatch TV Store",
-          "Google Play Movies",
-          "YouTube",
-          "Fandango At Home",
-          "Plex"
-        ]
-      },
-      "why": "Kitao Sakurai wrote and directed this — you rated Bad Trip 4★"
-    },
-    {
       "title": "IF",
       "year": 2024,
       "tmdbId": 639720,
       "tmdbRating": 6.919,
-      "votes": 1757,
+      "votes": 1758,
       "score": 2.95,
-      "rank": 50,
+      "rank": 49,
       "director": [
         "John Krasinski"
       ],
@@ -1805,78 +1773,47 @@
       "why": "John Krasinski wrote and directed this — you rated A Quiet Place 4★"
     },
     {
-      "title": "Blade Runner",
-      "year": 1982,
-      "tmdbId": 78,
-      "tmdbRating": 7.935,
-      "votes": 15828,
-      "score": 2.88,
-      "rank": 51,
+      "title": "Street Fighter",
+      "year": 2026,
+      "tmdbId": 1153576,
+      "tmdbRating": 6.553,
+      "votes": 702,
+      "score": 2.9,
+      "rank": 50,
       "director": [
-        "Ridley Scott"
+        "Kitao Sakurai"
       ],
-      "runtime": 118,
-      "genres": [
-        "Science Fiction",
-        "Drama",
-        "Thriller"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
-      "providers": {
-        "flatrate": [],
-        "rent": [
-          "Amazon Video",
-          "Google Play Movies",
-          "YouTube",
-          "Fandango At Home"
-        ]
-      },
-      "why": "Ridley Scott directed this — you rated Prometheus 4.5★"
-    },
-    {
-      "title": "Black Hawk Down",
-      "year": 2001,
-      "tmdbId": 855,
-      "tmdbRating": 7.414,
-      "votes": 6800,
-      "score": 2.88,
-      "rank": 52,
-      "director": [
-        "Ridley Scott"
-      ],
-      "runtime": 145,
+      "runtime": 120,
       "genres": [
         "Action",
-        "War",
-        "History"
+        "Fantasy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
       "providers": {
         "flatrate": [],
         "rent": [
           "Amazon Video",
           "Apple TV Store",
+          "JustWatch TV Store",
           "Google Play Movies",
           "YouTube",
           "Fandango At Home",
-          "FlixFling",
-          "Spectrum On Demand",
           "Plex"
         ]
       },
-      "why": "Ridley Scott directed this — you rated Prometheus 4.5★"
+      "why": "Kitao Sakurai wrote and directed this — you rated Bad Trip 4★"
     },
     {
       "title": "Under the Silver Lake",
       "year": 2018,
       "tmdbId": 396461,
-      "tmdbRating": 6.3,
-      "votes": 1738,
+      "tmdbRating": 6.332,
+      "votes": 1740,
       "themes": [
         "cruel-comedy"
       ],
-      "score": 1.86,
-      "rank": 53,
+      "score": 1.89,
+      "rank": 51,
       "director": [
         "David Robert Mitchell"
       ],
@@ -1903,11 +1840,73 @@
       "why": "David Robert Mitchell wrote and directed this — you rated The End of Oak Street 4★ · themes: comedy that's actually cruel"
     },
     {
+      "title": "Blade Runner",
+      "year": 1982,
+      "tmdbId": 78,
+      "tmdbRating": 7.935,
+      "votes": 15835,
+      "score": 2.88,
+      "rank": 52,
+      "director": [
+        "Ridley Scott"
+      ],
+      "runtime": 118,
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+      "providers": {
+        "flatrate": [],
+        "rent": [
+          "Amazon Video",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home"
+        ]
+      },
+      "why": "Ridley Scott directed this — you rated Prometheus 4.5★"
+    },
+    {
+      "title": "Black Hawk Down",
+      "year": 2001,
+      "tmdbId": 855,
+      "tmdbRating": 7.413,
+      "votes": 6803,
+      "score": 2.88,
+      "rank": 53,
+      "director": [
+        "Ridley Scott"
+      ],
+      "runtime": 145,
+      "genres": [
+        "Action",
+        "War",
+        "History"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg",
+      "providers": {
+        "flatrate": [],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home",
+          "FlixFling",
+          "Spectrum On Demand",
+          "Plex"
+        ]
+      },
+      "why": "Ridley Scott directed this — you rated Prometheus 4.5★"
+    },
+    {
       "title": "Bumblebee",
       "year": 2018,
       "tmdbId": 424783,
       "tmdbRating": 6.728,
-      "votes": 7010,
+      "votes": 7011,
       "score": 2.84,
       "rank": 54,
       "director": [
@@ -1922,7 +1921,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/fw02ONlDhrYjTSZV8XO6hhU3ds3.jpg",
       "providers": {
         "flatrate": [
-          "Disney Plus",
           "Paramount Plus Premium",
           "Paramount Plus Essential",
           "Paramount+ Amazon Channel",
@@ -1944,7 +1942,7 @@
       "title": "Love Lies Bleeding",
       "year": 2024,
       "tmdbId": 948549,
-      "tmdbRating": 6.586,
+      "tmdbRating": 6.59,
       "votes": 1093,
       "themes": [
         "body-horror"
@@ -2044,9 +2042,9 @@
       "title": "Three Thousand Years of Longing",
       "year": 2022,
       "tmdbId": 556694,
-      "tmdbRating": 6.865,
-      "votes": 1802,
-      "score": 2.44,
+      "tmdbRating": 6.863,
+      "votes": 1804,
+      "score": 2.43,
       "rank": 58,
       "director": [
         "George Miller"
@@ -2139,8 +2137,8 @@
       "title": "Mad Max",
       "year": 1979,
       "tmdbId": 9659,
-      "tmdbRating": 6.682,
-      "votes": 5266,
+      "tmdbRating": 6.681,
+      "votes": 5269,
       "score": 2.32,
       "rank": 61,
       "director": [
@@ -2205,8 +2203,8 @@
       "title": "Sacrifice",
       "year": 2026,
       "tmdbId": 1284186,
-      "tmdbRating": 5.397,
-      "votes": 195,
+      "tmdbRating": 5.405,
+      "votes": 194,
       "themes": [
         "grief-horror",
         "cruel-comedy"
@@ -2237,7 +2235,7 @@
       "year": 1987,
       "tmdbId": 6069,
       "tmdbRating": 6.531,
-      "votes": 1686,
+      "votes": 1687,
       "score": 2.09,
       "rank": 64,
       "director": [
@@ -2330,8 +2328,8 @@
       "title": "Fantastic Four",
       "year": 2015,
       "tmdbId": 166424,
-      "tmdbRating": 4.433,
-      "votes": 6670,
+      "tmdbRating": 4.4,
+      "votes": 6671,
       "themes": [
         "body-horror"
       ],
@@ -2365,8 +2363,8 @@
       "title": "Opus",
       "year": 2025,
       "tmdbId": 1202479,
-      "tmdbRating": 5.607,
-      "votes": 272,
+      "tmdbRating": 5.615,
+      "votes": 273,
       "themes": [
         "grief-horror"
       ],
@@ -2404,7 +2402,7 @@
       "year": 2013,
       "tmdbId": 49521,
       "tmdbRating": 6.666,
-      "votes": 16947,
+      "votes": 16949,
       "score": 1.47,
       "rank": 69,
       "director": [
@@ -2463,8 +2461,8 @@
       "title": "Minority Report",
       "year": 2002,
       "tmdbId": 180,
-      "tmdbRating": 7.362,
-      "votes": 10247,
+      "tmdbRating": 7.363,
+      "votes": 10250,
       "themes": [
         "grief-horror"
       ],
@@ -2536,7 +2534,7 @@
       "year": 2015,
       "tmdbId": 228066,
       "tmdbRating": 5.954,
-      "votes": 2368,
+      "votes": 2369,
       "themes": [
         "body-horror"
       ],
@@ -2572,9 +2570,9 @@
       "title": "Haunt",
       "year": 2019,
       "tmdbId": 517116,
-      "tmdbRating": 6.655,
-      "votes": 1467,
-      "score": 1.14,
+      "tmdbRating": 6.7,
+      "votes": 1466,
+      "score": 1.16,
       "rank": 74,
       "director": [
         "Scott Beck",
@@ -2672,47 +2670,13 @@
       "why": "Max von Sydow appears in this — you rated The Seventh Seal 5★, Hour of the Wolf 5★ · themes: big metaphysical swings"
     },
     {
-      "title": "65",
-      "year": 2023,
-      "tmdbId": 700391,
-      "tmdbRating": 5.933,
-      "votes": 3086,
-      "score": 0.73,
-      "rank": 77,
-      "director": [
-        "Scott Beck",
-        "Bryan Woods"
-      ],
-      "runtime": 92,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/rzRb63TldOKdKydCvWJM8B6EkPM.jpg",
-      "providers": {
-        "flatrate": [
-          "Hulu"
-        ],
-        "rent": [
-          "Amazon Video",
-          "Apple TV Store",
-          "Google Play Movies",
-          "YouTube",
-          "Fandango At Home",
-          "Spectrum On Demand"
-        ]
-      },
-      "why": "Bryan Woods co-wrote this — you rated A Quiet Place 4★ · Scott Beck co-wrote this — you rated A Quiet Place 4★"
-    },
-    {
       "title": "13 Hours: The Secret Soldiers of Benghazi",
       "year": 2016,
       "tmdbId": 300671,
-      "tmdbRating": 7.283,
-      "votes": 4184,
-      "score": 0.72,
-      "rank": 78,
+      "tmdbRating": 7.284,
+      "votes": 4183,
+      "score": 0.73,
+      "rank": 77,
       "director": [
         "Michael Bay"
       ],
@@ -2742,11 +2706,45 @@
       "why": "John Krasinski stars in this — you rated A Quiet Place 4★"
     },
     {
+      "title": "65",
+      "year": 2023,
+      "tmdbId": 700391,
+      "tmdbRating": 5.933,
+      "votes": 3086,
+      "score": 0.73,
+      "rank": 78,
+      "director": [
+        "Bryan Woods",
+        "Scott Beck"
+      ],
+      "runtime": 92,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/rzRb63TldOKdKydCvWJM8B6EkPM.jpg",
+      "providers": {
+        "flatrate": [
+          "Hulu"
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home",
+          "Spectrum On Demand"
+        ]
+      },
+      "why": "Bryan Woods co-wrote this — you rated A Quiet Place 4★ · Scott Beck co-wrote this — you rated A Quiet Place 4★"
+    },
+    {
       "title": "Creed II",
       "year": 2018,
       "tmdbId": 480530,
-      "tmdbRating": 7.033,
-      "votes": 6046,
+      "tmdbRating": 7.034,
+      "votes": 6048,
       "score": 0.71,
       "rank": 79,
       "director": [
@@ -2904,7 +2902,7 @@
       "year": 2008,
       "tmdbId": 3580,
       "tmdbRating": 7.565,
-      "votes": 4710,
+      "votes": 4711,
       "score": 0.54,
       "rank": 84,
       "director": [
@@ -2933,8 +2931,8 @@
       "title": "Space Jam: A New Legacy",
       "year": 2021,
       "tmdbId": 379686,
-      "tmdbRating": 6.598,
-      "votes": 4363,
+      "tmdbRating": 6.599,
+      "votes": 4364,
       "score": 0.46,
       "rank": 85,
       "director": [
@@ -2970,9 +2968,9 @@
       "title": "Confessions of a Dangerous Mind",
       "year": 2002,
       "tmdbId": 4912,
-      "tmdbRating": 6.7,
+      "tmdbRating": 6.669,
       "votes": 1352,
-      "score": 0.41,
+      "score": 0.4,
       "rank": 86,
       "director": [
         "George Clooney"
@@ -3004,8 +3002,8 @@
       "title": "ParaNorman",
       "year": 2012,
       "tmdbId": 77174,
-      "tmdbRating": 7.064,
-      "votes": 2964,
+      "tmdbRating": 7.065,
+      "votes": 2965,
       "score": 0.4,
       "rank": 87,
       "director": [
@@ -3098,8 +3096,8 @@
       "title": "Missing Link",
       "year": 2019,
       "tmdbId": 458253,
-      "tmdbRating": 6.883,
-      "votes": 994,
+      "tmdbRating": 6.882,
+      "votes": 996,
       "score": 0.35,
       "rank": 90,
       "director": [
@@ -3131,7 +3129,7 @@
       "title": "The Boogeyman",
       "year": 2023,
       "tmdbId": 532408,
-      "tmdbRating": 6.36,
+      "tmdbRating": 6.4,
       "votes": 1241,
       "score": 0.33,
       "rank": 91,
@@ -3146,7 +3144,6 @@
       "providers": {
         "flatrate": [
           "Netflix",
-          "Disney Plus",
           "Netflix Standard with Ads"
         ],
         "rent": [
@@ -3251,18 +3248,18 @@
       "title": "V/H/S/2",
       "year": 2013,
       "tmdbId": 159117,
-      "tmdbRating": 6.224,
-      "votes": 1270,
+      "tmdbRating": 6.2,
+      "votes": 1269,
       "score": 0.27,
       "rank": 95,
       "director": [
-        "Adam Wingard",
-        "Gregg Hale",
         "Eduardo Sánchez",
-        "Simon Barrett",
         "Timo Tjahjanto",
+        "Gareth Evans",
+        "Gregg Hale",
+        "Simon Barrett",
         "Jason Eisener",
-        "Gareth Evans"
+        "Adam Wingard"
       ],
       "runtime": 96,
       "genres": [
@@ -3315,8 +3312,8 @@
       "title": "Shadow in the Cloud",
       "year": 2021,
       "tmdbId": 675327,
-      "tmdbRating": 5.81,
-      "votes": 1127,
+      "tmdbRating": 5.807,
+      "votes": 1128,
       "score": 0.15,
       "rank": 97,
       "director": [
@@ -3350,8 +3347,8 @@
       "title": "Rear Window",
       "year": 1954,
       "tmdbId": 567,
-      "tmdbRating": 8.333,
-      "votes": 7576,
+      "tmdbRating": 8.334,
+      "votes": 7578,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3403,7 +3400,7 @@
       "year": 2006,
       "tmdbId": 582,
       "tmdbRating": 8.039,
-      "votes": 4424,
+      "votes": 4426,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3431,7 +3428,7 @@
       "title": "Perfect Blue",
       "year": 1998,
       "tmdbId": 10494,
-      "tmdbRating": 8.3,
+      "tmdbRating": 8.292,
       "votes": 3502,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
@@ -3496,8 +3493,8 @@
       "title": "Sunset Boulevard",
       "year": 1950,
       "tmdbId": 599,
-      "tmdbRating": 8.27,
-      "votes": 3144,
+      "tmdbRating": 8.271,
+      "votes": 3145,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3527,8 +3524,8 @@
       "title": "Life Is Beautiful",
       "year": 1997,
       "tmdbId": 637,
-      "tmdbRating": 8.433,
-      "votes": 14511,
+      "tmdbRating": 8.434,
+      "votes": 14513,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3562,7 +3559,7 @@
       "year": 1940,
       "tmdbId": 914,
       "tmdbRating": 8.279,
-      "votes": 3919,
+      "votes": 3922,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3595,8 +3592,8 @@
       "title": "I Swear",
       "year": 2025,
       "tmdbId": 1317149,
-      "tmdbRating": 8.3,
-      "votes": 752,
+      "tmdbRating": 8.269,
+      "votes": 755,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3723,8 +3720,8 @@
       "title": "The Quintessential Quintuplets Movie",
       "year": 2022,
       "tmdbId": 820067,
-      "tmdbRating": 8.26,
-      "votes": 467,
+      "tmdbRating": 8.262,
+      "votes": 468,
       "theme": "doubling",
       "why": "doubling — the thread through 2 of your loved films",
       "director": [
@@ -3751,8 +3748,8 @@
       "title": "Incendies",
       "year": 2010,
       "tmdbId": 46738,
-      "tmdbRating": 8.105,
-      "votes": 3640,
+      "tmdbRating": 8.1,
+      "votes": 3643,
       "theme": "doubling",
       "why": "doubling — the thread through 2 of your loved films",
       "director": [
