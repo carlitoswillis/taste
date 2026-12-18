@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T15:50:53.661Z",
+  "generated": "2026-12-18T15:48:02.444Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -222,8 +222,8 @@
       "title": "Jackass",
       "year": 2000,
       "tmdbId": 1795,
-      "tmdbRating": 6.75,
-      "votes": 326,
+      "tmdbRating": 6.758,
+      "votes": 328,
       "score": 4,
       "rank": 7,
       "creators": [
@@ -260,8 +260,8 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.799,
-      "votes": 1005,
+      "tmdbRating": 7.8,
+      "votes": 1006,
       "score": 3.0400000000000005,
       "rank": 8,
       "creators": [
@@ -294,8 +294,8 @@
       "title": "CSI: Crime Scene Investigation",
       "year": 2000,
       "tmdbId": 1431,
-      "tmdbRating": 7.593,
-      "votes": 1468,
+      "tmdbRating": 7.594,
+      "votes": 1469,
       "score": 3.0400000000000005,
       "rank": 9,
       "creators": [
@@ -334,7 +334,7 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.583,
+      "tmdbRating": 8.6,
       "votes": 5830,
       "score": 2.5600000000000005,
       "rank": 10,
@@ -351,7 +351,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
       "providers": {
         "flatrate": [
-          "Disney Plus",
           "Peacock Premium",
           "YouTube TV",
           "TBS",
@@ -370,8 +369,8 @@
       "title": "The Rehearsal",
       "year": 2022,
       "tmdbId": 204284,
-      "tmdbRating": 8,
-      "votes": 313,
+      "tmdbRating": 7.97,
+      "votes": 314,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -404,8 +403,8 @@
       "title": "Who Is America?",
       "year": 2018,
       "tmdbId": 80730,
-      "tmdbRating": 7.381,
-      "votes": 206,
+      "tmdbRating": 7.374,
+      "votes": 207,
       "score": 3.3600000000000003,
       "rank": 12,
       "creators": [

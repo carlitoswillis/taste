@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:27:37.142Z",
+  "generated": "2026-12-18T15:46:16.496Z",
   "edges": [
     {
       "book": {
@@ -2046,13 +2046,13 @@
       "olKey": "OL18404A",
       "adaptedBy": [
         {
-          "director": "Ethan Coen",
+          "director": "Joel Coen",
           "films": [
             "O Brother, Where Art Thou?"
           ]
         },
         {
-          "director": "Joel Coen",
+          "director": "Ethan Coen",
           "films": [
             "O Brother, Where Art Thou?"
           ]
@@ -2137,26 +2137,6 @@
       "weight": 3.84
     },
     {
-      "name": "Charles Portis",
-      "wikidata": "Q1065817",
-      "olKey": "OL18901A",
-      "adaptedBy": [
-        {
-          "director": "Ethan Coen",
-          "films": [
-            "True Grit"
-          ]
-        },
-        {
-          "director": "Joel Coen",
-          "films": [
-            "True Grit"
-          ]
-        }
-      ],
-      "weight": 3.2
-    },
-    {
       "name": "Cormac McCarthy",
       "wikidata": "Q272610",
       "olKey": "OL28104A",
@@ -2171,6 +2151,26 @@
           "director": "Ethan Coen",
           "films": [
             "No Country for Old Men"
+          ]
+        }
+      ],
+      "weight": 3.2
+    },
+    {
+      "name": "Charles Portis",
+      "wikidata": "Q1065817",
+      "olKey": "OL18901A",
+      "adaptedBy": [
+        {
+          "director": "Joel Coen",
+          "films": [
+            "True Grit"
+          ]
+        },
+        {
+          "director": "Ethan Coen",
+          "films": [
+            "True Grit"
           ]
         }
       ],

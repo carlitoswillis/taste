@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T15:51:09.637Z",
+  "generated": "2026-12-18T15:48:20.169Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -361,7 +361,7 @@
       },
       "weight": 3.2,
       "rankScore": 10.9,
-      "why": "Charles Portis — Ethan Coen adapted him (True Grit)",
+      "why": "Charles Portis — Joel Coen adapted him (True Grit)",
       "rank": 21
     },
     {
@@ -378,7 +378,7 @@
       },
       "weight": 3.2,
       "rankScore": 10.47,
-      "why": "Charles Portis — Ethan Coen adapted him (True Grit)",
+      "why": "Charles Portis — Joel Coen adapted him (True Grit)",
       "rank": 22
     },
     {
@@ -395,7 +395,7 @@
       },
       "weight": 3.2,
       "rankScore": 10.4,
-      "why": "Charles Portis — Ethan Coen adapted him (True Grit)",
+      "why": "Charles Portis — Joel Coen adapted him (True Grit)",
       "rank": 23
     },
     {
@@ -677,10 +677,10 @@
       "year": 1979,
       "pages": 216,
       "cover": "https://covers.openlibrary.org/b/id/12986869-M.jpg",
-      "editionCount": 130,
+      "editionCount": 131,
       "olRating": {
-        "average": 4.532258,
-        "count": 186
+        "average": 4.5347595,
+        "count": 187
       },
       "weight": 0.42,
       "rankScore": 5.37,
