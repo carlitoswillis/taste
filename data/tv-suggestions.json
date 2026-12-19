@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T15:48:02.444Z",
+  "generated": "2026-12-19T15:00:47.486Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.6,
-      "votes": 5830,
+      "tmdbRating": 8.583,
+      "votes": 5832,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -514,7 +514,7 @@
       "title": "Butterfly",
       "year": 2025,
       "tmdbId": 227114,
-      "tmdbRating": 7.2,
+      "tmdbRating": 7.156,
       "votes": 157,
       "score": 3.0400000000000005,
       "rank": 15,
@@ -549,7 +549,7 @@
       "title": "Gangs of London",
       "year": 2020,
       "tmdbId": 85021,
-      "tmdbRating": 7.804,
+      "tmdbRating": 7.8,
       "votes": 741,
       "score": 2.7,
       "rank": 16,
@@ -589,8 +589,8 @@
       "title": "Mr. Pickles",
       "year": 2014,
       "tmdbId": 61593,
-      "tmdbRating": 8.1,
-      "votes": 884,
+      "tmdbRating": 8.116,
+      "votes": 885,
       "score": 2.16,
       "rank": 17,
       "creators": [
@@ -663,8 +663,8 @@
       "title": "Blue Mountain State",
       "year": 2010,
       "tmdbId": 31941,
-      "tmdbRating": 7.576,
-      "votes": 497,
+      "tmdbRating": 7.571,
+      "votes": 498,
       "score": 2.16,
       "rank": 19,
       "creators": [
