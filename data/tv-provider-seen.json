@@ -503,6 +503,7 @@
    "Disney Plus": null
   },
   "1946": {
+   "Eternal Family": "2026-12-20",
    "Howdy Amazon Channel": null
   },
   "1948": {
@@ -858,6 +859,7 @@
    "AMC+ Amazon Channel": null,
    "Night Flight Plus": null,
    "Shudder Amazon Channel": null,
+   "Screambox": "2026-12-20",
    "Screambox Amazon Channel": null,
    "Midnight Pulp": null,
    "Shudder Apple TV channel": null,
@@ -939,12 +941,12 @@
    "Howdy Amazon Channel": null
   },
   "49014": {
-   "Philo": "2026-11-09",
    "Starz Amazon Channel": "2026-11-09",
    "Lionsgate+ Amazon Channel": null,
    "Starz": "2026-11-09",
    "Starz Apple TV channel": null,
-   "Starz Roku Premium Channel": "2026-11-09"
+   "Starz Roku Premium Channel": "2026-11-09",
+   "Howdy Amazon Channel": "2026-12-20"
   },
   "49026": {
    "HBO Max Amazon Channel": null,

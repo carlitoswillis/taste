@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T15:00:47.486Z",
+  "generated": "2026-12-20T15:17:01.794Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -67,8 +67,8 @@
       "title": "The Curse",
       "year": 2023,
       "tmdbId": 114655,
-      "tmdbRating": 6.425,
-      "votes": 193,
+      "tmdbRating": 6.431,
+      "votes": 195,
       "score": 4.2,
       "themes": [
         "cruel-comedy"
@@ -145,8 +145,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.25,
-      "votes": 360,
+      "tmdbRating": 8.249,
+      "votes": 361,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.8,
-      "votes": 1104,
+      "tmdbRating": 7.755,
+      "votes": 1106,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -260,7 +260,7 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.8,
+      "tmdbRating": 7.801,
       "votes": 1006,
       "score": 3.0400000000000005,
       "rank": 8,
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.583,
-      "votes": 5832,
+      "tmdbRating": 8.582,
+      "votes": 5834,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -369,8 +369,8 @@
       "title": "The Rehearsal",
       "year": 2022,
       "tmdbId": 204284,
-      "tmdbRating": 7.97,
-      "votes": 314,
+      "tmdbRating": 7.973,
+      "votes": 316,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -403,8 +403,8 @@
       "title": "Who Is America?",
       "year": 2018,
       "tmdbId": 80730,
-      "tmdbRating": 7.374,
-      "votes": 207,
+      "tmdbRating": 7.38,
+      "votes": 209,
       "score": 3.3600000000000003,
       "rank": 12,
       "creators": [
@@ -441,8 +441,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.646,
-      "votes": 587,
+      "tmdbRating": 7.645,
+      "votes": 588,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -480,8 +480,8 @@
       "title": "DAVE",
       "year": 2020,
       "tmdbId": 97084,
-      "tmdbRating": 7.33,
-      "votes": 206,
+      "tmdbRating": 7.333,
+      "votes": 207,
       "score": 3.0400000000000005,
       "rank": 14,
       "creators": [
@@ -549,8 +549,8 @@
       "title": "Gangs of London",
       "year": 2020,
       "tmdbId": 85021,
-      "tmdbRating": 7.8,
-      "votes": 741,
+      "tmdbRating": 7.807,
+      "votes": 743,
       "score": 2.7,
       "rank": 16,
       "creators": [
@@ -764,7 +764,7 @@
       "year": 2018,
       "tmdbId": 73375,
       "tmdbRating": 7.663,
-      "votes": 1974,
+      "votes": 1975,
       "score": 1.92,
       "rank": 22,
       "creators": [
