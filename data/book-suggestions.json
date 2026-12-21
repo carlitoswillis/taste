@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T15:17:17.649Z",
+  "generated": "2026-12-21T18:57:12.379Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -594,8 +594,8 @@
       "cover": "https://covers.openlibrary.org/b/id/12667417-M.jpg",
       "editionCount": 37,
       "olRating": {
-        "average": 4.5416665,
-        "count": 96
+        "average": 4.5360823,
+        "count": 97
       },
       "weight": 0.73,
       "rankScore": 6,
@@ -637,23 +637,6 @@
       "rank": 37
     },
     {
-      "title": "The Sea of Monsters",
-      "author": "Rick Riordan",
-      "olWork": "OL492646W",
-      "year": 2005,
-      "pages": 282,
-      "cover": "https://covers.openlibrary.org/b/id/108909-M.jpg",
-      "editionCount": 84,
-      "olRating": {
-        "average": 4.449495,
-        "count": 198
-      },
-      "weight": 0.49,
-      "rankScore": 5.43,
-      "why": "thriller on the page — you over-index on it in film",
-      "rank": 38
-    },
-    {
       "title": "The Throne of Fire",
       "author": "Rick Riordan",
       "olWork": "OL15946464W",
@@ -668,6 +651,23 @@
       "weight": 0.42,
       "rankScore": 5.43,
       "why": "science fiction on the page — you over-index on it in film",
+      "rank": 38
+    },
+    {
+      "title": "The Sea of Monsters",
+      "author": "Rick Riordan",
+      "olWork": "OL492646W",
+      "year": 2005,
+      "pages": 282,
+      "cover": "https://covers.openlibrary.org/b/id/108909-M.jpg",
+      "editionCount": 84,
+      "olRating": {
+        "average": 4.4411764,
+        "count": 204
+      },
+      "weight": 0.49,
+      "rankScore": 5.42,
+      "why": "thriller on the page — you over-index on it in film",
       "rank": 39
     },
     {
@@ -679,8 +679,8 @@
       "cover": "https://covers.openlibrary.org/b/id/12986869-M.jpg",
       "editionCount": 131,
       "olRating": {
-        "average": 4.5347595,
-        "count": 187
+        "average": 4.532258,
+        "count": 186
       },
       "weight": 0.42,
       "rankScore": 5.37,

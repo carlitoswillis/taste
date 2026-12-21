@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T15:16:42.624Z",
+  "generated": "2026-12-21T18:56:39.773Z",
   "basedOn": 38,
   "head": 12,
   "items": [
@@ -42,9 +42,9 @@
       "title": "Autumn Sonata",
       "year": 1978,
       "tmdbId": 12761,
-      "tmdbRating": 7.963,
+      "tmdbRating": 8,
       "votes": 762,
-      "score": 22.2,
+      "score": 22.39,
       "rank": 2,
       "director": [
         "Ingmar Bergman"
@@ -79,7 +79,7 @@
       "year": 1999,
       "tmdbId": 11660,
       "tmdbRating": 7.11,
-      "votes": 2052,
+      "votes": 2053,
       "themes": [
         "surveillance"
       ],
@@ -122,7 +122,7 @@
       "year": 2002,
       "tmdbId": 320,
       "tmdbRating": 6.959,
-      "votes": 5721,
+      "votes": 5723,
       "score": 12.09,
       "rank": 4,
       "director": [
@@ -158,12 +158,12 @@
       "year": 2010,
       "tmdbId": 44264,
       "tmdbRating": 7.305,
-      "votes": 6091,
+      "votes": 6093,
       "score": 11.12,
       "rank": 5,
       "director": [
-        "Joel Coen",
-        "Ethan Coen"
+        "Ethan Coen",
+        "Joel Coen"
       ],
       "runtime": 110,
       "genres": [
@@ -198,23 +198,24 @@
       "why": "Joel Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★ · Ethan Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★"
     },
     {
-      "title": "The Man Who Wasn't There",
-      "year": 2001,
-      "tmdbId": 10778,
-      "tmdbRating": 7.494,
-      "votes": 1875,
-      "score": 10.95,
+      "title": "Miller's Crossing",
+      "year": 1990,
+      "tmdbId": 379,
+      "tmdbRating": 7.5,
+      "votes": 1983,
+      "score": 11.04,
       "rank": 6,
       "director": [
         "Joel Coen",
         "Ethan Coen"
       ],
-      "runtime": 116,
+      "runtime": 115,
       "genres": [
-        "Crime",
-        "Drama"
+        "Drama",
+        "Thriller",
+        "Crime"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/lrCgt8NNMyFsfmXyXiSSCRXNH4u.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/mbFUr8hTOzrBCgAekAVRiXYgj2H.jpg",
       "providers": {
         "flatrate": [],
         "rent": [
@@ -226,9 +227,9 @@
         ]
       },
       "scores": {
-        "rt": 81,
-        "metacritic": 73,
-        "imdb": 7.5
+        "rt": 92,
+        "metacritic": 66,
+        "imdb": 7.7
       },
       "why": "Joel Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★ · Ethan Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★"
     },
@@ -237,7 +238,7 @@
       "year": 2008,
       "tmdbId": 8321,
       "tmdbRating": 7.501,
-      "votes": 6198,
+      "votes": 6201,
       "themes": [
         "cruel-comedy"
       ],
@@ -275,8 +276,8 @@
       "title": "The Banshees of Inisherin",
       "year": 2022,
       "tmdbId": 674324,
-      "tmdbRating": 7.473,
-      "votes": 3745,
+      "tmdbRating": 7.474,
+      "votes": 3749,
       "themes": [
         "cruel-comedy"
       ],
@@ -351,8 +352,8 @@
       "title": "The Favourite",
       "year": 2018,
       "tmdbId": 375262,
-      "tmdbRating": 7.48,
-      "votes": 6196,
+      "tmdbRating": 7.5,
+      "votes": 6198,
       "themes": [
         "cruel-comedy"
       ],
@@ -390,7 +391,7 @@
       "year": 2017,
       "tmdbId": 394117,
       "tmdbRating": 7.425,
-      "votes": 3277,
+      "votes": 3278,
       "score": 6.36,
       "rank": 11,
       "director": [
@@ -424,7 +425,7 @@
       "year": 2013,
       "tmdbId": 110415,
       "tmdbRating": 6.911,
-      "votes": 10942,
+      "votes": 10946,
       "score": 5.63,
       "rank": 12,
       "director": [
@@ -461,12 +462,12 @@
       "title": "Scenes from a Marriage",
       "year": 1974,
       "tmdbId": 133919,
-      "tmdbRating": 8.032,
-      "votes": 421,
+      "tmdbRating": 8.037,
+      "votes": 422,
       "themes": [
         "cruel-comedy"
       ],
-      "score": 21.1,
+      "score": 21.13,
       "rank": 13,
       "director": [
         "Ingmar Bergman"
@@ -567,13 +568,48 @@
       "why": "Ingmar Bergman wrote and directed this — you rated The Seventh Seal 5★, Persona 5★, Hour of the Wolf 5★"
     },
     {
+      "title": "The Man Who Wasn't There",
+      "year": 2001,
+      "tmdbId": 10778,
+      "tmdbRating": 7.494,
+      "votes": 1876,
+      "score": 10.95,
+      "rank": 16,
+      "director": [
+        "Joel Coen",
+        "Ethan Coen"
+      ],
+      "runtime": 116,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/lrCgt8NNMyFsfmXyXiSSCRXNH4u.jpg",
+      "providers": {
+        "flatrate": [],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home"
+        ]
+      },
+      "scores": {
+        "rt": 81,
+        "metacritic": 73,
+        "imdb": 7.5
+      },
+      "why": "Joel Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★ · Ethan Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★"
+    },
+    {
       "title": "Barton Fink",
       "year": 1991,
       "tmdbId": 290,
       "tmdbRating": 7.456,
-      "votes": 2021,
+      "votes": 2023,
       "score": 10.89,
-      "rank": 16,
+      "rank": 17,
       "director": [
         "Joel Coen",
         "Ethan Coen"
@@ -603,47 +639,11 @@
       "why": "Joel Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★ · Ethan Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★"
     },
     {
-      "title": "Miller's Crossing",
-      "year": 1990,
-      "tmdbId": 379,
-      "tmdbRating": 7.45,
-      "votes": 1981,
-      "score": 10.85,
-      "rank": 17,
-      "director": [
-        "Joel Coen",
-        "Ethan Coen"
-      ],
-      "runtime": 115,
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Crime"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/mbFUr8hTOzrBCgAekAVRiXYgj2H.jpg",
-      "providers": {
-        "flatrate": [],
-        "rent": [
-          "Amazon Video",
-          "Apple TV Store",
-          "Google Play Movies",
-          "YouTube",
-          "Fandango At Home"
-        ]
-      },
-      "scores": {
-        "rt": 92,
-        "metacritic": 66,
-        "imdb": 7.7
-      },
-      "why": "Joel Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★ · Ethan Coen co-wrote and co-directed this — you rated No Country for Old Men 4.5★, Burn After Reading 4★"
-    },
-    {
       "title": "Blood Simple",
       "year": 1985,
       "tmdbId": 11368,
-      "tmdbRating": 7.249,
-      "votes": 1746,
+      "tmdbRating": 7.248,
+      "votes": 1748,
       "score": 9.3,
       "rank": 18,
       "director": [
@@ -749,7 +749,7 @@
       "year": 2017,
       "tmdbId": 359940,
       "tmdbRating": 8.048,
-      "votes": 11449,
+      "votes": 11452,
       "score": 6.48,
       "rank": 21,
       "director": [
@@ -789,7 +789,7 @@
       "year": 2006,
       "tmdbId": 1255,
       "tmdbRating": 6.981,
-      "votes": 3356,
+      "votes": 3357,
       "score": 5.6,
       "rank": 22,
       "director": [
@@ -860,7 +860,7 @@
       "year": 2016,
       "tmdbId": 313297,
       "tmdbRating": 7.653,
-      "votes": 4045,
+      "votes": 4049,
       "score": 4.68,
       "rank": 24,
       "director": [
@@ -899,7 +899,7 @@
       "year": 2024,
       "tmdbId": 1029955,
       "tmdbRating": 6.466,
-      "votes": 1439,
+      "votes": 1440,
       "themes": [
         "cruel-comedy"
       ],
@@ -937,7 +937,7 @@
       "year": 2015,
       "tmdbId": 308084,
       "tmdbRating": 6.839,
-      "votes": 865,
+      "votes": 866,
       "score": 4.59,
       "rank": 26,
       "director": [
@@ -973,13 +973,50 @@
       "why": "Sean Baker wrote and directed this — you rated Anora 5★"
     },
     {
+      "title": "The Hateful Eight",
+      "year": 2015,
+      "tmdbId": 273248,
+      "tmdbRating": 7.757,
+      "votes": 16000,
+      "score": 4.56,
+      "rank": 27,
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "runtime": 188,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Western"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg",
+      "providers": {
+        "flatrate": [
+          "MovieSphere+ Amazon Channel"
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home"
+        ]
+      },
+      "scores": {
+        "rt": 74,
+        "metacritic": 68,
+        "imdb": 7.8
+      },
+      "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
+    },
+    {
       "title": "Kill Bill: Vol. 2",
       "year": 2004,
       "tmdbId": 393,
-      "tmdbRating": 7.87,
-      "votes": 15827,
+      "tmdbRating": 7.869,
+      "votes": 15831,
       "score": 4.56,
-      "rank": 27,
+      "rank": 28,
       "director": [
         "Quentin Tarantino"
       ],
@@ -1007,43 +1044,6 @@
         "rt": 84,
         "metacritic": 83,
         "imdb": 8
-      },
-      "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
-    },
-    {
-      "title": "The Hateful Eight",
-      "year": 2015,
-      "tmdbId": 273248,
-      "tmdbRating": 7.757,
-      "votes": 15995,
-      "score": 4.56,
-      "rank": 28,
-      "director": [
-        "Quentin Tarantino"
-      ],
-      "runtime": 188,
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Western"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg",
-      "providers": {
-        "flatrate": [
-          "MovieSphere+ Amazon Channel"
-        ],
-        "rent": [
-          "Amazon Video",
-          "Apple TV Store",
-          "Google Play Movies",
-          "YouTube",
-          "Fandango At Home"
-        ]
-      },
-      "scores": {
-        "rt": 74,
-        "metacritic": 68,
-        "imdb": 7.8
       },
       "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
     },
@@ -1090,7 +1090,7 @@
       "year": 1997,
       "tmdbId": 184,
       "tmdbRating": 7.357,
-      "votes": 7319,
+      "votes": 7320,
       "score": 4.56,
       "rank": 30,
       "director": [
@@ -1126,8 +1126,8 @@
       "title": "Red Rocket",
       "year": 2021,
       "tmdbId": 763329,
-      "tmdbRating": 6.82,
-      "votes": 690,
+      "tmdbRating": 6.821,
+      "votes": 691,
       "score": 4.49,
       "rank": 31,
       "director": [
@@ -1202,7 +1202,7 @@
       "year": 1991,
       "tmdbId": 1541,
       "tmdbRating": 7.599,
-      "votes": 4141,
+      "votes": 4142,
       "themes": [
         "surveillance"
       ],
@@ -1246,7 +1246,7 @@
       "year": 2007,
       "tmdbId": 4982,
       "tmdbRating": 7.598,
-      "votes": 6464,
+      "votes": 6465,
       "themes": [
         "surveillance"
       ],
@@ -1323,9 +1323,9 @@
       "title": "Masters of the Universe",
       "year": 2026,
       "tmdbId": 454639,
-      "tmdbRating": 7.044,
-      "votes": 2446,
-      "score": 3.67,
+      "tmdbRating": 7.041,
+      "votes": 2450,
+      "score": 3.66,
       "rank": 36,
       "director": [
         "Travis Knight"
@@ -1383,7 +1383,7 @@
       "year": 2007,
       "tmdbId": 1991,
       "tmdbRating": 6.838,
-      "votes": 5967,
+      "votes": 5968,
       "score": 3.56,
       "rank": 38,
       "director": [
@@ -1524,12 +1524,12 @@
       "title": "The Dog Stars",
       "year": 2026,
       "tmdbId": 1384216,
-      "tmdbRating": 7.1,
-      "votes": 1313,
+      "tmdbRating": 7.11,
+      "votes": 1322,
       "themes": [
         "grief-horror"
       ],
-      "score": 2.31,
+      "score": 2.32,
       "rank": 42,
       "director": [
         "Ridley Scott"
@@ -1582,7 +1582,7 @@
       "year": 2014,
       "tmdbId": 180299,
       "tmdbRating": 7.609,
-      "votes": 2777,
+      "votes": 2779,
       "score": 3.24,
       "rank": 44,
       "director": [
@@ -1615,7 +1615,7 @@
       "year": 2012,
       "tmdbId": 94329,
       "tmdbRating": 7.417,
-      "votes": 4173,
+      "votes": 4175,
       "score": 3.22,
       "rank": 45,
       "director": [
@@ -1648,7 +1648,7 @@
       "year": 1981,
       "tmdbId": 8810,
       "tmdbRating": 7.396,
-      "votes": 4463,
+      "votes": 4465,
       "score": 3.21,
       "rank": 46,
       "director": [
@@ -1736,13 +1736,44 @@
       "why": "Javier Ambrossi co-wrote and co-directed this — you rated La Bola Negra 4★ · Javier Calvo co-wrote and co-directed this — you rated La Bola Negra 4★"
     },
     {
+      "title": "Street Fighter",
+      "year": 2026,
+      "tmdbId": 1153576,
+      "tmdbRating": 6.6,
+      "votes": 729,
+      "score": 2.95,
+      "rank": 49,
+      "director": [
+        "Kitao Sakurai"
+      ],
+      "runtime": 120,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "providers": {
+        "flatrate": [],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "JustWatch TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home",
+          "Plex"
+        ]
+      },
+      "why": "Kitao Sakurai wrote and directed this — you rated Bad Trip 4★"
+    },
+    {
       "title": "IF",
       "year": 2024,
       "tmdbId": 639720,
-      "tmdbRating": 6.918,
-      "votes": 1761,
+      "tmdbRating": 6.919,
+      "votes": 1762,
       "score": 2.95,
-      "rank": 49,
+      "rank": 50,
       "director": [
         "John Krasinski"
       ],
@@ -1770,37 +1801,6 @@
         ]
       },
       "why": "John Krasinski wrote and directed this — you rated A Quiet Place 4★"
-    },
-    {
-      "title": "Street Fighter",
-      "year": 2026,
-      "tmdbId": 1153576,
-      "tmdbRating": 6.556,
-      "votes": 721,
-      "score": 2.91,
-      "rank": 50,
-      "director": [
-        "Kitao Sakurai"
-      ],
-      "runtime": 120,
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "providers": {
-        "flatrate": [],
-        "rent": [
-          "Amazon Video",
-          "Apple TV Store",
-          "JustWatch TV Store",
-          "Google Play Movies",
-          "YouTube",
-          "Fandango At Home",
-          "Plex"
-        ]
-      },
-      "why": "Kitao Sakurai wrote and directed this — you rated Bad Trip 4★"
     },
     {
       "title": "Under the Silver Lake",
@@ -1842,8 +1842,8 @@
       "title": "Blade Runner",
       "year": 1982,
       "tmdbId": 78,
-      "tmdbRating": 7.935,
-      "votes": 15852,
+      "tmdbRating": 7.936,
+      "votes": 15856,
       "score": 2.88,
       "rank": 52,
       "director": [
@@ -1872,7 +1872,7 @@
       "year": 2001,
       "tmdbId": 855,
       "tmdbRating": 7.413,
-      "votes": 6810,
+      "votes": 6811,
       "score": 2.88,
       "rank": 53,
       "director": [
@@ -1904,8 +1904,8 @@
       "title": "Bumblebee",
       "year": 2018,
       "tmdbId": 424783,
-      "tmdbRating": 6.729,
-      "votes": 7014,
+      "tmdbRating": 6.728,
+      "votes": 7015,
       "score": 2.84,
       "rank": 54,
       "director": [
@@ -1941,8 +1941,8 @@
       "title": "Love Lies Bleeding",
       "year": 2024,
       "tmdbId": 948549,
-      "tmdbRating": 6.593,
-      "votes": 1095,
+      "tmdbRating": 6.591,
+      "votes": 1097,
       "themes": [
         "body-horror"
       ],
@@ -2072,9 +2072,9 @@
       "title": "Lorenzo's Oil",
       "year": 1992,
       "tmdbId": 2007,
-      "tmdbRating": 7.106,
+      "tmdbRating": 7.1,
       "votes": 597,
-      "score": 2.41,
+      "score": 2.4,
       "rank": 59,
       "director": [
         "George Miller"
@@ -2136,8 +2136,8 @@
       "title": "Mad Max",
       "year": 1979,
       "tmdbId": 9659,
-      "tmdbRating": 6.682,
-      "votes": 5274,
+      "tmdbRating": 6.681,
+      "votes": 5278,
       "score": 2.32,
       "rank": 61,
       "director": [
@@ -2299,9 +2299,9 @@
       "title": "Havoc",
       "year": 2025,
       "tmdbId": 668489,
-      "tmdbRating": 6.367,
-      "votes": 1426,
-      "score": 1.93,
+      "tmdbRating": 6.364,
+      "votes": 1430,
+      "score": 1.92,
       "rank": 66,
       "director": [
         "Gareth Evans"
@@ -2327,8 +2327,8 @@
       "title": "Fantastic Four",
       "year": 2015,
       "tmdbId": 166424,
-      "tmdbRating": 4.433,
-      "votes": 6674,
+      "tmdbRating": 4.4,
+      "votes": 6675,
       "themes": [
         "body-horror"
       ],
@@ -2401,7 +2401,7 @@
       "year": 2013,
       "tmdbId": 49521,
       "tmdbRating": 6.666,
-      "votes": 16957,
+      "votes": 16959,
       "score": 1.47,
       "rank": 69,
       "director": [
@@ -2461,7 +2461,7 @@
       "year": 2002,
       "tmdbId": 180,
       "tmdbRating": 7.363,
-      "votes": 10257,
+      "votes": 10262,
       "themes": [
         "grief-horror"
       ],
@@ -2568,13 +2568,13 @@
       "title": "Haunt",
       "year": 2019,
       "tmdbId": 517116,
-      "tmdbRating": 6.657,
-      "votes": 1471,
+      "tmdbRating": 6.655,
+      "votes": 1473,
       "score": 1.14,
       "rank": 74,
       "director": [
-        "Scott Beck",
-        "Bryan Woods"
+        "Bryan Woods",
+        "Scott Beck"
       ],
       "runtime": 93,
       "genres": [
@@ -2638,8 +2638,8 @@
       "title": "What Dreams May Come",
       "year": 1998,
       "tmdbId": 12159,
-      "tmdbRating": 7.258,
-      "votes": 2685,
+      "tmdbRating": 7.3,
+      "votes": 2686,
       "themes": [
         "metaphysical"
       ],
@@ -2671,8 +2671,8 @@
       "title": "13 Hours: The Secret Soldiers of Benghazi",
       "year": 2016,
       "tmdbId": 300671,
-      "tmdbRating": 7.284,
-      "votes": 4192,
+      "tmdbRating": 7.285,
+      "votes": 4194,
       "score": 0.73,
       "rank": 77,
       "director": [
@@ -2708,7 +2708,7 @@
       "year": 2023,
       "tmdbId": 700391,
       "tmdbRating": 5.933,
-      "votes": 3091,
+      "votes": 3094,
       "score": 0.73,
       "rank": 78,
       "director": [
@@ -2741,9 +2741,9 @@
       "title": "Creed II",
       "year": 2018,
       "tmdbId": 480530,
-      "tmdbRating": 7.033,
-      "votes": 6050,
-      "score": 0.71,
+      "tmdbRating": 7,
+      "votes": 6052,
+      "score": 0.7,
       "rank": 79,
       "director": [
         "Steven Caple Jr."
@@ -2805,8 +2805,8 @@
       "title": "DC League of Super-Pets",
       "year": 2022,
       "tmdbId": 539681,
-      "tmdbRating": 7.12,
-      "votes": 1835,
+      "tmdbRating": 7.119,
+      "votes": 1836,
       "score": 0.64,
       "rank": 81,
       "director": [
@@ -2843,8 +2843,8 @@
       "title": "Left-Handed Girl",
       "year": 2025,
       "tmdbId": 999075,
-      "tmdbRating": 7.236,
-      "votes": 222,
+      "tmdbRating": 7.249,
+      "votes": 223,
       "score": 0.57,
       "rank": 82,
       "director": [
@@ -2900,7 +2900,7 @@
       "year": 2008,
       "tmdbId": 3580,
       "tmdbRating": 7.565,
-      "votes": 4716,
+      "votes": 4718,
       "score": 0.54,
       "rank": 84,
       "director": [
@@ -3001,7 +3001,7 @@
       "year": 2012,
       "tmdbId": 77174,
       "tmdbRating": 7.065,
-      "votes": 2965,
+      "votes": 2966,
       "score": 0.4,
       "rank": 87,
       "director": [
@@ -3033,8 +3033,8 @@
       "title": "Orion and the Dark",
       "year": 2024,
       "tmdbId": 1139829,
-      "tmdbRating": 6.481,
-      "votes": 713,
+      "tmdbRating": 6.483,
+      "votes": 714,
       "score": 0.37,
       "rank": 88,
       "director": [
@@ -3251,13 +3251,13 @@
       "score": 0.27,
       "rank": 95,
       "director": [
-        "Eduardo Sánchez",
-        "Timo Tjahjanto",
-        "Gareth Evans",
+        "Adam Wingard",
         "Gregg Hale",
+        "Eduardo Sánchez",
         "Simon Barrett",
+        "Timo Tjahjanto",
         "Jason Eisener",
-        "Adam Wingard"
+        "Gareth Evans"
       ],
       "runtime": 96,
       "genres": [
@@ -3283,8 +3283,8 @@
       "title": "Bright",
       "year": 2017,
       "tmdbId": 400106,
-      "tmdbRating": 6.163,
-      "votes": 6212,
+      "tmdbRating": 6.162,
+      "votes": 6214,
       "score": 0.17,
       "rank": 96,
       "director": [
@@ -3346,7 +3346,7 @@
       "year": 1954,
       "tmdbId": 567,
       "tmdbRating": 8.333,
-      "votes": 7587,
+      "votes": 7590,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3376,8 +3376,8 @@
       "title": "Earthlings",
       "year": 2005,
       "tmdbId": 30238,
-      "tmdbRating": 8.135,
-      "votes": 356,
+      "tmdbRating": 8.132,
+      "votes": 357,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3398,7 +3398,7 @@
       "year": 2006,
       "tmdbId": 582,
       "tmdbRating": 8.039,
-      "votes": 4432,
+      "votes": 4433,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3426,8 +3426,8 @@
       "title": "Perfect Blue",
       "year": 1998,
       "tmdbId": 10494,
-      "tmdbRating": 8.292,
-      "votes": 3506,
+      "tmdbRating": 8.291,
+      "votes": 3508,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3457,8 +3457,8 @@
       "title": "Modern Times",
       "year": 1936,
       "tmdbId": 3082,
-      "tmdbRating": 8.284,
-      "votes": 4316,
+      "tmdbRating": 8.283,
+      "votes": 4318,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3492,7 +3492,7 @@
       "year": 1950,
       "tmdbId": 599,
       "tmdbRating": 8.271,
-      "votes": 3148,
+      "votes": 3151,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3523,7 +3523,7 @@
       "year": 1997,
       "tmdbId": 637,
       "tmdbRating": 8.434,
-      "votes": 14526,
+      "votes": 14528,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3556,8 +3556,8 @@
       "title": "The Great Dictator",
       "year": 1940,
       "tmdbId": 914,
-      "tmdbRating": 8.279,
-      "votes": 3923,
+      "tmdbRating": 8.278,
+      "votes": 3925,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3590,8 +3590,8 @@
       "title": "I Swear",
       "year": 2025,
       "tmdbId": 1317149,
-      "tmdbRating": 8.263,
-      "votes": 764,
+      "tmdbRating": 8.262,
+      "votes": 766,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3657,8 +3657,8 @@
       "title": "20 Days in Mariupol",
       "year": 2023,
       "tmdbId": 1058616,
-      "tmdbRating": 8.077,
-      "votes": 339,
+      "tmdbRating": 8.079,
+      "votes": 341,
       "theme": "grief-horror",
       "why": "grief-horror — the thread through 4 of your loved films",
       "director": [
@@ -3687,7 +3687,7 @@
       "year": 2008,
       "tmdbId": 15584,
       "tmdbRating": 8.074,
-      "votes": 634,
+      "votes": 636,
       "theme": "grief-horror",
       "why": "grief-horror — the thread through 4 of your loved films",
       "director": [
@@ -3746,8 +3746,8 @@
       "title": "Incendies",
       "year": 2010,
       "tmdbId": 46738,
-      "tmdbRating": 8.1,
-      "votes": 3657,
+      "tmdbRating": 8.104,
+      "votes": 3659,
       "theme": "doubling",
       "why": "doubling — the thread through 2 of your loved films",
       "director": [
