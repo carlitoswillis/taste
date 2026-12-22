@@ -5,9 +5,10 @@ on:
     - cron: "17 9 * * *" # daily
   workflow_dispatch:
 
-# contents for the data commit; pages/id-token for the publish call below
+# contents for the data commit; issues for the failure report; pages/id-token for the publish call below
 permissions:
   contents: write
+  issues: write # the failure report at the end of the sync job
   pages: write
   id-token: write
 
@@ -25,7 +26,8 @@ jobs:
 
       # Goes red and annotates the run when the feed returns nothing, but does
       # not stop the sync: enrichment, themes and suggestions don't depend on it.
-      - name: Fetch Letterboxd RSS
+      - name: Fetch Letterboxd RSS and watched grid
+        id: lb_rss
         continue-on-error: true
         run: node scripts/fetch-letterboxd.mjs
 
@@ -33,11 +35,13 @@ jobs:
       # config.watchlistProfiles. Feeds the TV launcher's "Your list" row; a failure
       # leaves that profile's last good file in place.
       - name: Fetch Letterboxd watchlist
+        id: lb_watchlist
         continue-on-error: true
         run: node scripts/fetch-letterboxd-watchlist.mjs
 
       # Watched history of each config.watchedProfiles user (public /films/ pages); those films count as seen on the TV.
       - name: Fetch Letterboxd watched (extra profiles)
+        id: lb_watched
         continue-on-error: true
         run: node scripts/fetch-letterboxd-watched.mjs
 
@@ -57,6 +61,7 @@ jobs:
       # How black each backdrop is, so the TV feed prefers one that reads as a picture (Paris, je t'aime). Only films not
       # measured yet cost requests; a failure leaves the last good data/tv-backdrops.json in place.
       - name: Measure TV backdrops
+        id: tv_backdrops
         if: ${{ env.TMDB_API_KEY != '' }}
         continue-on-error: true
         run: |
@@ -64,6 +69,7 @@ jobs:
           node scripts/enrich-backdrops.mjs
 
       - name: Enrich books from Open Library (tolerates outages)
+        id: books_enrich
         continue-on-error: true
         run: node scripts/enrich-books.mjs
 
@@ -71,6 +77,7 @@ jobs:
         run: node scripts/themes.mjs
 
       - name: Bridge adaptations via Wikidata (tolerates outages)
+        id: adaptations
         continue-on-error: true
         run: node scripts/bridge-adaptations.mjs
 
@@ -86,6 +93,7 @@ jobs:
         run: node scripts/suggest-tv.mjs
 
       - name: Refresh book suggestions (tolerates outages)
+        id: books_suggest
         continue-on-error: true
         run: node scripts/suggest-books.mjs
 
@@ -102,6 +110,48 @@ jobs:
             git commit -m "chore: sync letterboxd/tmdb data"
             git push
           fi
+
+      # The steps above marked continue-on-error keep the run green when they fail, which hides the failure. This
+      # step runs last (after the data commit, so what worked is still saved and published), lists any that failed
+      # in the job summary and opens a GitHub issue "Sync: <step> failed" (or comments on the one already open), so
+      # GitHub's normal notification reaches the owner. When a step passes again its open issue is closed.
+      - name: Report failed optional steps
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OUT_LB_RSS: ${{ steps.lb_rss.outcome }}
+          OUT_LB_WATCHLIST: ${{ steps.lb_watchlist.outcome }}
+          OUT_LB_WATCHED: ${{ steps.lb_watched.outcome }}
+          OUT_TV_BACKDROPS: ${{ steps.tv_backdrops.outcome }}
+          OUT_BOOKS_ENRICH: ${{ steps.books_enrich.outcome }}
+          OUT_ADAPTATIONS: ${{ steps.adaptations.outcome }}
+          OUT_BOOKS_SUGGEST: ${{ steps.books_suggest.outcome }}
+        run: |
+          check() { # <outcome> <step name>
+            local outcome="$1" name="$2" title num
+            title="Sync: $name failed"
+            num=$(gh issue list --state open --search "\"$title\" in:title" --json number,title --jq "map(select(.title == \"$title\")) | .[0].number // empty" || true)
+            if [ "$outcome" = "failure" ]; then
+              echo "- **$name** failed: $RUN_URL" >> "$GITHUB_STEP_SUMMARY"
+              echo "::warning title=$name failed::see $RUN_URL"
+              if [ -n "$num" ]; then
+                gh issue comment "$num" --body "Failed again in $RUN_URL" || true
+              else
+                gh issue create --title "$title" --body "The step \"$name\" failed in $RUN_URL. The run itself stayed green and kept the last good data for this step. Open the run log for the error. This issue closes itself when the step passes again." || true
+              fi
+            elif [ "$outcome" = "success" ] && [ -n "$num" ]; then
+              gh issue close "$num" --comment "Passed again in $RUN_URL" || true
+            fi
+          }
+          echo "### Optional steps" >> "$GITHUB_STEP_SUMMARY"
+          check "$OUT_LB_RSS" "Fetch Letterboxd RSS and watched grid"
+          check "$OUT_LB_WATCHLIST" "Fetch Letterboxd watchlist"
+          check "$OUT_LB_WATCHED" "Fetch Letterboxd watched (extra profiles)"
+          check "$OUT_TV_BACKDROPS" "Measure TV backdrops"
+          check "$OUT_BOOKS_ENRICH" "Enrich books from Open Library"
+          check "$OUT_ADAPTATIONS" "Bridge adaptations via Wikidata"
+          check "$OUT_BOOKS_SUGGEST" "Refresh book suggestions"
 
   # Pushes made with GITHUB_TOKEN don't fire other workflows' push triggers,
   # so the daily sync republishes the site explicitly.
