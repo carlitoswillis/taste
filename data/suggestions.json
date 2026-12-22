@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T05:38:43.062Z",
+  "generated": "2026-12-22T16:44:59.947Z",
   "basedOn": 38,
   "head": 12,
   "items": [
@@ -122,7 +122,7 @@
       "year": 2002,
       "tmdbId": 320,
       "tmdbRating": 6.959,
-      "votes": 5724,
+      "votes": 5725,
       "score": 12.09,
       "rank": 4,
       "director": [
@@ -162,8 +162,8 @@
       "score": 11.12,
       "rank": 5,
       "director": [
-        "Ethan Coen",
-        "Joel Coen"
+        "Joel Coen",
+        "Ethan Coen"
       ],
       "runtime": 110,
       "genres": [
@@ -237,8 +237,8 @@
       "title": "In Bruges",
       "year": 2008,
       "tmdbId": 8321,
-      "tmdbRating": 7.5,
-      "votes": 6203,
+      "tmdbRating": 7.501,
+      "votes": 6204,
       "themes": [
         "cruel-comedy"
       ],
@@ -277,7 +277,7 @@
       "year": 2022,
       "tmdbId": 674324,
       "tmdbRating": 7.473,
-      "votes": 3751,
+      "votes": 3753,
       "themes": [
         "cruel-comedy"
       ],
@@ -425,7 +425,7 @@
       "year": 2013,
       "tmdbId": 110415,
       "tmdbRating": 6.911,
-      "votes": 10947,
+      "votes": 10950,
       "score": 5.63,
       "rank": 12,
       "director": [
@@ -748,8 +748,8 @@
       "title": "Three Billboards Outside Ebbing, Missouri",
       "year": 2017,
       "tmdbId": 359940,
-      "tmdbRating": 8.048,
-      "votes": 11453,
+      "tmdbRating": 8.047,
+      "votes": 11457,
       "score": 6.48,
       "rank": 21,
       "director": [
@@ -1179,7 +1179,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/msLr6T2RhqZNZtdCZScAA8nOWbU.jpg",
       "providers": {
         "flatrate": [
-          "JustWatch TV Plus",
           "Magnolia Selects Amazon Channel",
           "Monsters and Nightmares Amazon Channel"
         ],
@@ -1202,7 +1201,7 @@
       "year": 1991,
       "tmdbId": 1541,
       "tmdbRating": 7.599,
-      "votes": 4142,
+      "votes": 4143,
       "themes": [
         "surveillance"
       ],
@@ -1246,7 +1245,7 @@
       "year": 2007,
       "tmdbId": 4982,
       "tmdbRating": 7.598,
-      "votes": 6467,
+      "votes": 6470,
       "themes": [
         "surveillance"
       ],
@@ -1524,8 +1523,8 @@
       "title": "The Dog Stars",
       "year": 2026,
       "tmdbId": 1384216,
-      "tmdbRating": 7.108,
-      "votes": 1325,
+      "tmdbRating": 7.107,
+      "votes": 1328,
       "themes": [
         "grief-horror"
       ],
@@ -1582,7 +1581,7 @@
       "year": 2014,
       "tmdbId": 180299,
       "tmdbRating": 7.609,
-      "votes": 2780,
+      "votes": 2781,
       "score": 3.24,
       "rank": 44,
       "director": [
@@ -1614,9 +1613,9 @@
       "title": "The Raid",
       "year": 2012,
       "tmdbId": 94329,
-      "tmdbRating": 7.417,
-      "votes": 4177,
-      "score": 3.22,
+      "tmdbRating": 7.418,
+      "votes": 4178,
+      "score": 3.23,
       "rank": 45,
       "director": [
         "Gareth Evans"
@@ -1647,8 +1646,8 @@
       "title": "Mad Max 2",
       "year": 1981,
       "tmdbId": 8810,
-      "tmdbRating": 7.396,
-      "votes": 4466,
+      "tmdbRating": 7.395,
+      "votes": 4468,
       "score": 3.21,
       "rank": 46,
       "director": [
@@ -1739,9 +1738,9 @@
       "title": "IF",
       "year": 2024,
       "tmdbId": 639720,
-      "tmdbRating": 6.919,
+      "tmdbRating": 6.9,
       "votes": 1762,
-      "score": 2.95,
+      "score": 2.93,
       "rank": 49,
       "director": [
         "John Krasinski"
@@ -1775,7 +1774,7 @@
       "title": "Street Fighter",
       "year": 2026,
       "tmdbId": 1153576,
-      "tmdbRating": 6.55,
+      "tmdbRating": 6.549,
       "votes": 733,
       "score": 2.9,
       "rank": 50,
@@ -1843,7 +1842,7 @@
       "year": 1982,
       "tmdbId": 78,
       "tmdbRating": 7.935,
-      "votes": 15860,
+      "votes": 15866,
       "score": 2.88,
       "rank": 52,
       "director": [
@@ -1981,8 +1980,8 @@
       "score": 2.62,
       "rank": 56,
       "director": [
-        "Bong Joon Ho",
         "Leos Carax",
+        "Bong Joon Ho",
         "Michel Gondry"
       ],
       "runtime": 112,
@@ -2137,7 +2136,7 @@
       "year": 1979,
       "tmdbId": 9659,
       "tmdbRating": 6.681,
-      "votes": 5279,
+      "votes": 5281,
       "score": 2.32,
       "rank": 61,
       "director": [
@@ -2328,7 +2327,7 @@
       "year": 2015,
       "tmdbId": 166424,
       "tmdbRating": 4.432,
-      "votes": 6677,
+      "votes": 6678,
       "themes": [
         "body-horror"
       ],
@@ -2400,9 +2399,9 @@
       "title": "Man of Steel",
       "year": 2013,
       "tmdbId": 49521,
-      "tmdbRating": 6.7,
-      "votes": 16967,
-      "score": 1.5,
+      "tmdbRating": 6.666,
+      "votes": 16968,
+      "score": 1.47,
       "rank": 69,
       "director": [
         "Zack Snyder"
@@ -2461,7 +2460,7 @@
       "year": 2002,
       "tmdbId": 180,
       "tmdbRating": 7.362,
-      "votes": 10266,
+      "votes": 10268,
       "themes": [
         "grief-horror"
       ],
@@ -2501,7 +2500,7 @@
       "year": 2020,
       "tmdbId": 429422,
       "tmdbRating": 5.06,
-      "votes": 477,
+      "votes": 478,
       "score": 1.21,
       "rank": 72,
       "director": [
@@ -2573,8 +2572,8 @@
       "score": 1.14,
       "rank": 74,
       "director": [
-        "Bryan Woods",
-        "Scott Beck"
+        "Scott Beck",
+        "Bryan Woods"
       ],
       "runtime": 93,
       "genres": [
@@ -2742,7 +2741,7 @@
       "year": 2018,
       "tmdbId": 480530,
       "tmdbRating": 7.032,
-      "votes": 6053,
+      "votes": 6054,
       "score": 0.71,
       "rank": 79,
       "director": [
@@ -2843,8 +2842,8 @@
       "title": "Left-Handed Girl",
       "year": 2025,
       "tmdbId": 999075,
-      "tmdbRating": 7.249,
-      "votes": 223,
+      "tmdbRating": 7.243,
+      "votes": 224,
       "score": 0.57,
       "rank": 82,
       "director": [
@@ -3251,13 +3250,13 @@
       "score": 0.27,
       "rank": 95,
       "director": [
-        "Simon Barrett",
         "Adam Wingard",
-        "Eduardo Sánchez",
         "Gregg Hale",
+        "Eduardo Sánchez",
+        "Simon Barrett",
         "Timo Tjahjanto",
-        "Gareth Evans",
-        "Jason Eisener"
+        "Jason Eisener",
+        "Gareth Evans"
       ],
       "runtime": 96,
       "genres": [
@@ -3284,7 +3283,7 @@
       "year": 2017,
       "tmdbId": 400106,
       "tmdbRating": 6.162,
-      "votes": 6214,
+      "votes": 6216,
       "score": 0.17,
       "rank": 96,
       "director": [
@@ -3346,7 +3345,7 @@
       "year": 1954,
       "tmdbId": 567,
       "tmdbRating": 8.333,
-      "votes": 7591,
+      "votes": 7592,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3398,7 +3397,7 @@
       "year": 2006,
       "tmdbId": 582,
       "tmdbRating": 8.039,
-      "votes": 4433,
+      "votes": 4434,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3426,8 +3425,8 @@
       "title": "Perfect Blue",
       "year": 1998,
       "tmdbId": 10494,
-      "tmdbRating": 8.291,
-      "votes": 3509,
+      "tmdbRating": 8.292,
+      "votes": 3510,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3458,7 +3457,7 @@
       "year": 1936,
       "tmdbId": 3082,
       "tmdbRating": 8.284,
-      "votes": 4319,
+      "votes": 4320,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3523,7 +3522,7 @@
       "year": 1997,
       "tmdbId": 637,
       "tmdbRating": 8.434,
-      "votes": 14530,
+      "votes": 14531,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3557,7 +3556,7 @@
       "year": 1940,
       "tmdbId": 914,
       "tmdbRating": 8.279,
-      "votes": 3926,
+      "votes": 3927,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3590,8 +3589,8 @@
       "title": "I Swear",
       "year": 2025,
       "tmdbId": 1317149,
-      "tmdbRating": 8.262,
-      "votes": 767,
+      "tmdbRating": 8.261,
+      "votes": 769,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3746,8 +3745,8 @@
       "title": "Incendies",
       "year": 2010,
       "tmdbId": 46738,
-      "tmdbRating": 8.1,
-      "votes": 3659,
+      "tmdbRating": 8.105,
+      "votes": 3660,
       "theme": "doubling",
       "why": "doubling — the thread through 2 of your loved films",
       "director": [
