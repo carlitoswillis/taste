@@ -6,6 +6,12 @@ director progress, watchlist, and taste analysis live as JSON in `data/`, and th
 the rendered view of that data. Nothing is published anywhere unless the user explicitly
 chooses to. GitHub is version control, not distribution.
 
+## Setup as of 2026-12-21
+- The repo `carlitoswillis/taste` is **public** and publishes through GitHub Pages (`deploy.yml`, `dist/` only); the earlier "private repo + `taste-site` mirror" description in the Completed log below is history. Anything committed is public.
+- Daily `sync.yml` reads RSS **and** the full `/films/` grid every run and reconciles `ratings.json` / `watched.json` (first-seen dating for undated films; a failed or challenged grid leaves files untouched and fails the step). Letterboxd currently answers `/films/` with a Cloudflare 403 (seen from Actions since at least 2026-12-17 and from the Mac on 2026-12-21), so until that clears, films marked with the eye icon only arrive through an export (`drop/` importer or `npm run import`) or diary logs.
+- Failed `continue-on-error` steps open a `Sync: <step> failed` GitHub issue (built-in token, no secrets). The partner profile (`watchedProfiles`) is the usual one.
+- `data/tv.json` is the hand-entered TV notes file (not generated, not in the feed).
+
 ## Current Focus
 - [x] **User action needed**: download the Letterboxd export (Settings → Import & Export) and run `npm run import -- <zip>`, then `npm run enrich` and `npm run suggest`. This is the single biggest data unlock: Films tab shows all ~340 films, suggestions stop offering already-seen films, stats become real
 - [ x Live with the tool for a bit: log films through the UI, record old-film verdicts, note friction

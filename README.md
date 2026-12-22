@@ -137,9 +137,10 @@ This repo is one person's profile, but nothing in the code is specific to them:
 
 ## Automation
 
-- **Sync** (`.github/workflows/sync.yml`): daily, pulls your latest Letterboxd activity via RSS and — if a `TMDB_API_KEY` secret is set — refreshes metadata and where-to-watch data. Commits only when something changed.
+- **Sync** (`.github/workflows/sync.yml`): daily, reads your Letterboxd RSS (dated diary entries) **and the full public `/films/` grid on every run**, and reconciles `data/ratings.json` and `data/watched.json` with it (new films, rating/like changes, unmarked films). Grid-only films are dated by the sync date (`dateSource: "first-seen"`). If any grid page fails or is challenged the step fails loudly and the stored files are left as they were. With a `TMDB_API_KEY` secret it also refreshes metadata and where-to-watch data. Commits only when something changed, then publishes the site.
+- **Failure alerts**: steps marked `continue-on-error` (Letterboxd fetches, backdrops, books, adaptations) no longer fail silently; a last step in the sync job opens (or comments on) a GitHub issue `Sync: <step> failed` and closes it when the step passes again. Uses the built-in token (`issues: write`), no extra secrets.
 - **Refresh suggestions** (`.github/workflows/refresh.yml`): manual, phone-friendly. Regenerates any of the three suggestion pools at a size you choose and republishes. Owner-only.
-- **Deploy** (`.github/workflows/deploy.yml`): manual-trigger only. This app is local-first; run this workflow only if you deliberately want a public copy on GitHub Pages.
+- **Deploy** (`.github/workflows/deploy.yml`): this repo is public and publishes `dist/` (including the TV feed the Fire TV app reads) to GitHub Pages; the daily sync calls it after its data commit, and it can be run manually.
 
 ### APIs used
 
