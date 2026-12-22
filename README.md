@@ -24,6 +24,7 @@ data/
   cohorts.json       director cohorts and who's missing
   old-films.json     the "old films on trial" experiment, with a verdict field
   calibration.json   reach-for / avoid rules and known blind spots
+  tv.json            hand-entered TV notes (seen, loved, assistant-suggested); not generated, not in the feed
   letterboxd.json    (generated) recent activity from the Letterboxd RSS feed
   letterboxd-watchlist.json  (generated) your Letterboxd watchlist, newest added first
   letterboxd-watchlist-<user>.json  (generated) the same for each config.watchlistProfiles entry

@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-21",
+  "note": "Hand-entered by the owner over text, 2026-12-21. No ratings were given. Not generated; the daily sync does not touch this file.",
+  "seen": [
+    { "title": "Barry", "recency": "just finished (\"fresh off of Barry\")" },
+    { "title": "Succession", "recency": "most recent, alongside Barry" },
+    { "title": "The Rehearsal", "recency": "most recent, alongside Barry" },
+    { "title": "Industry", "recency": "before those" },
+    { "title": "True Detective", "detail": "season 1", "recency": "before Industry" },
+    { "title": "Watchmen", "recency": "before True Detective" },
+    { "title": "Lovecraft Country", "recency": "long ago" },
+    { "title": "Game of Thrones", "detail": "\"all the Game of Thrones stuff\"" },
+    { "title": "Atlanta", "sentiment": "loved", "quote": "I've seen Atlanta, love it" },
+    { "title": "The Curse", "detail": "\"I've seen the curse\" (said after it was suggested; no rating or recency given)" }
+  ],
+  "notSeen": [
+    { "title": "Chernobyl" }
+  ],
+  "lookingFor": "A Max recommendation \"or other\" (2026-12-21).",
+  "suggestedToWatch": {
+    "source": "assistant suggestion 2026-12-21",
+    "status": "suggested by the assistant, not accepted or watched; not the owner's picks",
+    "streamingNote": "Streaming homes are from memory and unverified.",
+    "items": [
+      { "title": "The Leftovers", "service": "Max" },
+      { "title": "Chernobyl", "service": "Max" },
+      { "title": "The Righteous Gemstones", "service": "Max" },
+      { "title": "How To with John Wilson", "service": "Max" },
+      { "title": "Mr. Inbetween", "service": "Hulu" },
+      { "title": "Reservation Dogs", "service": "Hulu" }
+    ]
+  }
+}

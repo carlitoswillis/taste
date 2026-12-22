@@ -15,6 +15,7 @@ The written analysis is the *interpretive* layer of this app — `data/stats.jso
 4. `data/profile.json` and `data/calibration.json` — the current analysis you are revising
 5. `data/old-films.json` — verdicts recorded since last time are new evidence
 6. `data/enrichment.json` — genres/people/critic scores, for cross-checking hunches
+7. `data/tv.json` — hand-entered TV signal (seen, loved, suggested-not-watched); suggestions there are not taste signal
 
 ## Rewrite
 
