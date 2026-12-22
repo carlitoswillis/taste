@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:56:39.773Z",
+  "generated": "2026-12-22T05:38:43.062Z",
   "basedOn": 38,
   "head": 12,
   "items": [
@@ -8,7 +8,7 @@
       "year": 1957,
       "tmdbId": 614,
       "tmdbRating": 8.066,
-      "votes": 1907,
+      "votes": 1908,
       "score": 23.64,
       "rank": 1,
       "director": [
@@ -79,7 +79,7 @@
       "year": 1999,
       "tmdbId": 11660,
       "tmdbRating": 7.11,
-      "votes": 2053,
+      "votes": 2054,
       "themes": [
         "surveillance"
       ],
@@ -122,7 +122,7 @@
       "year": 2002,
       "tmdbId": 320,
       "tmdbRating": 6.959,
-      "votes": 5723,
+      "votes": 5724,
       "score": 12.09,
       "rank": 4,
       "director": [
@@ -158,7 +158,7 @@
       "year": 2010,
       "tmdbId": 44264,
       "tmdbRating": 7.305,
-      "votes": 6093,
+      "votes": 6094,
       "score": 11.12,
       "rank": 5,
       "director": [
@@ -237,8 +237,8 @@
       "title": "In Bruges",
       "year": 2008,
       "tmdbId": 8321,
-      "tmdbRating": 7.501,
-      "votes": 6201,
+      "tmdbRating": 7.5,
+      "votes": 6203,
       "themes": [
         "cruel-comedy"
       ],
@@ -276,8 +276,8 @@
       "title": "The Banshees of Inisherin",
       "year": 2022,
       "tmdbId": 674324,
-      "tmdbRating": 7.474,
-      "votes": 3749,
+      "tmdbRating": 7.473,
+      "votes": 3751,
       "themes": [
         "cruel-comedy"
       ],
@@ -352,8 +352,8 @@
       "title": "The Favourite",
       "year": 2018,
       "tmdbId": 375262,
-      "tmdbRating": 7.5,
-      "votes": 6198,
+      "tmdbRating": 7.48,
+      "votes": 6199,
       "themes": [
         "cruel-comedy"
       ],
@@ -425,7 +425,7 @@
       "year": 2013,
       "tmdbId": 110415,
       "tmdbRating": 6.911,
-      "votes": 10946,
+      "votes": 10947,
       "score": 5.63,
       "rank": 12,
       "director": [
@@ -607,8 +607,8 @@
       "year": 1991,
       "tmdbId": 290,
       "tmdbRating": 7.456,
-      "votes": 2023,
-      "score": 10.89,
+      "votes": 2025,
+      "score": 10.9,
       "rank": 17,
       "director": [
         "Joel Coen",
@@ -643,7 +643,7 @@
       "year": 1985,
       "tmdbId": 11368,
       "tmdbRating": 7.248,
-      "votes": 1748,
+      "votes": 1749,
       "score": 9.3,
       "rank": 18,
       "director": [
@@ -749,7 +749,7 @@
       "year": 2017,
       "tmdbId": 359940,
       "tmdbRating": 8.048,
-      "votes": 11452,
+      "votes": 11453,
       "score": 6.48,
       "rank": 21,
       "director": [
@@ -789,7 +789,7 @@
       "year": 2006,
       "tmdbId": 1255,
       "tmdbRating": 6.981,
-      "votes": 3357,
+      "votes": 3358,
       "score": 5.6,
       "rank": 22,
       "director": [
@@ -860,7 +860,7 @@
       "year": 2016,
       "tmdbId": 313297,
       "tmdbRating": 7.653,
-      "votes": 4049,
+      "votes": 4051,
       "score": 4.68,
       "rank": 24,
       "director": [
@@ -899,7 +899,7 @@
       "year": 2024,
       "tmdbId": 1029955,
       "tmdbRating": 6.466,
-      "votes": 1440,
+      "votes": 1441,
       "themes": [
         "cruel-comedy"
       ],
@@ -973,23 +973,23 @@
       "why": "Sean Baker wrote and directed this — you rated Anora 5★"
     },
     {
-      "title": "The Hateful Eight",
-      "year": 2015,
-      "tmdbId": 273248,
-      "tmdbRating": 7.757,
-      "votes": 16000,
+      "title": "Jackie Brown",
+      "year": 1997,
+      "tmdbId": 184,
+      "tmdbRating": 7.4,
+      "votes": 7321,
       "score": 4.56,
       "rank": 27,
       "director": [
         "Quentin Tarantino"
       ],
-      "runtime": 188,
+      "runtime": 154,
       "genres": [
+        "Crime",
         "Drama",
-        "Mystery",
-        "Western"
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/rOUx7qg4KmEh1juEDwqzbDSL1Nr.jpg",
       "providers": {
         "flatrate": [
           "MovieSphere+ Amazon Channel"
@@ -1003,9 +1003,9 @@
         ]
       },
       "scores": {
-        "rt": 74,
-        "metacritic": 68,
-        "imdb": 7.8
+        "rt": 88,
+        "metacritic": 62,
+        "imdb": 7.5
       },
       "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
     },
@@ -1014,7 +1014,7 @@
       "year": 2004,
       "tmdbId": 393,
       "tmdbRating": 7.869,
-      "votes": 15831,
+      "votes": 15834,
       "score": 4.56,
       "rank": 28,
       "director": [
@@ -1048,13 +1048,50 @@
       "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
     },
     {
+      "title": "The Hateful Eight",
+      "year": 2015,
+      "tmdbId": 273248,
+      "tmdbRating": 7.757,
+      "votes": 16007,
+      "score": 4.56,
+      "rank": 29,
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "runtime": 188,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Western"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg",
+      "providers": {
+        "flatrate": [
+          "MovieSphere+ Amazon Channel"
+        ],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home"
+        ]
+      },
+      "scores": {
+        "rt": 74,
+        "metacritic": 68,
+        "imdb": 7.8
+      },
+      "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
+    },
+    {
       "title": "Kill Bill: The Whole Bloody Affair",
       "year": 2011,
       "tmdbId": 414419,
-      "tmdbRating": 8.1,
-      "votes": 1525,
+      "tmdbRating": 8.117,
+      "votes": 1526,
       "score": 4.56,
-      "rank": 29,
+      "rank": 30,
       "director": [
         "Quentin Tarantino"
       ],
@@ -1082,43 +1119,6 @@
         "rt": 100,
         "metacritic": 95,
         "imdb": 8.7
-      },
-      "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
-    },
-    {
-      "title": "Jackie Brown",
-      "year": 1997,
-      "tmdbId": 184,
-      "tmdbRating": 7.357,
-      "votes": 7320,
-      "score": 4.56,
-      "rank": 30,
-      "director": [
-        "Quentin Tarantino"
-      ],
-      "runtime": 154,
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/rOUx7qg4KmEh1juEDwqzbDSL1Nr.jpg",
-      "providers": {
-        "flatrate": [
-          "MovieSphere+ Amazon Channel"
-        ],
-        "rent": [
-          "Amazon Video",
-          "Apple TV Store",
-          "Google Play Movies",
-          "YouTube",
-          "Fandango At Home"
-        ]
-      },
-      "scores": {
-        "rt": 88,
-        "metacritic": 62,
-        "imdb": 7.5
       },
       "why": "Quentin Tarantino wrote and directed this — you rated Once Upon a Time... in Hollywood 4★"
     },
@@ -1246,7 +1246,7 @@
       "year": 2007,
       "tmdbId": 4982,
       "tmdbRating": 7.598,
-      "votes": 6465,
+      "votes": 6467,
       "themes": [
         "surveillance"
       ],
@@ -1323,8 +1323,8 @@
       "title": "Masters of the Universe",
       "year": 2026,
       "tmdbId": 454639,
-      "tmdbRating": 7.041,
-      "votes": 2450,
+      "tmdbRating": 7.042,
+      "votes": 2452,
       "score": 3.66,
       "rank": 36,
       "director": [
@@ -1383,7 +1383,7 @@
       "year": 2007,
       "tmdbId": 1991,
       "tmdbRating": 6.838,
-      "votes": 5968,
+      "votes": 5969,
       "score": 3.56,
       "rank": 38,
       "director": [
@@ -1419,8 +1419,8 @@
       "title": "Beastie Boys Story",
       "year": 2020,
       "tmdbId": 664416,
-      "tmdbRating": 7.524,
-      "votes": 209,
+      "tmdbRating": 7.521,
+      "votes": 210,
       "score": 3.41,
       "rank": 39,
       "director": [
@@ -1524,8 +1524,8 @@
       "title": "The Dog Stars",
       "year": 2026,
       "tmdbId": 1384216,
-      "tmdbRating": 7.11,
-      "votes": 1322,
+      "tmdbRating": 7.108,
+      "votes": 1325,
       "themes": [
         "grief-horror"
       ],
@@ -1582,7 +1582,7 @@
       "year": 2014,
       "tmdbId": 180299,
       "tmdbRating": 7.609,
-      "votes": 2779,
+      "votes": 2780,
       "score": 3.24,
       "rank": 44,
       "director": [
@@ -1615,7 +1615,7 @@
       "year": 2012,
       "tmdbId": 94329,
       "tmdbRating": 7.417,
-      "votes": 4175,
+      "votes": 4177,
       "score": 3.22,
       "rank": 45,
       "director": [
@@ -1648,7 +1648,7 @@
       "year": 1981,
       "tmdbId": 8810,
       "tmdbRating": 7.396,
-      "votes": 4465,
+      "votes": 4466,
       "score": 3.21,
       "rank": 46,
       "director": [
@@ -1736,44 +1736,13 @@
       "why": "Javier Ambrossi co-wrote and co-directed this — you rated La Bola Negra 4★ · Javier Calvo co-wrote and co-directed this — you rated La Bola Negra 4★"
     },
     {
-      "title": "Street Fighter",
-      "year": 2026,
-      "tmdbId": 1153576,
-      "tmdbRating": 6.6,
-      "votes": 729,
-      "score": 2.95,
-      "rank": 49,
-      "director": [
-        "Kitao Sakurai"
-      ],
-      "runtime": 120,
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "providers": {
-        "flatrate": [],
-        "rent": [
-          "Amazon Video",
-          "Apple TV Store",
-          "JustWatch TV Store",
-          "Google Play Movies",
-          "YouTube",
-          "Fandango At Home",
-          "Plex"
-        ]
-      },
-      "why": "Kitao Sakurai wrote and directed this — you rated Bad Trip 4★"
-    },
-    {
       "title": "IF",
       "year": 2024,
       "tmdbId": 639720,
       "tmdbRating": 6.919,
       "votes": 1762,
       "score": 2.95,
-      "rank": 50,
+      "rank": 49,
       "director": [
         "John Krasinski"
       ],
@@ -1801,6 +1770,37 @@
         ]
       },
       "why": "John Krasinski wrote and directed this — you rated A Quiet Place 4★"
+    },
+    {
+      "title": "Street Fighter",
+      "year": 2026,
+      "tmdbId": 1153576,
+      "tmdbRating": 6.55,
+      "votes": 733,
+      "score": 2.9,
+      "rank": 50,
+      "director": [
+        "Kitao Sakurai"
+      ],
+      "runtime": 120,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "providers": {
+        "flatrate": [],
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "JustWatch TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home",
+          "Plex"
+        ]
+      },
+      "why": "Kitao Sakurai wrote and directed this — you rated Bad Trip 4★"
     },
     {
       "title": "Under the Silver Lake",
@@ -1842,8 +1842,8 @@
       "title": "Blade Runner",
       "year": 1982,
       "tmdbId": 78,
-      "tmdbRating": 7.936,
-      "votes": 15856,
+      "tmdbRating": 7.935,
+      "votes": 15860,
       "score": 2.88,
       "rank": 52,
       "director": [
@@ -1871,8 +1871,8 @@
       "title": "Black Hawk Down",
       "year": 2001,
       "tmdbId": 855,
-      "tmdbRating": 7.413,
-      "votes": 6811,
+      "tmdbRating": 7.414,
+      "votes": 6813,
       "score": 2.88,
       "rank": 53,
       "director": [
@@ -1905,7 +1905,7 @@
       "year": 2018,
       "tmdbId": 424783,
       "tmdbRating": 6.728,
-      "votes": 7015,
+      "votes": 7020,
       "score": 2.84,
       "rank": 54,
       "director": [
@@ -2005,12 +2005,12 @@
       "title": "In the Line of Fire",
       "year": 1993,
       "tmdbId": 9386,
-      "tmdbRating": 6.982,
-      "votes": 1944,
+      "tmdbRating": 7,
+      "votes": 1945,
       "themes": [
         "surveillance"
       ],
-      "score": 1.07,
+      "score": 1.08,
       "rank": 57,
       "director": [
         "Wolfgang Petersen"
@@ -2137,7 +2137,7 @@
       "year": 1979,
       "tmdbId": 9659,
       "tmdbRating": 6.681,
-      "votes": 5278,
+      "votes": 5279,
       "score": 2.32,
       "rank": 61,
       "director": [
@@ -2202,8 +2202,8 @@
       "title": "Sacrifice",
       "year": 2026,
       "tmdbId": 1284186,
-      "tmdbRating": 5.431,
-      "votes": 196,
+      "tmdbRating": 5.46,
+      "votes": 199,
       "themes": [
         "grief-horror",
         "cruel-comedy"
@@ -2327,8 +2327,8 @@
       "title": "Fantastic Four",
       "year": 2015,
       "tmdbId": 166424,
-      "tmdbRating": 4.4,
-      "votes": 6675,
+      "tmdbRating": 4.432,
+      "votes": 6677,
       "themes": [
         "body-horror"
       ],
@@ -2400,9 +2400,9 @@
       "title": "Man of Steel",
       "year": 2013,
       "tmdbId": 49521,
-      "tmdbRating": 6.666,
-      "votes": 16959,
-      "score": 1.47,
+      "tmdbRating": 6.7,
+      "votes": 16967,
+      "score": 1.5,
       "rank": 69,
       "director": [
         "Zack Snyder"
@@ -2460,8 +2460,8 @@
       "title": "Minority Report",
       "year": 2002,
       "tmdbId": 180,
-      "tmdbRating": 7.363,
-      "votes": 10262,
+      "tmdbRating": 7.362,
+      "votes": 10266,
       "themes": [
         "grief-horror"
       ],
@@ -2601,7 +2601,7 @@
       "year": 1998,
       "tmdbId": 9313,
       "tmdbRating": 6.648,
-      "votes": 4325,
+      "votes": 4326,
       "themes": [
         "doubling"
       ],
@@ -2741,9 +2741,9 @@
       "title": "Creed II",
       "year": 2018,
       "tmdbId": 480530,
-      "tmdbRating": 7,
-      "votes": 6052,
-      "score": 0.7,
+      "tmdbRating": 7.032,
+      "votes": 6053,
+      "score": 0.71,
       "rank": 79,
       "director": [
         "Steven Caple Jr."
@@ -2900,7 +2900,7 @@
       "year": 2008,
       "tmdbId": 3580,
       "tmdbRating": 7.565,
-      "votes": 4718,
+      "votes": 4719,
       "score": 0.54,
       "rank": 84,
       "director": [
@@ -3251,13 +3251,13 @@
       "score": 0.27,
       "rank": 95,
       "director": [
-        "Adam Wingard",
-        "Gregg Hale",
-        "Eduardo Sánchez",
         "Simon Barrett",
+        "Adam Wingard",
+        "Eduardo Sánchez",
+        "Gregg Hale",
         "Timo Tjahjanto",
-        "Jason Eisener",
-        "Gareth Evans"
+        "Gareth Evans",
+        "Jason Eisener"
       ],
       "runtime": 96,
       "genres": [
@@ -3346,7 +3346,7 @@
       "year": 1954,
       "tmdbId": 567,
       "tmdbRating": 8.333,
-      "votes": 7590,
+      "votes": 7591,
       "theme": "surveillance",
       "why": "surveillance — the thread through 4 of your loved films",
       "director": [
@@ -3427,7 +3427,7 @@
       "year": 1998,
       "tmdbId": 10494,
       "tmdbRating": 8.291,
-      "votes": 3508,
+      "votes": 3509,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3457,8 +3457,8 @@
       "title": "Modern Times",
       "year": 1936,
       "tmdbId": 3082,
-      "tmdbRating": 8.283,
-      "votes": 4318,
+      "tmdbRating": 8.284,
+      "votes": 4319,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3492,7 +3492,7 @@
       "year": 1950,
       "tmdbId": 599,
       "tmdbRating": 8.271,
-      "votes": 3151,
+      "votes": 3152,
       "theme": "unravelling",
       "why": "unravelling — the thread through 4 of your loved films",
       "director": [
@@ -3523,7 +3523,7 @@
       "year": 1997,
       "tmdbId": 637,
       "tmdbRating": 8.434,
-      "votes": 14528,
+      "votes": 14530,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3556,8 +3556,8 @@
       "title": "The Great Dictator",
       "year": 1940,
       "tmdbId": 914,
-      "tmdbRating": 8.278,
-      "votes": 3925,
+      "tmdbRating": 8.279,
+      "votes": 3926,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3591,7 +3591,7 @@
       "year": 2025,
       "tmdbId": 1317149,
       "tmdbRating": 8.262,
-      "votes": 766,
+      "votes": 767,
       "theme": "cruel-comedy",
       "why": "cruel-comedy — the thread through 3 of your loved films",
       "director": [
@@ -3746,7 +3746,7 @@
       "title": "Incendies",
       "year": 2010,
       "tmdbId": 46738,
-      "tmdbRating": 8.104,
+      "tmdbRating": 8.1,
       "votes": 3659,
       "theme": "doubling",
       "why": "doubling — the thread through 2 of your loved films",

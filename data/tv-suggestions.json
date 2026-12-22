@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:56:56.528Z",
+  "generated": "2026-12-22T05:38:57.409Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -67,7 +67,7 @@
       "title": "The Curse",
       "year": 2023,
       "tmdbId": 114655,
-      "tmdbRating": 6.423,
+      "tmdbRating": 6.4,
       "votes": 196,
       "score": 4.2,
       "themes": [
@@ -109,8 +109,8 @@
       "title": "The Eric Andre Show",
       "year": 2012,
       "tmdbId": 56590,
-      "tmdbRating": 7.8,
-      "votes": 183,
+      "tmdbRating": 7.837,
+      "votes": 184,
       "score": 3.0400000000000005,
       "themes": [
         "surveillance"
@@ -146,7 +146,7 @@
       "year": 2013,
       "tmdbId": 58957,
       "tmdbRating": 8.249,
-      "votes": 361,
+      "votes": 362,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.76,
-      "votes": 1109,
+      "tmdbRating": 7.8,
+      "votes": 1110,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -260,7 +260,7 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.801,
+      "tmdbRating": 7.8,
       "votes": 1006,
       "score": 3.0400000000000005,
       "rank": 8,
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.583,
-      "votes": 5841,
+      "votes": 5846,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -370,7 +370,7 @@
       "year": 2022,
       "tmdbId": 204284,
       "tmdbRating": 7.973,
-      "votes": 316,
+      "votes": 317,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -403,8 +403,8 @@
       "title": "Who Is America?",
       "year": 2018,
       "tmdbId": 80730,
-      "tmdbRating": 7.38,
-      "votes": 209,
+      "tmdbRating": 7.383,
+      "votes": 210,
       "score": 3.3600000000000003,
       "rank": 12,
       "creators": [
@@ -663,8 +663,8 @@
       "title": "Blue Mountain State",
       "year": 2010,
       "tmdbId": 31941,
-      "tmdbRating": 7.571,
-      "votes": 498,
+      "tmdbRating": 7.57,
+      "votes": 499,
       "score": 2.16,
       "rank": 19,
       "creators": [
@@ -798,8 +798,8 @@
       "title": "Suburgatory",
       "year": 2011,
       "tmdbId": 39357,
-      "tmdbRating": 6.689,
-      "votes": 243,
+      "tmdbRating": 6.682,
+      "votes": 244,
       "score": 2.16,
       "rank": 23,
       "creators": [
