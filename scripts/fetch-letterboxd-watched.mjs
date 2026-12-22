@@ -9,7 +9,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { writeJsonAtomic } from "./lib/atomic-json.mjs";
-import { parseFilmsGrid, lastFilmsPage, isChallenge, laDate } from "./lib/letterboxd.mjs";
+import { fetchFilmsGrid, laDate } from "./lib/letterboxd.mjs";
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const config = JSON.parse(await readFile(path.join(root, "config.json"), "utf8"));
@@ -22,18 +22,13 @@ const MAX_PAGES = 60;
 async function fetchProfile(user) {
   const file = `data/letterboxd-watched-${user}.json`;
   const base = `https://letterboxd.com/${user}/films/`;
-  const films = [];
-  let last = 1;
-  for (let n = 1; n <= Math.min(last, MAX_PAGES); n++) {
-    if (n > 1) await new Promise((r) => setTimeout(r, 800));
-    const res = await fetch(n === 1 ? base : `${base}page/${n}/`, { headers: { "user-agent": UA, accept: "text/html" } });
-    const html = await res.text();
-    if (!res.ok || isChallenge(res.status, html)) throw new Error(`${base} page ${n}: ${res.status} (challenge or private); keeping the last file.`);
-    if (n === 1) last = lastFilmsPage(html);
-    const page = parseFilmsGrid(html);
-    if (n > 1 && !page.length) throw new Error(`page ${n} parsed no films; refusing to write a partial history.`);
-    films.push(...page);
-  }
+  // Same fetch as the main sync: polite delay, page cap, retry with backoff on 429/5xx/network errors. A challenge
+  // (403) is reported and stops the profile; it is not worked around. Any failure throws, so the file is untouched.
+  let g;
+  try {
+    g = await fetchFilmsGrid({ user, get: (u) => fetch(u, { headers: { "user-agent": UA, accept: "text/html" } }), maxPages: MAX_PAGES });
+  } catch (e) { throw new Error(`${e.message}; keeping the last file.`); }
+  const films = g.films, last = g.pages;
   let prev = new Map();
   try { prev = new Map((JSON.parse(await readFile(path.join(root, file), "utf8")).items ?? []).map((f) => [f.link, f.firstSeen])); } catch {}
   const today = laDate();
