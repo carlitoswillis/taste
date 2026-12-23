@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T16:45:14.640Z",
+  "generated": "2026-12-23T16:37:55.102Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -186,7 +186,7 @@
       "year": 2023,
       "tmdbId": 154385,
       "tmdbRating": 7.8,
-      "votes": 1110,
+      "votes": 1112,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -260,8 +260,8 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.8,
-      "votes": 1006,
+      "tmdbRating": 7.801,
+      "votes": 1008,
       "score": 3.0400000000000005,
       "rank": 8,
       "creators": [
@@ -294,8 +294,8 @@
       "title": "CSI: Crime Scene Investigation",
       "year": 2000,
       "tmdbId": 1431,
-      "tmdbRating": 7.596,
-      "votes": 1471,
+      "tmdbRating": 7.593,
+      "votes": 1472,
       "score": 3.0400000000000005,
       "rank": 9,
       "creators": [
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.583,
-      "votes": 5846,
+      "tmdbRating": 8.584,
+      "votes": 5850,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -549,8 +549,8 @@
       "title": "Gangs of London",
       "year": 2020,
       "tmdbId": 85021,
-      "tmdbRating": 7.807,
-      "votes": 743,
+      "tmdbRating": 7.804,
+      "votes": 744,
       "score": 2.7,
       "rank": 16,
       "creators": [
@@ -589,8 +589,8 @@
       "title": "Mr. Pickles",
       "year": 2014,
       "tmdbId": 61593,
-      "tmdbRating": 8.116,
-      "votes": 885,
+      "tmdbRating": 8.1,
+      "votes": 886,
       "score": 2.16,
       "rank": 17,
       "creators": [
@@ -763,7 +763,7 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.663,
+      "tmdbRating": 7.7,
       "votes": 1975,
       "score": 1.92,
       "rank": 22,

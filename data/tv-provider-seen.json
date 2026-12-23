@@ -610,6 +610,10 @@
   "8587": {
    "Disney Plus": null
   },
+  "8656": {
+   "AMC Plus Apple TV channel": null,
+   "AMC+": null
+  },
   "8740": {
    "Criterion Channel": null
   },
@@ -859,7 +863,6 @@
    "AMC+ Amazon Channel": null,
    "Night Flight Plus": null,
    "Shudder Amazon Channel": null,
-   "Screambox": "2026-12-20",
    "Screambox Amazon Channel": null,
    "Midnight Pulp": null,
    "Shudder Apple TV channel": null,
@@ -2477,6 +2480,9 @@
   "1429348": {
    "Amazon Prime Video": null,
    "Amazon Prime Video with Ads": null
+  },
+  "1469342": {
+   "Hulu": null
   },
   "1633264": {
    "Netflix": null,
