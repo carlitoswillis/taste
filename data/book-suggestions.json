@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:38:10.681Z",
+  "generated": "2026-12-24T16:30:07.431Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -509,11 +509,11 @@
       "cover": "https://covers.openlibrary.org/b/id/11200092-M.jpg",
       "editionCount": 34,
       "olRating": {
-        "average": 4.540284,
-        "count": 211
+        "average": 4.546729,
+        "count": 214
       },
       "weight": 0.91,
-      "rankScore": 6.36,
+      "rankScore": 6.37,
       "why": "thriller on the page — you over-index on it in film · science fiction on the page — you over-index on it in film",
       "rank": 30
     },

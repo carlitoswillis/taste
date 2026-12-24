@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:37:55.102Z",
+  "generated": "2026-12-24T16:29:50.101Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -67,8 +67,8 @@
       "title": "The Curse",
       "year": 2023,
       "tmdbId": 114655,
-      "tmdbRating": 6.4,
-      "votes": 196,
+      "tmdbRating": 6.431,
+      "votes": 197,
       "score": 4.2,
       "themes": [
         "cruel-comedy"
@@ -145,8 +145,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.249,
-      "votes": 362,
+      "tmdbRating": 8.248,
+      "votes": 363,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.8,
-      "votes": 1112,
+      "tmdbRating": 7.76,
+      "votes": 1113,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -260,7 +260,7 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.801,
+      "tmdbRating": 7.8,
       "votes": 1008,
       "score": 3.0400000000000005,
       "rank": 8,
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.584,
-      "votes": 5850,
+      "tmdbRating": 8.583,
+      "votes": 5852,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -369,8 +369,8 @@
       "title": "The Rehearsal",
       "year": 2022,
       "tmdbId": 204284,
-      "tmdbRating": 7.973,
-      "votes": 317,
+      "tmdbRating": 8,
+      "votes": 319,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -379,7 +379,7 @@
       "seasons": 2,
       "episodes": 12,
       "episodeRuntime": 59,
-      "showStatus": "Returning Series",
+      "showStatus": "Ended",
       "genres": [
         "Comedy",
         "Documentary"
@@ -441,8 +441,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.645,
-      "votes": 588,
+      "tmdbRating": 7.644,
+      "votes": 589,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -763,8 +763,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.7,
-      "votes": 1975,
+      "tmdbRating": 7.664,
+      "votes": 1976,
       "score": 1.92,
       "rank": 22,
       "creators": [
