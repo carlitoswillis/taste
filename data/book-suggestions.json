@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-24T16:30:07.431Z",
+  "generated": "2026-12-25T16:35:51.610Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
-    "confirmedAdaptations": 154
+    "confirmedAdaptations": 155
   },
   "head": 12,
   "items": [
@@ -331,6 +331,23 @@
       "rank": 19
     },
     {
+      "title": "Laterna magica",
+      "author": "Ingmar Bergman",
+      "olWork": "OL2810872W",
+      "year": 1987,
+      "pages": 313,
+      "cover": "https://covers.openlibrary.org/b/id/94456-M.jpg",
+      "editionCount": 15,
+      "olRating": {
+        "average": 4,
+        "count": 1
+      },
+      "weight": 3.84,
+      "rankScore": 11.68,
+      "why": "Ingmar Bergman adapted him (The Seventh Seal)",
+      "rank": 20
+    },
+    {
       "title": "Lanark",
       "author": "Alasdair Gray",
       "olWork": "OL2466637W",
@@ -345,7 +362,7 @@
       "weight": 3.12,
       "rankScore": 11.24,
       "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
-      "rank": 20
+      "rank": 21
     },
     {
       "title": "The Dog of the South",
@@ -362,7 +379,7 @@
       "weight": 3.2,
       "rankScore": 10.9,
       "why": "Charles Portis — Joel Coen adapted him (True Grit)",
-      "rank": 21
+      "rank": 22
     },
     {
       "title": "True Grit",
@@ -379,7 +396,7 @@
       "weight": 3.2,
       "rankScore": 10.47,
       "why": "Charles Portis — Joel Coen adapted him (True Grit)",
-      "rank": 22
+      "rank": 23
     },
     {
       "title": "Norwood",
@@ -396,7 +413,7 @@
       "weight": 3.2,
       "rankScore": 10.4,
       "why": "Charles Portis — Joel Coen adapted him (True Grit)",
-      "rank": 23
+      "rank": 24
     },
     {
       "title": "1982 Janine",
@@ -413,7 +430,7 @@
       "weight": 3.12,
       "rankScore": 10.24,
       "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
-      "rank": 24
+      "rank": 25
     },
     {
       "title": "Unlikely stories mostly",
@@ -430,7 +447,7 @@
       "weight": 3.12,
       "rankScore": 10.24,
       "why": "Alasdair Gray — wrote the book behind Poor Things (2023) 4.5★",
-      "rank": 25
+      "rank": 26
     },
     {
       "title": "Wildwood: The Wildwood Chronicles",
@@ -447,7 +464,7 @@
       "weight": 2.8,
       "rankScore": 9.43,
       "why": "the book behind Wildwood (2026) 5★",
-      "rank": 26
+      "rank": 27
     },
     {
       "title": "Sunrise on the Reaping",
@@ -464,7 +481,7 @@
       "weight": 1.4,
       "rankScore": 7.33,
       "why": "the book behind The Hunger Games: Sunrise on the Reaping (2026) 4★",
-      "rank": 27
+      "rank": 28
     },
     {
       "title": "Works (Carrie / Night Shift / 'Salem's Lot / Shining)",
@@ -481,7 +498,7 @@
       "weight": 1.17,
       "rankScore": 7.16,
       "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
-      "rank": 28
+      "rank": 29
     },
     {
       "title": "Wood painting",
@@ -498,7 +515,7 @@
       "weight": 2.8,
       "rankScore": 6.6,
       "why": "the book behind The Seventh Seal (1957) 5★",
-      "rank": 29
+      "rank": 30
     },
     {
       "title": "Project Hail Mary",
@@ -515,7 +532,7 @@
       "weight": 0.91,
       "rankScore": 6.37,
       "why": "thriller on the page — you over-index on it in film · science fiction on the page — you over-index on it in film",
-      "rank": 30
+      "rank": 31
     },
     {
       "title": "The Orchid Thief",
@@ -532,7 +549,7 @@
       "weight": 1.4,
       "rankScore": 6.23,
       "why": "the book behind Adaptation. (2002) 4★",
-      "rank": 31
+      "rank": 32
     },
     {
       "title": "The Martian",
@@ -549,7 +566,7 @@
       "weight": 0.91,
       "rankScore": 6.22,
       "why": "thriller on the page — you over-index on it in film · science fiction on the page — you over-index on it in film",
-      "rank": 32
+      "rank": 33
     },
     {
       "title": "The Complete Sherlock Holmes [4 novels, 56 stories]",
@@ -566,7 +583,7 @@
       "weight": 0.8,
       "rankScore": 6.1,
       "why": "thriller on the page — you over-index on it in film · mystery on the page — you over-index on it in film",
-      "rank": 33
+      "rank": 34
     },
     {
       "title": "The Green Mile",
@@ -583,7 +600,7 @@
       "weight": 0.86,
       "rankScore": 6.04,
       "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
-      "rank": 34
+      "rank": 35
     },
     {
       "title": "Six of Crows",
@@ -600,7 +617,7 @@
       "weight": 0.73,
       "rankScore": 6,
       "why": "science fiction on the page — you over-index on it in film · mystery on the page — you over-index on it in film",
-      "rank": 35
+      "rank": 36
     },
     {
       "title": "Watchmen",
@@ -617,7 +634,7 @@
       "weight": 0.73,
       "rankScore": 5.93,
       "why": "science fiction on the page — you over-index on it in film · mystery on the page — you over-index on it in film",
-      "rank": 36
+      "rank": 37
     },
     {
       "title": "The Shining",
@@ -634,7 +651,7 @@
       "weight": 0.86,
       "rankScore": 5.91,
       "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
-      "rank": 37
+      "rank": 38
     },
     {
       "title": "The Throne of Fire",
@@ -651,10 +668,10 @@
       "weight": 0.42,
       "rankScore": 5.43,
       "why": "science fiction on the page — you over-index on it in film",
-      "rank": 38
+      "rank": 39
     },
     {
-      "title": "The Sea of Monsters",
+      "title": "Percy Jackson",
       "author": "Rick Riordan",
       "olWork": "OL492646W",
       "year": 2005,
@@ -668,23 +685,6 @@
       "weight": 0.49,
       "rankScore": 5.42,
       "why": "thriller on the page — you over-index on it in film",
-      "rank": 39
-    },
-    {
-      "title": "The Hitchhiker's Guide to the Galaxy",
-      "author": "Douglas Adams",
-      "olWork": "OL2163649W",
-      "year": 1979,
-      "pages": 216,
-      "cover": "https://covers.openlibrary.org/b/id/12986869-M.jpg",
-      "editionCount": 131,
-      "olRating": {
-        "average": 4.532258,
-        "count": 186
-      },
-      "weight": 0.42,
-      "rankScore": 5.37,
-      "why": "science fiction on the page — you over-index on it in film",
       "rank": 40
     }
   ]

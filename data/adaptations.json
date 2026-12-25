@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T16:28:06.178Z",
+  "generated": "2026-12-25T16:33:48.295Z",
   "edges": [
     {
       "book": {
@@ -1999,6 +1999,19 @@
       },
       "screen": "The Wild Robot (2024)",
       "screenId": "m:1184918",
+      "status": "confirmed",
+      "source": "wikidata",
+      "read": false
+    },
+    {
+      "book": {
+        "title": "The Penguin Lessons",
+        "author": "Tom Michell",
+        "olWork": null,
+        "wikidata": "Q135246095"
+      },
+      "screen": "The Penguin (2024)",
+      "screenId": "m:1086497",
       "status": "confirmed",
       "source": "wikidata",
       "read": false
