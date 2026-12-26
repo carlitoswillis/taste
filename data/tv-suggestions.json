@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T16:35:34.329Z",
+  "generated": "2026-12-26T15:42:59.806Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -67,7 +67,7 @@
       "title": "The Curse",
       "year": 2023,
       "tmdbId": 114655,
-      "tmdbRating": 6.439,
+      "tmdbRating": 6.4,
       "votes": 198,
       "score": 4.2,
       "themes": [
@@ -222,8 +222,8 @@
       "title": "Jackass",
       "year": 2000,
       "tmdbId": 1795,
-      "tmdbRating": 6.758,
-      "votes": 328,
+      "tmdbRating": 6.752,
+      "votes": 329,
       "score": 4,
       "rank": 7,
       "creators": [
@@ -294,8 +294,8 @@
       "title": "CSI: Crime Scene Investigation",
       "year": 2000,
       "tmdbId": 1431,
-      "tmdbRating": 7.592,
-      "votes": 1473,
+      "tmdbRating": 7.591,
+      "votes": 1474,
       "score": 3.0400000000000005,
       "rank": 9,
       "creators": [
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.583,
-      "votes": 5853,
+      "tmdbRating": 8.582,
+      "votes": 5860,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -370,7 +370,7 @@
       "year": 2022,
       "tmdbId": 204284,
       "tmdbRating": 8,
-      "votes": 319,
+      "votes": 320,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -379,7 +379,7 @@
       "seasons": 2,
       "episodes": 12,
       "episodeRuntime": 59,
-      "showStatus": "Ended",
+      "showStatus": "Returning Series",
       "genres": [
         "Comedy",
         "Documentary"
@@ -480,8 +480,8 @@
       "title": "DAVE",
       "year": 2020,
       "tmdbId": 97084,
-      "tmdbRating": 7.333,
-      "votes": 207,
+      "tmdbRating": 7.327,
+      "votes": 208,
       "score": 3.0400000000000005,
       "rank": 14,
       "creators": [
@@ -763,8 +763,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.664,
-      "votes": 1977,
+      "tmdbRating": 7.665,
+      "votes": 1978,
       "score": 1.92,
       "rank": 22,
       "creators": [

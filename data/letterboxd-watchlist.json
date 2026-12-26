@@ -1,5 +1,5 @@
 {
-  "fetched": 1798216266946,
+  "fetched": 1798299582977,
   "user": "carlitxs",
   "items": [
     {
@@ -491,19 +491,11 @@
       "tmdbId": 37707
     },
     {
-      "title": "Werwulf",
-      "year": 2026,
-      "slug": "werwulf",
-      "link": "https://letterboxd.com/film/werwulf/",
-      "position": 62,
-      "tmdbId": 1421903
-    },
-    {
       "title": "Equilibrium",
       "year": 2002,
       "slug": "equilibrium",
       "link": "https://letterboxd.com/film/equilibrium/",
-      "position": 63,
+      "position": 62,
       "tmdbId": 7299
     },
     {
@@ -511,7 +503,7 @@
       "year": 2019,
       "slug": "us-2019",
       "link": "https://letterboxd.com/film/us-2019/",
-      "position": 64,
+      "position": 63,
       "tmdbId": 458723
     },
     {
@@ -519,7 +511,7 @@
       "year": 2025,
       "slug": "nirvanna-the-band-the-show-the-movie",
       "link": "https://letterboxd.com/film/nirvanna-the-band-the-show-the-movie/",
-      "position": 65,
+      "position": 64,
       "tmdbId": 1154538
     },
     {
@@ -527,7 +519,7 @@
       "year": 2024,
       "slug": "conclave",
       "link": "https://letterboxd.com/film/conclave/",
-      "position": 66,
+      "position": 65,
       "tmdbId": 974576
     },
     {
@@ -535,7 +527,7 @@
       "year": 1974,
       "slug": "the-texas-chain-saw-massacre",
       "link": "https://letterboxd.com/film/the-texas-chain-saw-massacre/",
-      "position": 67,
+      "position": 66,
       "tmdbId": 30497
     },
     {
@@ -543,7 +535,7 @@
       "year": 2001,
       "slug": "pulse-2001",
       "link": "https://letterboxd.com/film/pulse-2001/",
-      "position": 68,
+      "position": 67,
       "tmdbId": 27324
     },
     {
@@ -551,7 +543,7 @@
       "year": 2026,
       "slug": "evil-dead-burn",
       "link": "https://letterboxd.com/film/evil-dead-burn/",
-      "position": 69,
+      "position": 68,
       "tmdbId": 1212763
     },
     {
@@ -559,7 +551,7 @@
       "year": 2006,
       "slug": "apocalypto",
       "link": "https://letterboxd.com/film/apocalypto/",
-      "position": 70,
+      "position": 69,
       "tmdbId": 1579
     },
     {
@@ -567,7 +559,7 @@
       "year": 2012,
       "slug": "spring-breakers",
       "link": "https://letterboxd.com/film/spring-breakers/",
-      "position": 71,
+      "position": 70,
       "tmdbId": 122081
     },
     {
@@ -575,7 +567,7 @@
       "year": 2026,
       "slug": "the-super-mario-galaxy-movie",
       "link": "https://letterboxd.com/film/the-super-mario-galaxy-movie/",
-      "position": 72,
+      "position": 71,
       "tmdbId": 1226863
     },
     {
@@ -583,7 +575,7 @@
       "year": 2014,
       "slug": "the-interview-2014",
       "link": "https://letterboxd.com/film/the-interview-2014/",
-      "position": 73,
+      "position": 72,
       "tmdbId": 228967
     },
     {
@@ -591,7 +583,7 @@
       "year": 1998,
       "slug": "slc-punk",
       "link": "https://letterboxd.com/film/slc-punk/",
-      "position": 74,
+      "position": 73,
       "tmdbId": 6396
     },
     {
@@ -599,7 +591,7 @@
       "year": 2004,
       "slug": "kung-fu-hustle",
       "link": "https://letterboxd.com/film/kung-fu-hustle/",
-      "position": 75,
+      "position": 74,
       "tmdbId": 9470
     },
     {
@@ -607,7 +599,7 @@
       "year": 1998,
       "slug": "lock-stock-and-two-smoking-barrels",
       "link": "https://letterboxd.com/film/lock-stock-and-two-smoking-barrels/",
-      "position": 76,
+      "position": 75,
       "tmdbId": 100
     },
     {
@@ -615,7 +607,7 @@
       "year": 2000,
       "slug": "snatch",
       "link": "https://letterboxd.com/film/snatch/",
-      "position": 77,
+      "position": 76,
       "tmdbId": 107
     },
     {
@@ -623,14 +615,14 @@
       "year": 2017,
       "slug": "the-trial-2017-2",
       "link": "https://letterboxd.com/film/the-trial-2017-2/",
-      "position": 78
+      "position": 77
     },
     {
       "title": "Barton Fink",
       "year": 1991,
       "slug": "barton-fink",
       "link": "https://letterboxd.com/film/barton-fink/",
-      "position": 79,
+      "position": 78,
       "tmdbId": 290
     },
     {
@@ -638,7 +630,7 @@
       "year": 2016,
       "slug": "hail-caesar-2016",
       "link": "https://letterboxd.com/film/hail-caesar-2016/",
-      "position": 80,
+      "position": 79,
       "tmdbId": 270487
     },
     {
@@ -646,7 +638,7 @@
       "year": 2026,
       "slug": "avengers-doomsday",
       "link": "https://letterboxd.com/film/avengers-doomsday/",
-      "position": 81,
+      "position": 80,
       "tmdbId": 1003596
     },
     {
@@ -654,7 +646,7 @@
       "year": 2027,
       "slug": "spider-man-beyond-the-spider-verse",
       "link": "https://letterboxd.com/film/spider-man-beyond-the-spider-verse/",
-      "position": 82,
+      "position": 81,
       "tmdbId": 911916
     },
     {
@@ -662,7 +654,7 @@
       "year": 1954,
       "slug": "no-exit-1954",
       "link": "https://letterboxd.com/film/no-exit-1954/",
-      "position": 83,
+      "position": 82,
       "tmdbId": 130650
     },
     {
@@ -670,7 +662,7 @@
       "year": 1985,
       "slug": "brazil",
       "link": "https://letterboxd.com/film/brazil/",
-      "position": 84,
+      "position": 83,
       "tmdbId": 68
     },
     {
@@ -678,7 +670,7 @@
       "year": 1982,
       "slug": "blade-runner",
       "link": "https://letterboxd.com/film/blade-runner/",
-      "position": 85,
+      "position": 84,
       "tmdbId": 78
     },
     {
@@ -686,7 +678,7 @@
       "year": 2020,
       "slug": "the-invisible-man-2020",
       "link": "https://letterboxd.com/film/the-invisible-man-2020/",
-      "position": 86,
+      "position": 85,
       "tmdbId": 570670
     },
     {
@@ -694,7 +686,7 @@
       "year": 1961,
       "slug": "la-notte",
       "link": "https://letterboxd.com/film/la-notte/",
-      "position": 87,
+      "position": 86,
       "tmdbId": 41050
     },
     {
@@ -702,14 +694,14 @@
       "year": 2021,
       "slug": "station-eleven",
       "link": "https://letterboxd.com/film/station-eleven/",
-      "position": 88
+      "position": 87
     },
     {
       "title": "Armageddon",
       "year": 1998,
       "slug": "armageddon",
       "link": "https://letterboxd.com/film/armageddon/",
-      "position": 89,
+      "position": 88,
       "tmdbId": 95
     },
     {
@@ -717,7 +709,7 @@
       "year": 1998,
       "slug": "deep-impact",
       "link": "https://letterboxd.com/film/deep-impact/",
-      "position": 90,
+      "position": 89,
       "tmdbId": 8656
     },
     {
@@ -725,7 +717,7 @@
       "year": 2001,
       "slug": "ai-artificial-intelligence",
       "link": "https://letterboxd.com/film/ai-artificial-intelligence/",
-      "position": 91,
+      "position": 90,
       "tmdbId": 644
     },
     {
@@ -733,7 +725,7 @@
       "year": 2007,
       "slug": "sunshine-2007",
       "link": "https://letterboxd.com/film/sunshine-2007/",
-      "position": 92,
+      "position": 91,
       "tmdbId": 1272
     },
     {
@@ -741,7 +733,7 @@
       "year": 2025,
       "slug": "the-housemaid-2025",
       "link": "https://letterboxd.com/film/the-housemaid-2025/",
-      "position": 93,
+      "position": 92,
       "tmdbId": 1368166
     },
     {
@@ -749,7 +741,7 @@
       "year": 2025,
       "slug": "a-house-of-dynamite",
       "link": "https://letterboxd.com/film/a-house-of-dynamite/",
-      "position": 94,
+      "position": 93,
       "tmdbId": 1290159
     },
     {
@@ -757,7 +749,7 @@
       "year": 2025,
       "slug": "chainsaw-man-the-movie-reze-arc",
       "link": "https://letterboxd.com/film/chainsaw-man-the-movie-reze-arc/",
-      "position": 95,
+      "position": 94,
       "tmdbId": 1218925
     },
     {
@@ -765,7 +757,7 @@
       "year": 2024,
       "slug": "eden-2024",
       "link": "https://letterboxd.com/film/eden-2024/",
-      "position": 96,
+      "position": 95,
       "tmdbId": 1042834
     },
     {
@@ -773,7 +765,7 @@
       "year": 2024,
       "slug": "relay-2024",
       "link": "https://letterboxd.com/film/relay-2024/",
-      "position": 97,
+      "position": 96,
       "tmdbId": 1088166
     },
     {
@@ -781,7 +773,7 @@
       "year": 2016,
       "slug": "silence",
       "link": "https://letterboxd.com/film/silence/",
-      "position": 98,
+      "position": 97,
       "tmdbId": 68730
     },
     {
@@ -789,7 +781,7 @@
       "year": 2025,
       "slug": "the-smashing-machine-2025",
       "link": "https://letterboxd.com/film/the-smashing-machine-2025/",
-      "position": 99,
+      "position": 98,
       "tmdbId": 760329
     },
     {
@@ -797,7 +789,7 @@
       "year": 2006,
       "slug": "the-fountain",
       "link": "https://letterboxd.com/film/the-fountain/",
-      "position": 100,
+      "position": 99,
       "tmdbId": 1381
     },
     {
@@ -805,7 +797,7 @@
       "year": 2025,
       "slug": "blood-in-them-hills",
       "link": "https://letterboxd.com/film/blood-in-them-hills/",
-      "position": 101,
+      "position": 100,
       "tmdbId": 1435103
     },
     {
@@ -813,7 +805,7 @@
       "year": 2025,
       "slug": "eddington",
       "link": "https://letterboxd.com/film/eddington/",
-      "position": 102,
+      "position": 101,
       "tmdbId": 648878
     },
     {
@@ -821,7 +813,7 @@
       "year": 2025,
       "slug": "re-creation",
       "link": "https://letterboxd.com/film/re-creation/",
-      "position": 103,
+      "position": 102,
       "tmdbId": 1246215
     },
     {
@@ -829,7 +821,7 @@
       "year": 2025,
       "slug": "couples-weekend",
       "link": "https://letterboxd.com/film/couples-weekend/",
-      "position": 104,
+      "position": 103,
       "tmdbId": 1257868
     },
     {
@@ -837,7 +829,7 @@
       "year": 2025,
       "slug": "one-spoon-of-chocolate",
       "link": "https://letterboxd.com/film/one-spoon-of-chocolate/",
-      "position": 105,
+      "position": 104,
       "tmdbId": 1290792
     },
     {
@@ -845,7 +837,7 @@
       "year": 2025,
       "slug": "sovereign-2025",
       "link": "https://letterboxd.com/film/sovereign-2025/",
-      "position": 106,
+      "position": 105,
       "tmdbId": 1130022
     },
     {
@@ -853,7 +845,7 @@
       "year": 2025,
       "slug": "resurrection-road",
       "link": "https://letterboxd.com/film/resurrection-road/",
-      "position": 107,
+      "position": 106,
       "tmdbId": 1260794
     },
     {
@@ -861,7 +853,7 @@
       "year": 2025,
       "slug": "havoc-2025",
       "link": "https://letterboxd.com/film/havoc-2025/",
-      "position": 108,
+      "position": 107,
       "tmdbId": 668489
     },
     {
@@ -869,7 +861,7 @@
       "year": 2025,
       "slug": "ash-2025",
       "link": "https://letterboxd.com/film/ash-2025/",
-      "position": 109,
+      "position": 108,
       "tmdbId": 931349
     },
     {
@@ -877,7 +869,7 @@
       "year": 2025,
       "slug": "vitoria-2025",
       "link": "https://letterboxd.com/film/vitoria-2025/",
-      "position": 110,
+      "position": 109,
       "tmdbId": 1043808
     },
     {
@@ -885,7 +877,7 @@
       "year": 2025,
       "slug": "the-electric-state",
       "link": "https://letterboxd.com/film/the-electric-state/",
-      "position": 111,
+      "position": 110,
       "tmdbId": 777443
     },
     {
@@ -893,7 +885,7 @@
       "year": 2026,
       "slug": "the-bride-2026",
       "link": "https://letterboxd.com/film/the-bride-2026/",
-      "position": 112,
+      "position": 111,
       "tmdbId": 1159831
     },
     {
@@ -901,7 +893,7 @@
       "year": 2025,
       "slug": "ballerina-2025",
       "link": "https://letterboxd.com/film/ballerina-2025/",
-      "position": 113,
+      "position": 112,
       "tmdbId": 541671
     },
     {
@@ -909,7 +901,7 @@
       "year": 2025,
       "slug": "den-of-thieves-2-pantera",
       "link": "https://letterboxd.com/film/den-of-thieves-2-pantera/",
-      "position": 114,
+      "position": 113,
       "tmdbId": 604685
     },
     {
@@ -917,7 +909,7 @@
       "year": 2024,
       "slug": "presence-2024",
       "link": "https://letterboxd.com/film/presence-2024/",
-      "position": 115,
+      "position": 114,
       "tmdbId": 1140535
     },
     {
@@ -925,7 +917,7 @@
       "year": 2020,
       "slug": "black-bear",
       "link": "https://letterboxd.com/film/black-bear/",
-      "position": 116,
+      "position": 115,
       "tmdbId": 624788
     },
     {
@@ -933,7 +925,7 @@
       "year": 2024,
       "slug": "gladiator-ii",
       "link": "https://letterboxd.com/film/gladiator-ii/",
-      "position": 117,
+      "position": 116,
       "tmdbId": 558449
     },
     {
@@ -941,7 +933,7 @@
       "year": 2010,
       "slug": "animal-kingdom",
       "link": "https://letterboxd.com/film/animal-kingdom/",
-      "position": 118,
+      "position": 117,
       "tmdbId": 44629
     },
     {
@@ -949,7 +941,7 @@
       "year": 2012,
       "slug": "zero-dark-thirty",
       "link": "https://letterboxd.com/film/zero-dark-thirty/",
-      "position": 119,
+      "position": 118,
       "tmdbId": 97630
     },
     {
@@ -957,7 +949,7 @@
       "year": 2002,
       "slug": "shottas",
       "link": "https://letterboxd.com/film/shottas/",
-      "position": 120,
+      "position": 119,
       "tmdbId": 13830
     },
     {
@@ -965,7 +957,7 @@
       "year": 2002,
       "slug": "city-of-god",
       "link": "https://letterboxd.com/film/city-of-god/",
-      "position": 121,
+      "position": 120,
       "tmdbId": 598
     },
     {
@@ -973,7 +965,7 @@
       "year": 2024,
       "slug": "the-apprentice-2024",
       "link": "https://letterboxd.com/film/the-apprentice-2024/",
-      "position": 122,
+      "position": 121,
       "tmdbId": 1182047
     },
     {
@@ -981,14 +973,14 @@
       "year": 2020,
       "slug": "the-good-lord-bird",
       "link": "https://letterboxd.com/film/the-good-lord-bird/",
-      "position": 123
+      "position": 122
     },
     {
       "title": "Once Upon a Time in the West",
       "year": 1968,
       "slug": "once-upon-a-time-in-the-west",
       "link": "https://letterboxd.com/film/once-upon-a-time-in-the-west/",
-      "position": 124,
+      "position": 123,
       "tmdbId": 335
     },
     {
@@ -996,7 +988,7 @@
       "year": 1966,
       "slug": "the-good-the-bad-and-the-ugly",
       "link": "https://letterboxd.com/film/the-good-the-bad-and-the-ugly/",
-      "position": 125,
+      "position": 124,
       "tmdbId": 429
     },
     {
@@ -1004,14 +996,14 @@
       "year": 1998,
       "slug": "cowboy-bebop",
       "link": "https://letterboxd.com/film/cowboy-bebop/",
-      "position": 126
+      "position": 125
     },
     {
       "title": "Harakiri",
       "year": 1962,
       "slug": "harakiri",
       "link": "https://letterboxd.com/film/harakiri/",
-      "position": 127,
+      "position": 126,
       "tmdbId": 14537
     },
     {
@@ -1019,7 +1011,7 @@
       "year": 2017,
       "slug": "call-me-by-your-name",
       "link": "https://letterboxd.com/film/call-me-by-your-name/",
-      "position": 128,
+      "position": 127,
       "tmdbId": 398818
     },
     {
@@ -1027,7 +1019,7 @@
       "year": 1972,
       "slug": "the-godfather",
       "link": "https://letterboxd.com/film/the-godfather/",
-      "position": 129,
+      "position": 128,
       "tmdbId": 238
     },
     {
@@ -1035,7 +1027,7 @@
       "year": 1995,
       "slug": "se7en",
       "link": "https://letterboxd.com/film/se7en/",
-      "position": 130,
+      "position": 129,
       "tmdbId": 807
     },
     {
@@ -1043,7 +1035,7 @@
       "year": 2024,
       "slug": "beetlejuice-beetlejuice",
       "link": "https://letterboxd.com/film/beetlejuice-beetlejuice/",
-      "position": 131,
+      "position": 130,
       "tmdbId": 917496
     },
     {
@@ -1051,7 +1043,7 @@
       "year": 2019,
       "slug": "little-women-2019",
       "link": "https://letterboxd.com/film/little-women-2019/",
-      "position": 132,
+      "position": 131,
       "tmdbId": 331482
     },
     {
@@ -1059,7 +1051,7 @@
       "year": 2001,
       "slug": "amelie",
       "link": "https://letterboxd.com/film/amelie/",
-      "position": 133,
+      "position": 132,
       "tmdbId": 194
     },
     {
@@ -1067,7 +1059,7 @@
       "year": 1971,
       "slug": "a-clockwork-orange",
       "link": "https://letterboxd.com/film/a-clockwork-orange/",
-      "position": 134,
+      "position": 133,
       "tmdbId": 185
     },
     {
@@ -1075,7 +1067,7 @@
       "year": 2014,
       "slug": "nightcrawler",
       "link": "https://letterboxd.com/film/nightcrawler/",
-      "position": 135,
+      "position": 134,
       "tmdbId": 242582
     },
     {
@@ -1083,7 +1075,7 @@
       "year": 1996,
       "slug": "scream",
       "link": "https://letterboxd.com/film/scream/",
-      "position": 136,
+      "position": 135,
       "tmdbId": 4232
     }
   ]

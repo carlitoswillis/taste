@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T16:35:51.610Z",
+  "generated": "2026-12-26T15:43:18.336Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -645,8 +645,8 @@
       "cover": "https://covers.openlibrary.org/b/id/12376585-M.jpg",
       "editionCount": 98,
       "olRating": {
-        "average": 4.185065,
-        "count": 308
+        "average": 4.192926,
+        "count": 311
       },
       "weight": 0.86,
       "rankScore": 5.91,

@@ -4780,5 +4780,42 @@
     "adaptedAs": [
       "Solaris (1972)"
     ]
+  },
+  "The Penguin Lessons (Tom Michell)": {
+    "id": "b:OL20015799W",
+    "olWork": "OL20015799W",
+    "authors": [
+      {
+        "key": "OL7283210A",
+        "name": "Tom Michell"
+      }
+    ],
+    "firstPublished": 2015,
+    "pages": 240,
+    "subjects": [
+      "Politics and government",
+      "Penguins",
+      "Teachers",
+      "Travel",
+      "Human-animal relationships",
+      "Biography",
+      "Animal rescue",
+      "Uruguay, history",
+      "Wildlife rescue",
+      "Boarding schools",
+      "Argentina, history",
+      "BIOGRAPHY & AUTOBIOGRAPHY / Personal Memoirs"
+    ],
+    "coverId": 12698013,
+    "cover": "https://covers.openlibrary.org/b/id/12698013-M.jpg",
+    "description": "\"A unique and moving real-life story of the extraordinary bond between a young teacher and a penguin, this book will delight readers who loved Marley & Me, Dewey the Library Cat, The Good Good Pig, and any book by Jon Katz. In 1975, twenty-three-year-old Englishman Tom Michell follows his wanderlust to Argentina, where he becomes assistant master at a prestigious boarding school. But Michell's adventures really begin when, on a weekend in Uruguay, he rescues a penguin covered in oil from an ocean spill, cleans the bird up, and attempts to return him to the sea. But the penguin refuses to leave",
+    "editionCount": 6,
+    "olRating": {
+      "average": 5,
+      "count": 1
+    },
+    "adaptedAs": [
+      "The Penguin (2024)"
+    ]
   }
 }
