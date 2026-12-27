@@ -54,14 +54,12 @@
    "YouTube TV": null
   },
   "98": {
-   "Netflix": null,
    "Paramount Plus Premium": null,
    "Paramount Plus Essential": null,
    "Peacock Premium": "2026-12-03",
    "Paramount+ Amazon Channel": null,
    "Kanopy": null,
    "YouTube TV": null,
-   "Netflix Standard with Ads": null,
    "Peacock Premium Plus": "2026-12-03"
   },
   "103": {
@@ -229,6 +227,9 @@
   "445": {
    "Philo": null,
    "Fandor Amazon Channel": null
+  },
+  "454": {
+   "Hulu": null
   },
   "489": {
    "Apple TV": null,
@@ -825,6 +826,13 @@
    "Peacock Premium": null,
    "Lionsgate+ Amazon Channel": null,
    "Peacock Premium Plus": null
+  },
+  "23483": {
+   "Amazon Prime Video": null,
+   "YouTube TV": null,
+   "Amazon Prime Video with Ads": null,
+   "MovieSphere+ Amazon Channel": null,
+   "Howdy Amazon Channel": null
   },
   "24021": {
    "Netflix": null,
@@ -1521,8 +1529,7 @@
    "Paramount+ Roku Premium Channel": null
   },
   "426063": {
-   "Peacock Premium": null,
-   "Peacock Premium Plus": null
+   "Hulu": "2026-12-27"
   },
   "428449": {
    "Amazon Prime Video": null,

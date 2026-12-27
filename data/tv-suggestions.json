@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T15:42:59.806Z",
+  "generated": "2026-12-27T16:09:01.349Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -109,8 +109,8 @@
       "title": "The Eric Andre Show",
       "year": 2012,
       "tmdbId": 56590,
-      "tmdbRating": 7.837,
-      "votes": 184,
+      "tmdbRating": 7.849,
+      "votes": 185,
       "score": 3.0400000000000005,
       "themes": [
         "surveillance"
@@ -222,8 +222,8 @@
       "title": "Jackass",
       "year": 2000,
       "tmdbId": 1795,
-      "tmdbRating": 6.752,
-      "votes": 329,
+      "tmdbRating": 6.753,
+      "votes": 330,
       "score": 4,
       "rank": 7,
       "creators": [
@@ -260,8 +260,8 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.8,
-      "votes": 1009,
+      "tmdbRating": 7.803,
+      "votes": 1011,
       "score": 3.0400000000000005,
       "rank": 8,
       "creators": [
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.582,
-      "votes": 5860,
+      "tmdbRating": 8.583,
+      "votes": 5864,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -369,8 +369,8 @@
       "title": "The Rehearsal",
       "year": 2022,
       "tmdbId": 204284,
-      "tmdbRating": 8,
-      "votes": 320,
+      "tmdbRating": 7.974,
+      "votes": 321,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -549,8 +549,8 @@
       "title": "Gangs of London",
       "year": 2020,
       "tmdbId": 85021,
-      "tmdbRating": 7.804,
-      "votes": 744,
+      "tmdbRating": 7.803,
+      "votes": 745,
       "score": 2.7,
       "rank": 16,
       "creators": [
@@ -589,8 +589,8 @@
       "title": "Mr. Pickles",
       "year": 2014,
       "tmdbId": 61593,
-      "tmdbRating": 8.1,
-      "votes": 886,
+      "tmdbRating": 8.115,
+      "votes": 887,
       "score": 2.16,
       "rank": 17,
       "creators": [

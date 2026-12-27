@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-26T15:43:18.336Z",
+  "generated": "2026-12-27T16:09:22.911Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
-    "confirmedAdaptations": 155
+    "confirmedAdaptations": 157
   },
   "head": 12,
   "items": [
@@ -501,6 +501,23 @@
       "rank": 29
     },
     {
+      "title": "The Green Mile",
+      "author": "Stephen King",
+      "olWork": "OL81629W",
+      "year": 1996,
+      "pages": 465,
+      "cover": "https://covers.openlibrary.org/b/id/9334567-M.jpg",
+      "editionCount": 94,
+      "olRating": {
+        "average": 4.3445377,
+        "count": 119
+      },
+      "weight": 1.17,
+      "rankScore": 6.68,
+      "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
+      "rank": 30
+    },
+    {
       "title": "Wood painting",
       "author": "Ingmar Bergman",
       "olWork": "x:The Seventh Seal (1957)",
@@ -515,7 +532,7 @@
       "weight": 2.8,
       "rankScore": 6.6,
       "why": "the book behind The Seventh Seal (1957) 5★",
-      "rank": 30
+      "rank": 31
     },
     {
       "title": "Project Hail Mary",
@@ -532,7 +549,7 @@
       "weight": 0.91,
       "rankScore": 6.37,
       "why": "thriller on the page — you over-index on it in film · science fiction on the page — you over-index on it in film",
-      "rank": 31
+      "rank": 32
     },
     {
       "title": "The Orchid Thief",
@@ -549,7 +566,7 @@
       "weight": 1.4,
       "rankScore": 6.23,
       "why": "the book behind Adaptation. (2002) 4★",
-      "rank": 32
+      "rank": 33
     },
     {
       "title": "The Martian",
@@ -566,7 +583,7 @@
       "weight": 0.91,
       "rankScore": 6.22,
       "why": "thriller on the page — you over-index on it in film · science fiction on the page — you over-index on it in film",
-      "rank": 33
+      "rank": 34
     },
     {
       "title": "The Complete Sherlock Holmes [4 novels, 56 stories]",
@@ -583,23 +600,6 @@
       "weight": 0.8,
       "rankScore": 6.1,
       "why": "thriller on the page — you over-index on it in film · mystery on the page — you over-index on it in film",
-      "rank": 34
-    },
-    {
-      "title": "The Green Mile",
-      "author": "Stephen King",
-      "olWork": "OL81629W",
-      "year": 1996,
-      "pages": 465,
-      "cover": "https://covers.openlibrary.org/b/id/9334567-M.jpg",
-      "editionCount": 94,
-      "olRating": {
-        "average": 4.3157897,
-        "count": 114
-      },
-      "weight": 0.86,
-      "rankScore": 6.04,
-      "why": "thriller on the page — you over-index on it in film · horror on the page — you over-index on it in film",
       "rank": 35
     },
     {
@@ -611,8 +611,8 @@
       "cover": "https://covers.openlibrary.org/b/id/12667417-M.jpg",
       "editionCount": 37,
       "olRating": {
-        "average": 4.5360823,
-        "count": 97
+        "average": 4.5408163,
+        "count": 98
       },
       "weight": 0.73,
       "rankScore": 6,
@@ -645,8 +645,8 @@
       "cover": "https://covers.openlibrary.org/b/id/12376585-M.jpg",
       "editionCount": 98,
       "olRating": {
-        "average": 4.192926,
-        "count": 311
+        "average": 4.1923075,
+        "count": 312
       },
       "weight": 0.86,
       "rankScore": 5.91,
