@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T16:09:01.349Z",
+  "generated": "2026-12-28T20:03:45.774Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.761,
-      "votes": 1114,
+      "tmdbRating": 7.763,
+      "votes": 1117,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -222,8 +222,8 @@
       "title": "Jackass",
       "year": 2000,
       "tmdbId": 1795,
-      "tmdbRating": 6.753,
-      "votes": 330,
+      "tmdbRating": 6.763,
+      "votes": 331,
       "score": 4,
       "rank": 7,
       "creators": [
@@ -261,7 +261,7 @@
       "year": 1994,
       "tmdbId": 4588,
       "tmdbRating": 7.803,
-      "votes": 1011,
+      "votes": 1012,
       "score": 3.0400000000000005,
       "rank": 8,
       "creators": [
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.583,
-      "votes": 5864,
+      "votes": 5868,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -370,7 +370,7 @@
       "year": 2022,
       "tmdbId": 204284,
       "tmdbRating": 7.974,
-      "votes": 321,
+      "votes": 322,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -441,8 +441,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.644,
-      "votes": 589,
+      "tmdbRating": 7.633,
+      "votes": 590,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -514,8 +514,8 @@
       "title": "Butterfly",
       "year": 2025,
       "tmdbId": 227114,
-      "tmdbRating": 7.156,
-      "votes": 157,
+      "tmdbRating": 7.161,
+      "votes": 158,
       "score": 3.0400000000000005,
       "rank": 15,
       "creators": [
@@ -549,8 +549,8 @@
       "title": "Gangs of London",
       "year": 2020,
       "tmdbId": 85021,
-      "tmdbRating": 7.803,
-      "votes": 745,
+      "tmdbRating": 7.799,
+      "votes": 747,
       "score": 2.7,
       "rank": 16,
       "creators": [
@@ -663,8 +663,8 @@
       "title": "Blue Mountain State",
       "year": 2010,
       "tmdbId": 31941,
-      "tmdbRating": 7.57,
-      "votes": 499,
+      "tmdbRating": 7.575,
+      "votes": 500,
       "score": 2.16,
       "rank": 19,
       "creators": [
@@ -763,8 +763,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.665,
-      "votes": 1978,
+      "tmdbRating": 7.662,
+      "votes": 1979,
       "score": 1.92,
       "rank": 22,
       "creators": [

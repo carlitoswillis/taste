@@ -37,8 +37,8 @@
     },
     "adaptedAs": [
       "The Odyssey (2026)",
-      "The Return (2024)",
-      "O Brother, Where Art Thou? (2000)"
+      "O Brother, Where Art Thou? (2000)",
+      "The Return (2024)"
     ]
   },
   "No Country for Old Men (Cormac McCarthy)": {
@@ -420,8 +420,8 @@
       "count": 220
     },
     "adaptedAs": [
-      "Victor Frankenstein (2015)",
-      "Frankenstein (2025)"
+      "Frankenstein (2025)",
+      "Victor Frankenstein (2015)"
     ]
   },
   "King Lear (William Shakespeare)": {
@@ -1455,8 +1455,8 @@
       "count": 238
     },
     "adaptedAs": [
-      "Nosferatu (2024)",
-      "Nosferatu (1922)"
+      "Nosferatu (1922)",
+      "Nosferatu (2024)"
     ]
   },
   "Barbie (Ruth Handler)": {
@@ -1908,8 +1908,8 @@
     "description": "The Martian is a 2011 science fiction novel written by Andy Weir. It was his debut novel under his own name. It was originally self-published in 2011; Crown Publishing purchased the rights and re-released it in 2014. The story follows an American astronaut, Mark Watney, as he becomes stranded alone on Mars in 2035 and must improvise in order to survive.",
     "editionCount": 75,
     "olRating": {
-      "average": 4.3960114,
-      "count": 351
+      "average": 4.3960676,
+      "count": 356
     },
     "adaptedAs": [
       "The Martian (2015)"
@@ -4623,10 +4623,10 @@
     "coverId": 14847911,
     "cover": "https://covers.openlibrary.org/b/id/14847911-M.jpg",
     "description": "As the day dawns on the fiftieth annual Hunger Games, fear grips the districts of Panem. This year, in honor of the Quarter Quell, twice as many tributes will be taken from their homes.\r\n\r\nBack in District 12, Haymitch Abernathy is trying not to think too hard about his chances. All he cares about is making it through the day and being with the girl he loves.\r\n\r\nWhen Haymitch's name is called, he can feel all his dreams break. He's torn from his family and his love, shuttled to the Capitol with the three other District 12 tributes: a young friend who's nearly a sister to him, a compulsive odds",
-    "editionCount": 12,
+    "editionCount": 13,
     "olRating": {
-      "average": 4.5348835,
-      "count": 43
+      "average": 4.48,
+      "count": 50
     },
     "adaptedAs": [
       "The Hunger Games: Sunrise on the Reaping (2026)"
@@ -4666,8 +4666,8 @@
       "count": 233
     },
     "adaptedAs": [
-      "Victor Frankenstein (2015)",
-      "Frankenstein (2025)"
+      "Frankenstein (2025)",
+      "Victor Frankenstein (2015)"
     ]
   },
   "Nosferatu (F. W. Murnau)": {
@@ -4816,6 +4816,91 @@
     },
     "adaptedAs": [
       "The Penguin (2024)"
+    ]
+  },
+  "Kick-Ass (Mark Millar, John Romita Sr.)": {
+    "id": "b:OL21019703W",
+    "olWork": "OL21019703W",
+    "authors": [
+      {
+        "key": "OL1398711A",
+        "name": "Mark Millar"
+      },
+      {
+        "key": "OL2864376A",
+        "name": "John Romita Jr."
+      },
+      {
+        "key": "OL1345504A",
+        "name": "Jane Goldman"
+      },
+      {
+        "key": "OL3515958A",
+        "name": "Matthew Vaughn"
+      }
+    ],
+    "firstPublished": 2011,
+    "pages": 216,
+    "subjects": [
+      "Comics & graphic novels, science fiction",
+      "Comics & graphic novels, superheroes",
+      "nyt:paperback-graphic-books=2011-08-14",
+      "New York Times bestseller",
+      "Heroes",
+      "Comic books, strips",
+      "Graphic novels",
+      "Héros",
+      "Bandes dessinées",
+      "Romans graphiques",
+      "Superhero graphic novels"
+    ],
+    "coverId": 12979509,
+    "cover": "https://covers.openlibrary.org/b/id/12979509-M.jpg",
+    "description": "Dave Lizewski, a teenage comic book enthusiast, decides to become a superhero despite having no powers or training. Outmatched by New York's hardened criminals, Dave knows that what he's doing is dangerous, maybe even stupid, but with his superhero secret identity gaining fans, he has the itch, and it isn't going away.",
+    "editionCount": 5,
+    "olRating": {
+      "average": 3.8333333,
+      "count": 12
+    },
+    "adaptedAs": [
+      "Kick-Ass (2010)"
+    ]
+  },
+  "Romeo and Juliet (William Shakespeare)": {
+    "id": "b:OL362427W",
+    "olWork": "OL362427W",
+    "authors": [
+      {
+        "key": "OL9388A",
+        "name": "William Shakespeare"
+      }
+    ],
+    "firstPublished": 1597,
+    "pages": 169,
+    "subjects": [
+      "Classical Literature",
+      "British and irish drama (dramatic works by one author)",
+      "Conflicto entre generaciones",
+      "Conflict of generations",
+      "Drama",
+      "Drama inglés",
+      "Dramatic production",
+      "Enemistad mortal",
+      "English drama (collections), early modern and elizabethan, 1500-1600",
+      "English literature",
+      "English literature, study and teaching",
+      "English Love stories"
+    ],
+    "coverId": 8257991,
+    "cover": "https://covers.openlibrary.org/b/id/8257991-M.jpg",
+    "description": "Romeo and Juliet is a tragedy written by William Shakespeare early in his career about two young Italian star-crossed lovers whose deaths ultimately reconcile their feuding families. It was among Shakespeare's most popular plays during his lifetime and, along with Hamlet, is one of his most frequently performed plays. Today, the title characters are regarded as archetypal young lovers.",
+    "editionCount": 986,
+    "olRating": {
+      "average": 3.6968327,
+      "count": 221
+    },
+    "adaptedAs": [
+      "Romeo + Juliet (1996)"
     ]
   }
 }
