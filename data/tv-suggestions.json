@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T20:03:45.774Z",
+  "generated": "2026-12-29T17:14:57.803Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.763,
-      "votes": 1117,
+      "tmdbRating": 7.764,
+      "votes": 1118,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.583,
-      "votes": 5868,
+      "votes": 5869,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -441,8 +441,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.633,
-      "votes": 590,
+      "tmdbRating": 7.63,
+      "votes": 591,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -514,7 +514,7 @@
       "title": "Butterfly",
       "year": 2025,
       "tmdbId": 227114,
-      "tmdbRating": 7.161,
+      "tmdbRating": 7.2,
       "votes": 158,
       "score": 3.0400000000000005,
       "rank": 15,
@@ -763,8 +763,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.662,
-      "votes": 1979,
+      "tmdbRating": 7.661,
+      "votes": 1980,
       "score": 1.92,
       "rank": 22,
       "creators": [

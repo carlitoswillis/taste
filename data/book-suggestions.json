@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T20:04:29.031Z",
+  "generated": "2026-12-29T17:15:26.604Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -473,7 +473,7 @@
       "year": 2025,
       "pages": 400,
       "cover": "https://covers.openlibrary.org/b/id/14847911-M.jpg",
-      "editionCount": 13,
+      "editionCount": 14,
       "olRating": {
         "average": 4.48,
         "count": 50
