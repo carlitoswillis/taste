@@ -408,6 +408,12 @@
    "Peacock Premium": null,
    "Peacock Premium Plus": null
   },
+  "814": {
+   "AMC Plus Apple TV channel": null,
+   "AMC+": null,
+   "MovieSphere+ Amazon Channel": null,
+   "Howdy Amazon Channel": null
+  },
   "855": {
    "Apple TV": null,
    "MGM Plus Roku Premium Channel": null,
@@ -433,6 +439,9 @@
    "YouTube TV": null,
    "Netflix Standard with Ads": null,
    "Amazon Prime Video with Ads": null
+  },
+  "968": {
+   "TCM": null
   },
   "1124": {
    "Hulu": null,
@@ -668,6 +677,7 @@
   },
   "11036": {
    "Apple TV": "2026-12-03",
+   "Philo": "2026-12-30",
    "Apple TV Amazon Channel": "2026-12-03"
   },
   "11174": {

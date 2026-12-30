@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T17:14:57.803Z",
+  "generated": "2026-12-30T17:02:19.730Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -67,8 +67,8 @@
       "title": "The Curse",
       "year": 2023,
       "tmdbId": 114655,
-      "tmdbRating": 6.4,
-      "votes": 198,
+      "tmdbRating": 6.442,
+      "votes": 199,
       "score": 4.2,
       "themes": [
         "cruel-comedy"
@@ -145,8 +145,8 @@
       "title": "Nathan for You",
       "year": 2013,
       "tmdbId": 58957,
-      "tmdbRating": 8.248,
-      "votes": 363,
+      "tmdbRating": 8.245,
+      "votes": 364,
       "score": 4.2,
       "rank": 5,
       "creators": [
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.764,
-      "votes": 1118,
+      "tmdbRating": 7.766,
+      "votes": 1122,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -294,7 +294,7 @@
       "title": "CSI: Crime Scene Investigation",
       "year": 2000,
       "tmdbId": 1431,
-      "tmdbRating": 7.591,
+      "tmdbRating": 7.6,
       "votes": 1474,
       "score": 3.0400000000000005,
       "rank": 9,
@@ -334,8 +334,8 @@
       "title": "The Office",
       "year": 2005,
       "tmdbId": 2316,
-      "tmdbRating": 8.583,
-      "votes": 5869,
+      "tmdbRating": 8.584,
+      "votes": 5874,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -370,7 +370,7 @@
       "year": 2022,
       "tmdbId": 204284,
       "tmdbRating": 7.974,
-      "votes": 322,
+      "votes": 323,
       "score": 4.2,
       "rank": 11,
       "creators": [
@@ -549,7 +549,7 @@
       "title": "Gangs of London",
       "year": 2020,
       "tmdbId": 85021,
-      "tmdbRating": 7.799,
+      "tmdbRating": 7.8,
       "votes": 747,
       "score": 2.7,
       "rank": 16,
@@ -663,8 +663,8 @@
       "title": "Blue Mountain State",
       "year": 2010,
       "tmdbId": 31941,
-      "tmdbRating": 7.575,
-      "votes": 500,
+      "tmdbRating": 7.578,
+      "votes": 501,
       "score": 2.16,
       "rank": 19,
       "creators": [
