@@ -677,6 +677,7 @@
   },
   "11036": {
    "Apple TV": "2026-12-03",
+   "fuboTV": "2026-12-31",
    "Philo": "2026-12-30",
    "Apple TV Amazon Channel": "2026-12-03"
   },
@@ -858,7 +859,6 @@
    "MGM Plus": null
   },
   "27324": {
-   "AMC+ Amazon Channel": null,
    "Criterion Channel": "2026-11-09",
    "ARROW": null
   },
@@ -874,7 +874,6 @@
   },
   "29437": {
    "Amazon Prime Video": null,
-   "AMC+ Amazon Channel": null,
    "Night Flight Plus": null,
    "Shudder Amazon Channel": null,
    "Screambox Amazon Channel": null,
@@ -896,7 +895,6 @@
    "Amazon Prime Video": null,
    "Peacock Premium": null,
    "Philo": null,
-   "AMC+ Amazon Channel": null,
    "Criterion Channel": "2026-11-23",
    "Shudder Amazon Channel": null,
    "Netflix Standard with Ads": null,
@@ -1993,7 +1991,6 @@
   },
   "776797": {
    "Philo": null,
-   "AMC+ Amazon Channel": null,
    "Shudder": null,
    "Shudder Amazon Channel": null,
    "Shudder Apple TV channel": null
@@ -2164,7 +2161,6 @@
    "Netflix Standard with Ads": null
   },
   "994143": {
-   "AMC+ Amazon Channel": null,
    "Shudder": null,
    "Shudder Amazon Channel": null,
    "Shudder Apple TV channel": null

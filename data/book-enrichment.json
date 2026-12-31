@@ -420,8 +420,8 @@
       "count": 220
     },
     "adaptedAs": [
-      "Frankenstein (2025)",
-      "Victor Frankenstein (2015)"
+      "Victor Frankenstein (2015)",
+      "Frankenstein (2025)"
     ]
   },
   "King Lear (William Shakespeare)": {
@@ -1121,31 +1121,45 @@
     ]
   },
   "Catch Me If You Can (Frank Abagnale, Jr.)": {
-    "id": "b:OL8261586W",
-    "olWork": "OL8261586W",
+    "id": "b:OL4494335W",
+    "olWork": "OL4494335W",
     "authors": [
       {
-        "key": "OL2629745A",
-        "name": "Frank Abagnale"
+        "key": "OL898269A",
+        "name": "Frank W. Abagnale"
+      },
+      {
+        "key": "OL2629746A",
+        "name": "Stan Redding"
+      },
+      {
+        "key": "OL2748529A",
+        "name": "Frank W. Abagnale Jr."
       }
     ],
-    "firstPublished": 1989,
-    "pages": 277,
+    "firstPublished": 1980,
+    "pages": 293,
     "subjects": [
+      "Biographies",
+      "Escrocs",
       "Impostors and imposture",
-      "Fraud",
+      "Biographie",
+      "Imposteurs et impostures",
       "Swindlers and swindling",
       "Biography",
-      "Hoaxes & Deceptions",
-      "True Crime"
+      "Impostors and imposture--United States--Biography.",
+      "Swindlers and swindling--United States--Biography.",
+      "General",
+      "Philosophy",
+      "Large type books"
     ],
-    "coverId": 4650043,
-    "cover": "https://covers.openlibrary.org/b/id/4650043-M.jpg",
-    "description": "The world's most sought-after con man wrote $2.5 million in bad checks, practiced law without a license, practiced medicine with no medical training, and co-piloted a Pan Am Jet with a fake license. Slated for production at Dream Works Entertainment, and now updated with a new Afterworld, Catch Me If You Can contains all of the elements of the most wildly imaginative fiction, except that Abagnale's exploits actually happened.",
-    "editionCount": 3,
+    "coverId": 986669,
+    "cover": "https://covers.openlibrary.org/b/id/986669-M.jpg",
+    "description": "**The uproarious, bestselling true story of the world's most sought-after con man.**\r\n*Currently in development as a DreamWorks feature film.*\r\n\r\n*I stole every nickel and blew it on fine threads, luxurious lodgings, fantastic foxes, and other sensual goodies.  I partied in every capital in Europe and basked on all the world's most famous beaches.*\r\n\r\nFrank W. Abagnale, alias Frank Williams, Robert Conrad, Frank Adams, and Robert Monjo, was one of the most daring con men, forgers, imposters, and escape artists in history. In his brief but notorious criminal career, Abagnale donned a pilot's un",
+    "editionCount": 21,
     "olRating": {
-      "average": 2,
-      "count": 1
+      "average": null,
+      "count": 0
     },
     "adaptedAs": [
       "Catch Me If You Can (2002)"
@@ -1338,7 +1352,7 @@
     "coverId": 14421833,
     "cover": "https://covers.openlibrary.org/b/id/14421833-M.jpg",
     "description": "Ambition will fuel him.\r\nCompetition will drive him.\r\nBut power has its price.\r\n \r\nIt is the morning of the reaping that will kick off the tenth annual Hunger Games. In the Capitol, eighteen-year-old Coriolanus Snow is preparing for his one shot at glory as a mentor in the Games. The once-mighty house of Snow has fallen on hard times, its fate hanging on the slender chance that Coriolanus will be able to outcharm, outwit, and outmaneuver his fellow students to mentor the winning tribute.\r\n \r\nThe odds are against him. He’s been given the humiliating assignment of mentoring the female tribute fr",
-    "editionCount": 34,
+    "editionCount": 35,
     "olRating": {
       "average": 4.2,
       "count": 50
@@ -1552,37 +1566,37 @@
     ]
   },
   "The Return of the King (J. R. R. Tolkien)": {
-    "id": "b:OL27455W",
-    "olWork": "OL27455W",
+    "id": "b:OL27513W",
+    "olWork": "OL27513W",
     "authors": [
       {
         "key": "OL26320A",
         "name": "J.R.R. Tolkien"
       }
     ],
-    "firstPublished": 1950,
-    "pages": 502,
+    "firstPublished": 1954,
+    "pages": 492,
     "subjects": [
       "Elves",
-      "Hobbits",
+      "Dwarves",
+      "evil",
+      "Ficción",
+      "Ficción fantástica inglesa",
+      "Fantastic fiction",
       "The Lord of the Rings",
+      "English Fantasy fiction",
+      "Open Library Staff Picks",
       "Fiction",
       "Fantasy",
-      "English Fantasy fiction",
-      "Juvenile fiction",
-      "Fantastic fiction",
-      "Textual Criticism",
-      "Middle Earth (Imaginary place)",
-      "Chinese language materials",
-      "Adventure"
+      "Fairy tales"
     ],
-    "coverId": 14627062,
-    "cover": "https://covers.openlibrary.org/b/id/14627062-M.jpg",
-    "description": "THE RETURN OF THE KING, which brings to a close the great epic of war and adventure begun in The Fellowship of the Ring and continued in The Two Towers, is the third and final part of J. R. R. Tolkien's masterpiece, \"The Lord of the Rings.\"\r\n\r\nIn these three books, which form one continuous narrative, Tolkien created the saga of the Hobbits of Middle-earth and the great War of the Rings. Praised by such writers and poets as W. H. Auden, Richard Hughes and C. S. Lewis, \"The Lord of the Rings\" - that special world of beauty and terror and meaning - holds a secure place among the books that will ",
-    "editionCount": 287,
+    "coverId": 14627060,
+    "cover": "https://covers.openlibrary.org/b/id/14627060-M.jpg",
+    "description": "One Ring to rule them all, One Ring to find them, One Ring to bring them all and in the darkness bind them.\r\n\r\n“A unique, wholly realized other world, evoked from deep in the well of Time, massively detailed, absorbingly entertaining, profound in meaning.”—The New York Times\r\n\r\nIn ancient times the Rings of Power were crafted by the Elven-smiths, and Sauron, the Dark Lord, forged the One Ring, filling it with his own power so that he could rule all others. But the One Ring was taken from him, and though he sought it throughout Middle-earth, it remained lost to him. After many ages it fell into",
+    "editionCount": 319,
     "olRating": {
-      "average": 4.46087,
-      "count": 115
+      "average": 4.3544602,
+      "count": 426
     },
     "adaptedAs": [
       "The Lord of the Rings: The Return of the King (2003)"
@@ -3801,7 +3815,36 @@
     "unmatched": true
   },
   "Die, My Love (Ariana Harwicz)": {
-    "unmatched": true
+    "id": "b:OL17867077W",
+    "olWork": "OL17867077W",
+    "authors": [
+      {
+        "key": "OL7413187A",
+        "name": "Ariana Harwicz"
+      }
+    ],
+    "firstPublished": 2012,
+    "pages": 124,
+    "subjects": [
+      "Fiction, general",
+      "Pregnant women",
+      "Fiction",
+      "Neighbors",
+      "Country life",
+      "Motherhood",
+      "Family"
+    ],
+    "coverId": 14811679,
+    "cover": "https://covers.openlibrary.org/b/id/14811679-M.jpg",
+    "description": "In a forgotten patch of French countryside, a woman is battling her demons: embracing exclusion yet wanting to belong, craving freedom whilst feeling trapped, yearning for family life but wanting to burn the entire house down.",
+    "editionCount": 15,
+    "olRating": {
+      "average": 4,
+      "count": 2
+    },
+    "adaptedAs": [
+      "Die My Love (2025)"
+    ]
   },
   "Orion and The Dark (Emma Yarlett)": {
     "id": "b:OL20000108W",
@@ -4034,8 +4077,8 @@
     "description": "Edward's soft voice came from behind me. I turned to see him spring lightly up the porch steps, his hair windblown from running. He pulled me into his arms at once, just like he had in the parking lot, and kissed me again. This kiss frightened me. There was too much tension, too strong an edge to the way his lips crushed mine -- like he was afraid we had only so much time left to us. As Seattle is ravaged by a string of mysterious killings and a malicious vampire continues her quest for revenge, Bella once again finds herself surrounded by danger. In the midst of it all, she is forced to choos",
     "editionCount": 94,
     "olRating": {
-      "average": 3.5038168,
-      "count": 131
+      "average": 3.4927535,
+      "count": 138
     },
     "adaptedAs": [
       "The Twilight Saga: Eclipse (2010)"
@@ -4375,7 +4418,49 @@
     ]
   },
   "Piercing (Ryū Murakami)": {
-    "unmatched": true
+    "id": "b:OL3741452W",
+    "olWork": "OL3741452W",
+    "authors": [
+      {
+        "key": "OL656644A",
+        "name": "Ryū Murakami"
+      },
+      {
+        "key": "OL12652080A",
+        "name": "Albert Nolla Casals"
+      },
+      {
+        "key": "OL12652081A",
+        "name": "Albert Nolla Casals"
+      }
+    ],
+    "firstPublished": 1994,
+    "pages": 185,
+    "subjects": [
+      "Fathers",
+      "Fathers and daughters",
+      "Fiction",
+      "Mental health",
+      "Fiction, thrillers, suspense",
+      "Murder",
+      "Intrusive thoughts",
+      "Sex workers",
+      "Fiction, psychological",
+      "Fiction, thrillers, general",
+      "Japanese fiction",
+      "Translations into English"
+    ],
+    "coverId": 111450,
+    "cover": "https://covers.openlibrary.org/b/id/111450-M.jpg",
+    "description": "Kawashima Masayuki is a successful graphic designer living in Tokyo with his loving wife, Yoko, and their baby girl. Outwardly, their lives are a picture of happiness and contentment, but every night while his wife sleeps Kawashima creeps from his bed and watches over the baby's crib with an ice pick in his hand and an almost visceral desire to use it. One particular night, as this struggle unfolds once more, Kawashima makes a decision to confront his demons, and sets into motion an uncontrollable chain of events seeming to lead inexorably to murder.",
+    "editionCount": 15,
+    "olRating": {
+      "average": null,
+      "count": 0
+    },
+    "adaptedAs": [
+      "Piercing (2019)"
+    ]
   },
   "Pelle the Conqueror (Martin Andersen Nexø)": {
     "id": "b:OL44509965W",
@@ -4476,32 +4561,35 @@
     ]
   },
   "The Minority Report (Philip K. Dick)": {
-    "id": "b:OL2172413W",
-    "olWork": "OL2172413W",
+    "id": "b:OL2172414W",
+    "olWork": "OL2172414W",
     "authors": [
       {
         "key": "OL274606A",
         "name": "Philip K. Dick"
+      },
+      {
+        "key": "OL3113922A",
+        "name": "Hélène Collon"
       }
     ],
-    "firstPublished": 2000,
-    "pages": 394,
+    "firstPublished": 1998,
+    "pages": 304,
     "subjects": [
-      "Short stories",
+      "American Science fiction",
+      "Fiction, science fiction, general",
       "Crime prevention",
       "Fiction",
-      "Fiction, science fiction, general",
-      "Fiction, media tie-in",
-      "Fiction, legal",
-      "Fiction, science fiction, collections & anthologies"
+      "Science Fiction",
+      "American Short stories"
     ],
-    "coverId": 585616,
-    "cover": "https://covers.openlibrary.org/b/id/585616-M.jpg",
-    "description": null,
-    "editionCount": 3,
+    "coverId": 499534,
+    "cover": "https://covers.openlibrary.org/b/id/499534-M.jpg",
+    "description": "In the world of The Minority Report, Commissioner John Anderton is the one to thank for the lack of crime. He is the originator of the Precrime System, which uses \"precogs\"--people with the power to see into the future--to identify criminals before they can do any harm. Unfortunately for Anderton, his precogs perceive him as the next criminal. But Anderton knows he has never contemplated such a thing, and this knowledge proves the precogs are fallible. Now, whichever way he turns, Anderton is doomed--unless he can find the precogs's \"minority report\"--the dissenting voice that represents his o",
+    "editionCount": 15,
     "olRating": {
-      "average": 0,
-      "count": 0
+      "average": 3.8695652,
+      "count": 23
     },
     "adaptedAs": [
       "Minority Report (2002)"
@@ -4572,24 +4660,45 @@
     ]
   },
   "The Vicomte of Bragelonne: Ten Years Later (Alexandre Dumas)": {
-    "id": "b:OL37521810W",
-    "olWork": "OL37521810W",
+    "id": "b:OL36738W",
+    "olWork": "OL36738W",
     "authors": [
       {
         "key": "OL18236A",
         "name": "Alexandre Dumas"
+      },
+      {
+        "key": "OL2529442A",
+        "name": "Auguste Maquet"
+      },
+      {
+        "key": "OL2529442A",
+        "name": "Auguste Maquet"
       }
     ],
-    "firstPublished": 2017,
-    "pages": 610,
-    "subjects": [],
-    "coverId": 12038120,
-    "cover": "https://covers.openlibrary.org/b/id/12038120-M.jpg",
-    "description": null,
-    "editionCount": 2,
+    "firstPublished": 1848,
+    "pages": 514,
+    "subjects": [
+      "Fiction",
+      "History",
+      "Romans",
+      "Histoire",
+      "Historical Fiction",
+      "France Hist. Louis XIV, 1643-1715 Fiction",
+      "Fiction, historical, general",
+      "Fiction, classics",
+      "Fiction, action & adventure",
+      "Fiction, general",
+      "France -- History -- Louis XIV, 1643-1715 -- Fiction",
+      "Adventure stories"
+    ],
+    "coverId": 14564690,
+    "cover": "https://covers.openlibrary.org/b/id/14564690-M.jpg",
+    "description": "In the months of March-July in 1844, in the magazine Le Siecle, the first portion of a story appeared, penned by the celebrated playwright Alexandre Dumas. It was based, he claimed, on some manuscripts he had found a year earlier in the Bibliotheque Nationale while researching a history he planned to write on Louis XIV. They chronicled the adventures of a young man named D'Artagnan who, upon entering Paris, became almost immediately embroiled in court intrigues, international politics, and ill-fated affairs between royal lovers.",
+    "editionCount": 356,
     "olRating": {
-      "average": null,
-      "count": 0
+      "average": 4,
+      "count": 5
     },
     "adaptedAs": [
       "The Man in the Iron Mask (1998)"
@@ -4666,8 +4775,8 @@
       "count": 233
     },
     "adaptedAs": [
-      "Frankenstein (2025)",
-      "Victor Frankenstein (2015)"
+      "Victor Frankenstein (2015)",
+      "Frankenstein (2025)"
     ]
   },
   "Nosferatu (F. W. Murnau)": {

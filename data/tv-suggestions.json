@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T17:02:19.730Z",
+  "generated": "2026-12-31T17:12:14.993Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -185,7 +185,7 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.766,
+      "tmdbRating": 7.8,
       "votes": 1122,
       "score": 3.0400000000000005,
       "themes": [
@@ -260,8 +260,8 @@
       "title": "ER",
       "year": 1994,
       "tmdbId": 4588,
-      "tmdbRating": 7.803,
-      "votes": 1012,
+      "tmdbRating": 7.8,
+      "votes": 1013,
       "score": 3.0400000000000005,
       "rank": 8,
       "creators": [
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.584,
-      "votes": 5874,
+      "votes": 5878,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -403,8 +403,8 @@
       "title": "Who Is America?",
       "year": 2018,
       "tmdbId": 80730,
-      "tmdbRating": 7.383,
-      "votes": 210,
+      "tmdbRating": 7.372,
+      "votes": 211,
       "score": 3.3600000000000003,
       "rank": 12,
       "creators": [
@@ -441,8 +441,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.63,
-      "votes": 591,
+      "tmdbRating": 7.626,
+      "votes": 592,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -480,8 +480,8 @@
       "title": "DAVE",
       "year": 2020,
       "tmdbId": 97084,
-      "tmdbRating": 7.327,
-      "votes": 208,
+      "tmdbRating": 7.34,
+      "votes": 209,
       "score": 3.0400000000000005,
       "rank": 14,
       "creators": [
@@ -549,8 +549,8 @@
       "title": "Gangs of London",
       "year": 2020,
       "tmdbId": 85021,
-      "tmdbRating": 7.8,
-      "votes": 747,
+      "tmdbRating": 7.801,
+      "votes": 748,
       "score": 2.7,
       "rank": 16,
       "creators": [
@@ -763,8 +763,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.661,
-      "votes": 1980,
+      "tmdbRating": 7.7,
+      "votes": 1981,
       "score": 1.92,
       "rank": 22,
       "creators": [
@@ -798,8 +798,8 @@
       "title": "Suburgatory",
       "year": 2011,
       "tmdbId": 39357,
-      "tmdbRating": 6.684,
-      "votes": 245,
+      "tmdbRating": 6.689,
+      "votes": 246,
       "score": 2.16,
       "rank": 23,
       "creators": [
