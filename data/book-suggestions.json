@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T17:12:35.097Z",
+  "generated": "2027-01-01T17:23:53.850Z",
   "basedOn": {
     "lovedFilms": 38,
     "ratedBooks": 0,
@@ -473,13 +473,13 @@
       "year": 2025,
       "pages": 400,
       "cover": "https://covers.openlibrary.org/b/id/14847911-M.jpg",
-      "editionCount": 14,
+      "editionCount": 17,
       "olRating": {
-        "average": 4.48,
-        "count": 50
+        "average": 4.5,
+        "count": 52
       },
       "weight": 1.4,
-      "rankScore": 7.28,
+      "rankScore": 7.3,
       "why": "the book behind The Hunger Games: Sunrise on the Reaping (2026) 4★",
       "rank": 28
     },
@@ -641,7 +641,7 @@
       "author": "Stephen King",
       "olWork": "OL81633W",
       "year": 1977,
-      "pages": 506,
+      "pages": 509,
       "cover": "https://covers.openlibrary.org/b/id/12376585-M.jpg",
       "editionCount": 98,
       "olRating": {

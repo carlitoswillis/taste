@@ -192,7 +192,6 @@
    "Apple TV Amazon Channel": null
   },
   "335": {
-   "fuboTV": "2026-11-09",
    "MGM+ Amazon Channel": "2026-11-09",
    "Philo": "2026-11-09",
    "MGM Plus Roku Premium Channel": "2026-11-23",
@@ -436,6 +435,7 @@
   "949": {
    "Netflix": null,
    "Amazon Prime Video": null,
+   "AMC+ Roku Premium Channel": "2027-01-01",
    "YouTube TV": null,
    "Netflix Standard with Ads": null,
    "Amazon Prime Video with Ads": null
@@ -620,8 +620,7 @@
    "Disney Plus": null
   },
   "8656": {
-   "AMC Plus Apple TV channel": null,
-   "AMC+": null
+   "AMC Plus Apple TV channel": null
   },
   "8740": {
    "Criterion Channel": null

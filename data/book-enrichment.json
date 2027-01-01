@@ -420,8 +420,8 @@
       "count": 220
     },
     "adaptedAs": [
-      "Victor Frankenstein (2015)",
-      "Frankenstein (2025)"
+      "Frankenstein (2025)",
+      "Victor Frankenstein (2015)"
     ]
   },
   "King Lear (William Shakespeare)": {
@@ -647,8 +647,8 @@
     ]
   },
   "Roadside Picnic (Arkady and Boris Strugatsky)": {
-    "id": "b:OL7967812W",
-    "olWork": "OL7967812W",
+    "id": "b:OL1639178W",
+    "olWork": "OL1639178W",
     "authors": [
       {
         "key": "OL182660A",
@@ -663,8 +663,8 @@
         "name": "Arkady and Boris Strugatsky"
       }
     ],
-    "firstPublished": 1978,
-    "pages": 170,
+    "firstPublished": 1977,
+    "pages": 194,
     "subjects": [
       "science fiction",
       "Russian science fiction",
@@ -676,10 +676,10 @@
     "coverId": 6752719,
     "cover": "https://covers.openlibrary.org/b/id/6752719-M.jpg",
     "description": "[Comment by Hari Kunru in The Guardian][1]:\r\n\r\n> Soviet-era Russian science fiction deserves a wider audience in English. The Strugatsky brothers collaborated on numerous novels and stories, the best known of which is this, partly because it was filmed by Andrei Tarkovsky as Stalker, in 1977. The novel takes place 10 years after a mysterious alien visitation, which seems to have no rational explanation. No one saw the visitors. Their presence caused disease and blindness in the areas where they landed. Now, in the six \"Zones\", the laws of physics (and, seemingly, of reality) are disturbed by a",
-    "editionCount": 22,
+    "editionCount": 26,
     "olRating": {
-      "average": 4.2987013,
-      "count": 77
+      "average": 4,
+      "count": 1
     },
     "adaptedAs": [
       "Stalker (1979)"
@@ -1595,8 +1595,8 @@
     "description": "One Ring to rule them all, One Ring to find them, One Ring to bring them all and in the darkness bind them.\r\n\r\n“A unique, wholly realized other world, evoked from deep in the well of Time, massively detailed, absorbingly entertaining, profound in meaning.”—The New York Times\r\n\r\nIn ancient times the Rings of Power were crafted by the Elven-smiths, and Sauron, the Dark Lord, forged the One Ring, filling it with his own power so that he could rule all others. But the One Ring was taken from him, and though he sought it throughout Middle-earth, it remained lost to him. After many ages it fell into",
     "editionCount": 319,
     "olRating": {
-      "average": 4.3544602,
-      "count": 426
+      "average": 4.35514,
+      "count": 428
     },
     "adaptedAs": [
       "The Lord of the Rings: The Return of the King (2003)"
@@ -2481,8 +2481,8 @@
     "description": "One Ring to rule them all, One Ring to find them, One Ring to bring them all and in the darkness bind them.\r\n\r\n“A unique, wholly realized other world, evoked from deep in the well of Time, massively detailed, absorbingly entertaining, profound in meaning.”—The New York Times\r\n\r\nIn ancient times the Rings of Power were crafted by the Elven-smiths, and Sauron, the Dark Lord, forged the One Ring, filling it with his own power so that he could rule all others. But the One Ring was taken from him, and though he sought it throughout Middle-earth, it remained lost to him. After many ages it fell into",
     "editionCount": 319,
     "olRating": {
-      "average": 4.3544602,
-      "count": 426
+      "average": 4.35514,
+      "count": 428
     },
     "adaptedAs": [
       "The Lord of the Rings: The Fellowship of the Ring (2001)"
@@ -4732,10 +4732,10 @@
     "coverId": 14847911,
     "cover": "https://covers.openlibrary.org/b/id/14847911-M.jpg",
     "description": "As the day dawns on the fiftieth annual Hunger Games, fear grips the districts of Panem. This year, in honor of the Quarter Quell, twice as many tributes will be taken from their homes.\r\n\r\nBack in District 12, Haymitch Abernathy is trying not to think too hard about his chances. All he cares about is making it through the day and being with the girl he loves.\r\n\r\nWhen Haymitch's name is called, he can feel all his dreams break. He's torn from his family and his love, shuttled to the Capitol with the three other District 12 tributes: a young friend who's nearly a sister to him, a compulsive odds",
-    "editionCount": 14,
+    "editionCount": 17,
     "olRating": {
-      "average": 4.48,
-      "count": 50
+      "average": 4.5,
+      "count": 52
     },
     "adaptedAs": [
       "The Hunger Games: Sunrise on the Reaping (2026)"
@@ -4775,8 +4775,8 @@
       "count": 233
     },
     "adaptedAs": [
-      "Victor Frankenstein (2015)",
-      "Frankenstein (2025)"
+      "Frankenstein (2025)",
+      "Victor Frankenstein (2015)"
     ]
   },
   "Nosferatu (F. W. Murnau)": {
