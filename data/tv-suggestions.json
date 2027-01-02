@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T17:23:27.928Z",
+  "generated": "2027-01-02T16:16:32.112Z",
   "basedOn": 38,
   "head": 10,
   "items": [
@@ -37,8 +37,8 @@
       "title": "Scenes from a Marriage",
       "year": 1973,
       "tmdbId": 65170,
-      "tmdbRating": 8.042,
-      "votes": 155,
+      "tmdbRating": 8.054,
+      "votes": 156,
       "score": 18.4,
       "rank": 2,
       "creators": [
@@ -185,8 +185,8 @@
       "title": "BEEF",
       "year": 2023,
       "tmdbId": 154385,
-      "tmdbRating": 7.761,
-      "votes": 1124,
+      "tmdbRating": 7.758,
+      "votes": 1127,
       "score": 3.0400000000000005,
       "themes": [
         "cruel-comedy"
@@ -335,7 +335,7 @@
       "year": 2005,
       "tmdbId": 2316,
       "tmdbRating": 8.583,
-      "votes": 5882,
+      "votes": 5888,
       "score": 2.5600000000000005,
       "rank": 10,
       "creators": [
@@ -441,8 +441,8 @@
       "title": "Twisted Metal",
       "year": 2023,
       "tmdbId": 133748,
-      "tmdbRating": 7.626,
-      "votes": 592,
+      "tmdbRating": 7.624,
+      "votes": 594,
       "score": 3.0400000000000005,
       "themes": [
         "identity"
@@ -549,8 +549,8 @@
       "title": "Gangs of London",
       "year": 2020,
       "tmdbId": 85021,
-      "tmdbRating": 7.802,
-      "votes": 750,
+      "tmdbRating": 7.796,
+      "votes": 752,
       "score": 2.7,
       "rank": 16,
       "creators": [
@@ -700,8 +700,8 @@
       "title": "Super Pumped: The Battle for Uber",
       "year": 2022,
       "tmdbId": 126301,
-      "tmdbRating": 7,
-      "votes": 104,
+      "tmdbRating": 6.976,
+      "votes": 105,
       "score": 2.2800000000000002,
       "rank": 20,
       "creators": [
@@ -763,8 +763,8 @@
       "title": "Tom Clancy's Jack Ryan",
       "year": 2018,
       "tmdbId": 73375,
-      "tmdbRating": 7.662,
-      "votes": 1983,
+      "tmdbRating": 7.663,
+      "votes": 1986,
       "score": 1.92,
       "rank": 22,
       "creators": [
